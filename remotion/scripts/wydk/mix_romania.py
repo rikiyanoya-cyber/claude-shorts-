@@ -4,7 +4,7 @@ import sys, json, subprocess, numpy as np, soundfile as sf
 W, SFX, OUT = sys.argv[1:4]; SR = 48000; END = 168.1; N = int(END * SR)
 ld = lambda p: np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True, check=True).stdout, np.float32).reshape(-1, 2).copy()
 rms = lambda x: np.sqrt((x[np.abs(x).max(1) > 1e-4] ** 2).mean())
-nar = ld(f'{W}/in/narration_padded.wav')   # narration with 1.5 s added before "...Romania!"; nar = np.pad(nar, ((0, max(0, N - len(nar))), (0, 0)))[:N]; vr = rms(nar)
+nar = ld(f'{W}/in/narration_padded.wav'); nar = np.pad(nar, ((0, max(0, N - len(nar))), (0, 0)))[:N]; vr = rms(nar)   # narration with 1.5 s added before "...Romania!"
 fx = np.zeros((N, 2), np.float32)
 SFX_GAIN = 6   # 2026-11-26 owner: effects need not be that quiet; every effect +6 dB
 def put(x, t, db):
