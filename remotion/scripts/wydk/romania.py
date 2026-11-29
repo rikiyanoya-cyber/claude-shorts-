@@ -60,6 +60,7 @@ _SH = [   # (picture, narration time it starts on, move, focus) — picture numb
     ("47", 160.07, "out", (.5, .5)), ("LOOP", 162.35, "", (.5, .5)),
 ]
 SHOTS = [(n, SH(a) + .05, mv, f) for n, a, mv, f in _SH]
+SHOTS[0] = (SHOTS[0][0], GLOBE_END) + SHOTS[0][2:]   # the first picture takes over exactly when the globe ends
 
 IMG = {}
 def load(n):
