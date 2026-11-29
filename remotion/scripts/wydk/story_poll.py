@@ -2,11 +2,12 @@
 # Same space backdrop as the opening, the question card at the top, an empty band in the middle for the poll sticker,
 # and the globe from the episode's last opening frame (country in red) at the bottom.
 # Safe areas: nothing above y=260 (progress bar, account name); the tag stays above the reply bar (y < 1700).
-# usage: python3 story_poll.py <kit dir> <globe frame.jpg> out.png ["JUST WATCHED: RUSSIA"]
+# usage: python3 story_poll.py <kit dir> <globe frame.jpg> out.png ["JUST WATCHED: RUSSIA"] [ask]
+#   with "ask" as the 5th argument the card asks viewers about their own country (for the question sticker)
 import sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
-KIT, GLOBE, OUT = sys.argv[1:4]; TAG = sys.argv[4] if len(sys.argv) > 4 else ""
+KIT, GLOBE, OUT = sys.argv[1:4]; TAG = sys.argv[4] if len(sys.argv) > 4 else ""; ASK = len(sys.argv) > 5 and sys.argv[5] == "ask"
 sys.path.insert(0, KIT)
 from tiw_style import *
 # space backdrop: the recipe from globe_space_spin.py
@@ -35,9 +36,14 @@ g.putalpha(m); im.alpha_composite(g.crop((0, 960 - R - 40, W, H)), (0, 1800 - R 
 im.alpha_composite(grain((W, H), 14, 7))
 L = Image.new("RGBA", (W, H), (0, 0, 0, 0))
 card(L, (110, 330, 970, 760), seed=21)
-outlined(L, (540, 450), "WHICH COUNTRY", F_BIG(104), fill=CREAM)
-outlined(L, (540, 585), "NEXT?", F_BIG(160), fill=AMBER)
-outlined(L, (540, 700), "Vote below", F_HAND(66), fill=INK, sw=0, shadow=False)
+if ASK:
+    outlined(L, (540, 440), "TELL US ABOUT", F_BIG(100), fill=CREAM)
+    outlined(L, (540, 575), "YOUR COUNTRY", F_BIG(116), fill=AMBER)
+    outlined(L, (540, 695), "The funny, the weird, the wonderful", F_HAND(58), fill=INK, sw=0, shadow=False)
+else:
+    outlined(L, (540, 450), "WHICH COUNTRY", F_BIG(104), fill=CREAM)
+    outlined(L, (540, 585), "NEXT?", F_BIG(160), fill=AMBER)
+    outlined(L, (540, 700), "Vote below", F_HAND(66), fill=INK, sw=0, shadow=False)
 if TAG:
     f = F_HAND(56); w = ImageDraw.Draw(L).textlength(TAG, font=f)
     card(L, (540 - w / 2 - 36, 1205, 540 + w / 2 + 36, 1285), seed=3)
