@@ -244,17 +244,44 @@ PH = [(0.0, "Where will you be born today?"), (1.68, "Let's spin the wheel."), (
  (113.94, "Priorities."), (114.9, "A ball made of socks."), (116.58, "A table split in two colors."), (118.58, "Ninety minutes, every Sunday."),
  (120.65, "Rio is still beautiful."), (123.05, "That was your life in Brazil."),
  (124.93, "Which country should we do next?"), (126.61, "Tell us in the comments.")]
+PT = ["Onde você vai nascer hoje?", "Vamos girar a roleta.", "...Brasil!",
+ "De cada 55 bebês que nascem no mundo,", "um nasce aqui.", "Hoje, esse um é você.",
+ "Bem-vindo ao Rio de Janeiro.", "Antes mesmo de você nascer,", "sua mãe escreve na barriga:",
+ "\"Já nasce hexacampeão.\"", "O Brasil tem cinco Copas.", "A sexta é com você.",
+ "Primeiro dia.", "Metade das famílias daqui vive com", "menos de 2 mil reais por mês.", "A sua também.",
+ "Mesmo assim, seu pai compra um body do Flamengo", "antes das fraldas.", "Prioridades.",
+ "Sete anos.", "Sua primeira bola é uma bola de meia.", "As traves são dois chinelos.",
+ "Você faz o gol.", "Os chinelos discordam.", "Dez anos.", "Seu primo vira Fluminense.",
+ "Todo almoço de domingo, vocês param de se falar.", "Todo jantar de domingo, fazem as pazes.",
+ "Dezoito anos. O ENEM.", "Os portões fecham às 13h em ponto.", "Todo ano, a TV filma",
+ "quem chega às 13h01.", "Este ano, a estrela é você.", "Vinte e dois anos. Primeiro emprego.",
+ "Dia de pagamento.", "8h00: caiu o salário.", "8h03: Pix pra mãe.", "8h09: luz, água, aluguel.",
+ "8h16: fatura do cartão.", "8h19: acabou o salário.", "Dezenove minutos.", "Recorde pessoal.",
+ "Duas horas por dia no trem. Em pé.", "Você não mora em casa.", "Você só dorme lá.",
+ "Você mora no trem.", "Quando o dia dá muito errado,", "você chama de \"um 7 a 1\".", "Você vai falar muito isso.",
+ "Trinta anos.", "Quinta à noite ainda tem pelada com os amigos.", "Seus joelhos se aposentam antes de você.",
+ "Sessenta e cinco anos.", "Sua aposentadoria: uns 1.900 reais.", "Você se aposenta na sexta.",
+ "Na segunda, já tá vendendo mate na praia.", "No domingo, tá gritando com a TV.",
+ "Setenta anos.", "Nasce seu primeiro neto.", "Você compra o body do Flamengo",
+ "antes das fraldas.", "Prioridades.", "Uma bola de meia.", "Uma mesa dividida em duas cores.",
+ "Noventa minutos, todo domingo.", "O Rio continua lindo.", "Essa foi a sua vida no Brasil.",
+ "Qual país vem a seguir?", "Conta pra gente nos comentários."]
+assert len(PT) == len(PH), (len(PT), len(PH))
 CAPS = [(txt, SH(a) + .1, (SH(PH[i + 1][0]) + .05 if i + 1 < len(PH) else SH(128.0))) for i, (a, txt) in enumerate(PH)]
 CAP_L = {}
 def caption(fr, t, y0):
     for i, (txt, a, b) in enumerate(CAPS):
         if a <= t < b:
             if i not in CAP_L:
-                l = Image.new("RGBA", (W, 260), (0, 0, 0, 0)); d = ImageDraw.Draw(l); sz = 78 if len(txt) < 30 else 68
+                l = Image.new("RGBA", (W, 330), (0, 0, 0, 0)); d = ImageDraw.Draw(l); sz = 78 if len(txt) < 30 else 68
                 while d.textlength(txt, font=F_HAND(sz)) > 980 and sz > 44: sz -= 2   # long lines shrink instead of running off the screen
                 f = F_HAND(sz)
                 rtext(d, (W / 2 + 4, 136), txt, f, "mm", fill=INK + (200,), stroke_width=9, stroke_fill=INK + (200,))
-                rtext(d, (W / 2, 130), txt, f, "mm", fill=CREAM + (255,), stroke_width=8, stroke_fill=INK + (255,)); CAP_L[i] = l
+                rtext(d, (W / 2, 130), txt, f, "mm", fill=CREAM + (255,), stroke_width=8, stroke_fill=INK + (255,))
+                pt = PT[i]; ps = 58   # Portuguese for Brazilian viewers, under the English, smaller and in amber
+                while d.textlength(pt, font=F_HAND(ps)) > 980 and ps > 38: ps -= 2
+                rtext(d, (W / 2 + 3, 214), pt, F_HAND(ps), "mm", fill=INK + (200,), stroke_width=8, stroke_fill=INK + (200,))
+                rtext(d, (W / 2, 210), pt, F_HAND(ps), "mm", fill=AMBER + (255,), stroke_width=7, stroke_fill=INK + (255,)); CAP_L[i] = l
             fr.alpha_composite(CAP_L[i], (0, int(y0))); return
 
 G0 = None
