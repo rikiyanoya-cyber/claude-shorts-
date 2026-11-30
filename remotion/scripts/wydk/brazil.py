@@ -68,23 +68,23 @@ _SH = [   # (picture = cut number, narration time it starts on, z0, z1, focus0, 
     ("20", 49.95, 1.00, 1.18, (.5, .62), (.5, .68)),    # the run to the gate
     ("21", 52.70, 1.10, 1.00, (.6, .5), (.45, .55)),    # the gate swings shut
     ("22", 55.50, 1.00, 1.14, (.4, .6), (.6, .6)),      # the crew films the late ones
-    ("23", 59.30, 1.00, 1.22, (.6, .5), (.65, .52)),    # push to the face behind the bars
+    ("23", 59.30, 1.00, 1.06, (.6, .25), (.65, .28)),    # push to the face behind the bars
     ("24", 61.34, 1.12, 1.00, (.55, .55), (.5, .55)),   # first job
-    ("25", 64.25, 1.00, 1.20, (.72, .6), (.75, .58)),   # 8:00: the phone
+    ("25", 64.25, 1.00, 1.06, (.72, .25), (.75, .28)),   # 8:00: the phone
     ("26", 67.45, 1.00, 1.12, (.45, .55), (.55, .5)),   # the money flies out of the window
-    ("27", 71.61, 1.00, 1.22, (.35, .58), (.36, .62)),  # the empty wallet
-    ("28", 75.61, 1.12, 1.00, (.5, .5), (.5, .52)),     # personal best
-    ("29", 78.38, 1.00, 1.16, (.5, .6), (.5, .62)),     # packed train
+    ("27", 71.61, 1.00, 1.06, (.35, .25), (.36, .28)),  # the empty wallet
+    ("28", 75.61, 1.00, 1.06, (.5, .25), (.5, .28)),     # personal best
+    ("29", 78.38, 1.00, 1.06, (.5, .25), (.5, .28)),     # packed train
     ("30", 81.26, 1.10, 1.00, (.7, .66), (.6, .62)),    # asleep in his clothes
     ("31", 83.66, 1.16, 1.00, (.3, .6), (.4, .58)),     # living on the train
-    ("32", 85.26, 1.00, 1.14, (.4, .62), (.45, .68)),   # 7-1: the fallen ice cream
-    ("33", 88.82, 1.00, 1.18, (.55, .6), (.5, .72)),    # to the spilled coffee
+    ("32", 85.26, 1.00, 1.06, (.4, .25), (.45, .28)),   # 7-1: the fallen ice cream
+    ("33", 88.82, 1.00, 1.06, (.55, .25), (.5, .28)),    # to the spilled coffee
     ("34", 90.20, 1.12, 1.00, (.45, .6), (.5, .58)),    # Thursday football
-    ("35", 94.12, 1.00, 1.14, (.5, .5), (.5, .62)),     # down to the knees
-    ("36", 96.32, 1.16, 1.00, (.75, .62), (.6, .58)),   # the pension slip
+    ("35", 94.12, 1.00, 1.06, (.5, .25), (.5, .28)),     # down to the knees
+    ("36", 96.32, 1.00, 1.06, (.75, .25), (.6, .28)),   # the pension slip
     ("37", 100.68, 1.00, 1.14, (.5, .55), (.5, .58)),   # the farewell cake
     ("38", 102.32, 1.00, 1.12, (.5, .52), (.55, .55)),  # iced mate on the beach
-    ("39", 105.30, 1.10, 1.00, (.7, .5), (.5, .55)),    # yelling at the TV
+    ("39", 105.30, 1.00, 1.06, (.7, .25), (.5, .28)),    # yelling at the TV
     ("40", 107.66, 1.00, 1.18, (.5, .62), (.45, .68)),  # the first grandchild
     ("41", 111.14, 1.00, 1.20, (.45, .5), (.48, .55)),  # the same shop, the same onesie (cut 11 callback)
     ("42", 114.90, 1.10, 1.00, (.4, .75), (.45, .7)),   # the sock ball
@@ -157,26 +157,25 @@ def c_6(l): card2(l, "YOUR JOB", "BRING THE 6TH", 3, AMBER, big_size=124)
 def c_2000(l): money(l, "HALF THE FAMILIES LIVE ON", "< 2,000 R$ / MONTH", "≈ $360 / MONTH", 4, 92)   # 5.54 R$ = 1 USD (BCB PTAX, 2026-11-27)
 FLA_R, FLA_K = (196, 32, 40), (24, 22, 24)
 FLU_M, FLU_G, FLU_W = (122, 30, 52), (24, 104, 66), (240, 236, 226)
-def vs_card(l, small=False):   # Flamengo vs Fluminense: two striped panels, the names, and a VS seal stamped in the middle
-    y0, h = (Y0, 330) if not small else (Y0, 250)
+def vs_card(l, small=False):   # Flamengo vs Fluminense: two striped panels, the names on a cream band below, a VS seal stamped between them
     from PIL import Image as _I
+    h = 190 if not small else 150; y0 = Y0
+    card(l, (100, y0 - 10, 980, y0 + h + 96), seed=31)
     left = _I.new("RGBA", (420, h)); dl = ImageDraw.Draw(left)
-    for k in range(0, h, 44): dl.rectangle([0, k, 420, k + 22], fill=FLA_R + (255,)); dl.rectangle([0, k + 22, 420, k + 44], fill=FLA_K + (255,))
+    for k in range(0, h, 38): dl.rectangle([0, k, 420, k + 19], fill=FLA_R + (255,)); dl.rectangle([0, k + 19, 420, k + 38], fill=FLA_K + (255,))
     right = _I.new("RGBA", (420, h)); dr = ImageDraw.Draw(right)
-    for k, c in enumerate([FLU_M, FLU_W, FLU_G, FLU_W] * 30): dr.rectangle([k * 28, 0, k * 28 + 28, h], fill=c + (255,))
-    card(l, (100, y0 - 10, 980, y0 + h + 10), seed=31)
-    mask = _I.new("L", (420, h), 0); ImageDraw.Draw(mask).rounded_rectangle([0, 0, 419, h - 1], 22, fill=255)
+    for k, c in enumerate([FLU_M, FLU_W, FLU_G, FLU_W] * 30): dr.rectangle([k * 26, 0, k * 26 + 26, h], fill=c + (255,))
+    mask = _I.new("L", (420, h), 0); ImageDraw.Draw(mask).rounded_rectangle([0, 0, 419, h - 1], 20, fill=255)
     l.paste(left, (110, y0), mask); l.paste(right, (550, y0), mask)
-    fs = 74 if not small else 60
-    outlined(l, (320, y0 + h / 2), "FLAMENGO", F_BIG(fs), fill=CREAM, sw=8)
-    outlined(l, (760, y0 + h / 2), "FLUMINENSE", F_BIG(fs - 8), fill=CREAM, sw=8)
+    outlined(l, (320, y0 + h + 46), "FLAMENGO", F_BIG(58), fill=FLA_R, sw=0, shadow=False)
+    outlined(l, (760, y0 + h + 46), "FLUMINENSE", F_BIG(58), fill=FLU_M, sw=0, shadow=False)
 def c_vs(l): vs_card(l)
 def c_vs2(l): vs_card(l, True)
 def vs_seal(cy):
     def b(l):
-        r = 92; card(l, (540 - r, cy - r, 540 + r, cy + r), fill=AMBER, seed=9)
+        r = 74; card(l, (540 - r, cy - r, 540 + r, cy + r), fill=AMBER, seed=9)
         ImageDraw.Draw(l).ellipse([540 - r - 6, cy - r - 6, 540 + r + 6, cy + r + 6], outline=INK + (255,), width=10)
-        outlined(l, (540, cy + 6), "VS", F_BIG(120), fill=CREAM, sw=9)
+        outlined(l, (540, cy + 6), "VS", F_BIG(96), fill=CREAM, sw=8)
     return b
 def c_gate(l): card2(l, "THE GATES CLOSE", "1:00 PM SHARP", 13, BRICK, big_size=118)
 def c_late(l): card2(l, "TV FILMS EVERYONE AT", "1:01 PM", 14, AMBER, big_size=140)
@@ -215,12 +214,12 @@ def draw_age(fr, t):
 OV = [("shade1", shade, 5.6, LOOP_T, False)] + [(k, fn, SH(a), SH(b) if b else LOOP_T, pop) for k, fn, a, b, pop in [
     ("55", c_55, 4.18, 8.6, True), ("hexa", c_hexa, 16.3, 18.55, True), ("5", c_5, 19.46, 20.7, True), ("6", c_6, 21.78, 22.95, True),
     ("2000", c_2000, 25.88, 28.7, True),
-    ("vs", c_vs, 43.59, 47.6, True), ("vsseal", vs_seal(Y0 + 165), 43.95, 47.6, True),
+    ("vs", c_vs, 43.59, 47.6, True), ("vsseal", vs_seal(Y0 + 95), 43.95, 47.6, True),
     ("gate", c_gate, 52.94, 55.4, True), ("late", c_late, 58.34, 61.3, True),
     ("t800", c_t800, 65.05, 66.95, True), ("t803", c_t803, 66.97, 71.55, True), ("t816", c_t816, 71.97, 73.55, True), ("t819", c_t819, 73.57, 75.55, True),
     ("19", c_19, 75.61, 78.3, True), ("2h", c_2h, 78.62, 81.2, True), ("71", c_71, 87.94, 90.15, True), ("knees", c_knees, 91.32, 94.1, True),
     ("pen", c_pen, 98.8, 100.6, True), ("prio", c_prio, 113.94, 114.85, True),
-    ("vs2", c_vs2, 116.82, 118.5, True), ("vsseal2", vs_seal(Y0 + 125), 117.1, 118.5, True)]] + [("end", c_end, LOOP_T, END - .35, True)]
+    ("vs2", c_vs2, 116.82, 118.5, True), ("vsseal2", vs_seal(Y0 + 75), 117.1, 118.5, True)]] + [("end", c_end, LOOP_T, END - .35, True)]
 PH = [(0.0, "Where will you be born today?"), (1.68, "Let's spin the wheel."), (3.12, "...Brazil!"),
  (4.08, "Out of every 55 babies born on Earth,"), (7.12, "one is born here."), (8.64, "Today, that one is you."),
  (11.16, "Welcome to Rio de Janeiro."), (13.26, "Before you're even born,"), (14.78, "Mom writes on her belly:"),
