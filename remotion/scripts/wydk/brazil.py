@@ -41,25 +41,58 @@ def outlined(layer, xy, text, font, fill=CREAM, stroke=INK, sw=8, anchor="mm", s
 FPS = 30
 PAD_AT, PAD = 2.88, 1.5   # 1.5 s of silence was added to the narration before "...Brazil!" so the wheel can spin
 def SH(t): return t + (PAD if t > PAD_AT else 0)   # narration (ASR) time -> video time
-END = float(os.environ.get("BR_END", "37.8"))      # the first 30 s after the globe (preview); the full film sets BR_END
+END = float(os.environ.get("BR_END", "130.2"))     # full film; BR_END=37.8 renders the 30 s preview
 GLOBE_END, GLOBE_N = 5.6, 168
-LOOP_T = 999
+LOOP_T = SH(124.93)   # closing card over the opening globe; the last frame lands on globe frame 0 so the video loops
 # Lemo-Opuscar camera grammar: every shot has a motivated move (start zoom, end zoom, start focus, end focus), not a stock in/out.
-_SH = [   # (picture, narration time it starts on, z0, z1, focus0, focus1)
+_SH = [   # (picture = cut number, narration time it starts on, z0, z1, focus0, focus1)
     ("01", 4.08, 1.00, 1.16, (.45, .62), (.42, .66)),   # push toward the newborn
     ("02", 7.12, 1.14, 1.00, (.6, .55), (.5, .5)),      # pull back from the bay to the empty crib
     ("03", 8.64, 1.00, 1.18, (.5, .62), (.5, .64)),     # push into the parents' faces
     ("04", 11.16, 1.16, 1.02, (.3, .5), (.55, .45)),    # drift across the city to the Sugarloaf
     ("05", 13.26, 1.00, 1.30, (.6, .62), (.62, .64)),   # push to the brush on the belly
-    ("06", 16.30, 1.00, 1.10, (.5, .40), (.56, .42)),   # slide along the row of stars to the empty one (card sits low here: the face is up top)
+    ("06", 16.30, 1.00, 1.10, (.5, .40), (.56, .42)),   # slide along the row of stars to the empty one
     ("07", 18.62, 1.10, 1.00, (.4, .5), (.5, .5)),      # pull back from Dad's hands to the room
-    ("08", 20.78, 1.15, 2.30, (.5, .55), (.47, .63)),      # the baby is small: a long push into the crib
+    ("08", 20.78, 1.15, 2.30, (.5, .55), (.47, .63)),   # the baby is small: a long push into the crib
     ("09", 23.02, 1.12, 1.00, (.4, .6), (.45, .58)),    # the family walks in
     ("10", 25.12, 1.00, 1.08, (.6, .43), (.64, .45)),   # push to the counted coins, faces kept under the card
     ("11", 28.76, 1.00, 1.20, (.45, .5), (.48, .55)),   # push to the onesie
     ("12", 31.96, 1.10, 1.14, (.35, .58), (.8, .6)),    # pan from Mom to the baby in the onesie
     ("13", 33.12, 1.18, 1.00, (.48, .56), (.5, .52)),   # pull back from the boy into the street
-    ("END", 99.0, 1, 1, (.5, .5), (.5, .5)),
+    ("14", 36.60, 1.00, 1.22, (.5, .66), (.48, .76)),   # down to the ball between the flip-flops
+    ("15", 38.75, 1.15, 1.00, (.5, .7), (.5, .62)),     # the goal: pull back to the cheering street
+    ("16", 39.75, 1.00, 1.15, (.4, .72), (.56, .78)),   # to the fallen flip-flop
+    ("17", 41.87, 1.00, 1.14, (.5, .62), (.52, .62)),   # VS: the two shirts
+    ("18", 44.87, 1.12, 1.00, (.4, .64), (.5, .6)),     # Sunday lunch, back to back
+    ("19", 47.67, 1.00, 1.15, (.5, .64), (.5, .66)),    # dinner, made up
+    ("20", 49.95, 1.00, 1.18, (.5, .62), (.5, .68)),    # the run to the gate
+    ("21", 52.70, 1.10, 1.00, (.6, .5), (.45, .55)),    # the gate swings shut
+    ("22", 55.50, 1.00, 1.14, (.4, .6), (.6, .6)),      # the crew films the late ones
+    ("23", 59.30, 1.00, 1.22, (.6, .5), (.65, .52)),    # push to the face behind the bars
+    ("24", 61.34, 1.12, 1.00, (.55, .55), (.5, .55)),   # first job
+    ("25", 64.25, 1.00, 1.20, (.72, .6), (.75, .58)),   # 8:00: the phone
+    ("26", 67.45, 1.00, 1.12, (.45, .55), (.55, .5)),   # the money flies out of the window
+    ("27", 71.61, 1.00, 1.22, (.35, .58), (.36, .62)),  # the empty wallet
+    ("28", 75.61, 1.12, 1.00, (.5, .5), (.5, .52)),     # personal best
+    ("29", 78.38, 1.00, 1.16, (.5, .6), (.5, .62)),     # packed train
+    ("30", 81.26, 1.10, 1.00, (.7, .66), (.6, .62)),    # asleep in his clothes
+    ("31", 83.66, 1.16, 1.00, (.3, .6), (.4, .58)),     # living on the train
+    ("32", 85.26, 1.00, 1.14, (.4, .62), (.45, .68)),   # 7-1: the fallen ice cream
+    ("33", 88.82, 1.00, 1.18, (.55, .6), (.5, .72)),    # to the spilled coffee
+    ("34", 90.20, 1.12, 1.00, (.45, .6), (.5, .58)),    # Thursday football
+    ("35", 94.12, 1.00, 1.14, (.5, .5), (.5, .62)),     # down to the knees
+    ("36", 96.32, 1.16, 1.00, (.75, .62), (.6, .58)),   # the pension slip
+    ("37", 100.68, 1.00, 1.14, (.5, .55), (.5, .58)),   # the farewell cake
+    ("38", 102.32, 1.00, 1.12, (.5, .52), (.55, .55)),  # iced mate on the beach
+    ("39", 105.30, 1.10, 1.00, (.7, .5), (.5, .55)),    # yelling at the TV
+    ("40", 107.66, 1.00, 1.18, (.5, .62), (.45, .68)),  # the first grandchild
+    ("41", 111.14, 1.00, 1.20, (.45, .5), (.48, .55)),  # the same shop, the same onesie (cut 11 callback)
+    ("42", 114.90, 1.10, 1.00, (.4, .75), (.45, .7)),   # the sock ball
+    ("43", 116.58, 1.00, 1.12, (.6, .62), (.65, .64)),  # the table in two colours
+    ("44", 118.58, 1.12, 1.00, (.5, .6), (.5, .55)),    # the whole hill watching
+    ("45", 120.65, 1.00, 1.10, (.45, .45), (.5, .42)),  # Rio is still beautiful
+    ("46", 123.05, 1.10, 1.00, (.5, .62), (.5, .58)),   # on the sand with the grandchild
+    ("END", 999.0, 1, 1, (.5, .5), (.5, .5)),
 ]
 SHOTS = [(n, max(GLOBE_END, SH(a)), z0, z1, f0, f1) for n, a, z0, z1, f0, f1 in _SH]
 WIPE = .32   # Lemo-Opuscar ink-pull cut: the next picture is pulled over the last one with a ragged ink front
@@ -122,13 +155,48 @@ def c_hexa(l):   # printed low: in this close-up Mom's face fills the top of the
 def c_5(l): card2(l, "BRAZIL HAS", "5 WORLD CUPS", 2, SAGE, big_size=116)
 def c_6(l): card2(l, "YOUR JOB", "BRING THE 6TH", 3, AMBER, big_size=124)
 def c_2000(l): money(l, "HALF THE FAMILIES LIVE ON", "< 2,000 R$ / MONTH", "≈ $360 / MONTH", 4, 92)   # 5.54 R$ = 1 USD (BCB PTAX, 2026-11-27)
+FLA_R, FLA_K = (196, 32, 40), (24, 22, 24)
+FLU_M, FLU_G, FLU_W = (122, 30, 52), (24, 104, 66), (240, 236, 226)
+def vs_card(l, small=False):   # Flamengo vs Fluminense: two striped panels, the names, and a VS seal stamped in the middle
+    y0, h = (Y0, 330) if not small else (Y0, 250)
+    from PIL import Image as _I
+    left = _I.new("RGBA", (420, h)); dl = ImageDraw.Draw(left)
+    for k in range(0, h, 44): dl.rectangle([0, k, 420, k + 22], fill=FLA_R + (255,)); dl.rectangle([0, k + 22, 420, k + 44], fill=FLA_K + (255,))
+    right = _I.new("RGBA", (420, h)); dr = ImageDraw.Draw(right)
+    for k, c in enumerate([FLU_M, FLU_W, FLU_G, FLU_W] * 30): dr.rectangle([k * 28, 0, k * 28 + 28, h], fill=c + (255,))
+    card(l, (100, y0 - 10, 980, y0 + h + 10), seed=31)
+    mask = _I.new("L", (420, h), 0); ImageDraw.Draw(mask).rounded_rectangle([0, 0, 419, h - 1], 22, fill=255)
+    l.paste(left, (110, y0), mask); l.paste(right, (550, y0), mask)
+    fs = 74 if not small else 60
+    outlined(l, (320, y0 + h / 2), "FLAMENGO", F_BIG(fs), fill=CREAM, sw=8)
+    outlined(l, (760, y0 + h / 2), "FLUMINENSE", F_BIG(fs - 8), fill=CREAM, sw=8)
+def c_vs(l): vs_card(l)
+def c_vs2(l): vs_card(l, True)
+def vs_seal(cy):
+    def b(l):
+        r = 92; card(l, (540 - r, cy - r, 540 + r, cy + r), fill=AMBER, seed=9)
+        ImageDraw.Draw(l).ellipse([540 - r - 6, cy - r - 6, 540 + r + 6, cy + r + 6], outline=INK + (255,), width=10)
+        outlined(l, (540, cy + 6), "VS", F_BIG(120), fill=CREAM, sw=9)
+    return b
+def c_gate(l): card2(l, "THE GATES CLOSE", "1:00 PM SHARP", 13, BRICK, big_size=118)
+def c_late(l): card2(l, "TV FILMS EVERYONE AT", "1:01 PM", 14, AMBER, big_size=140)
+def c_t800(l): card2(l, "8:00", "SALARY IN", 15, SAGE, big_size=120)
+def c_t803(l): card2(l, "8:03 · 8:09", "PIX · POWER · RENT", 16, AMBER, big_size=86)
+def c_t816(l): card2(l, "8:16", "CREDIT CARD", 17, AMBER, big_size=120)
+def c_t819(l): card2(l, "8:19", "BROKE", 18, BRICK, big_size=150)
+def c_19(l): card2(l, "A PERSONAL BEST", "19 MINUTES", 19, AMBER, big_size=130)
+def c_2h(l): card2(l, "YOUR COMMUTE", "2 HOURS / DAY", 20, BRICK, big_size=112)
+def c_71(l): card3(l, "A REALLY BAD DAY =", "\"A 7–1\"", "Brazil's worst World Cup loss (2014)", 22, big_size=130)
+def c_knees(l): card2(l, "THURSDAY NIGHT", "FOOTBALL", 23, SAGE, big_size=140)
+def c_pen(l): money(l, "YOUR PENSION", "≈ 1,900 R$ / MONTH", "≈ $340 / MONTH", 24, 92)
+def c_prio(l): card2(l, "BEFORE THE DIAPERS", "PRIORITIES.", 25, AMBER, big_size=130)
 def c_end(l):
     card(l, (110, 560, 970, 1060), seed=21); outlined(l, (540, 680), "WHICH COUNTRY", F_BIG(100), fill=CREAM); outlined(l, (540, 810), "NEXT?", F_BIG(150), fill=AMBER)
     outlined(l, (540, 960), "Tell us in the comments", F_HAND(70), fill=INK, sw=0, shadow=False)
 
 
 # ---------- AGE badge: wide "AGE n", centred on the top card's top-left corner (x=210, y=330), about 300 x 124
-AGES = [(SH(23.02), 0), (SH(33.12), 7)]
+AGES = [(SH(23.02), 0), (SH(33.12), 7), (SH(41.87), 10), (SH(49.95), 18), (SH(61.34), 22), (SH(90.2), 30), (SH(96.32), 65), (SH(107.66), 70)]
 BADGE = {}
 def badge_layer(n):
     if n not in BADGE:
@@ -144,16 +212,38 @@ def draw_age(fr, t):
     if abs(s - 1) > .005: l = l.resize((int(l.width * s), int(l.height * s)), Image.BILINEAR)
     fr.alpha_composite(l, (int(210 - l.width / 2), int(330 - l.height / 2)))
 
-OV = [("shade1", shade, 5.6, LOOP_T, False)] + [(k, fn, SH(a), SH(b), True) for k, fn, a, b in [
-    ("55", c_55, 4.18, 8.6), ("hexa", c_hexa, 16.3, 18.55), ("5", c_5, 19.46, 20.7), ("6", c_6, 21.78, 22.95), ("2000", c_2000, 25.88, 28.7)]]
+OV = [("shade1", shade, 5.6, LOOP_T, False)] + [(k, fn, SH(a), SH(b) if b else LOOP_T, pop) for k, fn, a, b, pop in [
+    ("55", c_55, 4.18, 8.6, True), ("hexa", c_hexa, 16.3, 18.55, True), ("5", c_5, 19.46, 20.7, True), ("6", c_6, 21.78, 22.95, True),
+    ("2000", c_2000, 25.88, 28.7, True),
+    ("vs", c_vs, 43.59, 47.6, True), ("vsseal", vs_seal(Y0 + 165), 43.95, 47.6, True),
+    ("gate", c_gate, 52.94, 55.4, True), ("late", c_late, 58.34, 61.3, True),
+    ("t800", c_t800, 65.05, 66.95, True), ("t803", c_t803, 66.97, 71.55, True), ("t816", c_t816, 71.97, 73.55, True), ("t819", c_t819, 73.57, 75.55, True),
+    ("19", c_19, 75.61, 78.3, True), ("2h", c_2h, 78.62, 81.2, True), ("71", c_71, 87.94, 90.15, True), ("knees", c_knees, 91.32, 94.1, True),
+    ("pen", c_pen, 98.8, 100.6, True), ("prio", c_prio, 113.94, 114.85, True),
+    ("vs2", c_vs2, 116.82, 118.5, True), ("vsseal2", vs_seal(Y0 + 125), 117.1, 118.5, True)]] + [("end", c_end, LOOP_T, END - .35, True)]
 PH = [(0.0, "Where will you be born today?"), (1.68, "Let's spin the wheel."), (3.12, "...Brazil!"),
  (4.08, "Out of every 55 babies born on Earth,"), (7.12, "one is born here."), (8.64, "Today, that one is you."),
  (11.16, "Welcome to Rio de Janeiro."), (13.26, "Before you're even born,"), (14.78, "Mom writes on her belly:"),
  (16.3, "\"Born a six-time champion.\""), (18.62, "Brazil has five World Cups."), (20.78, "You're expected to bring the sixth."),
  (23.02, "Day one."), (23.8, "Half the families here live on"), (25.52, "less than 2,000 reais a month."), (27.72, "Yours too."),
  (28.76, "Dad still buys a Flamengo onesie"), (30.72, "before the diapers."), (31.96, "Priorities."),
- (33.12, "Age seven."), (34.2, "Your first ball is a bundle of socks."), (36.6, "Your goalposts are two flip-flops.")]
-CAPS = [(txt, SH(a) + .1, (SH(PH[i + 1][0]) + .05 if i + 1 < len(PH) else SH(38.5))) for i, (a, txt) in enumerate(PH)]
+ (33.12, "Age seven."), (34.2, "Your first ball is a bundle of socks."), (36.6, "Your goalposts are two flip-flops."),
+ (38.75, "You score."), (39.75, "The flip-flops disagree."), (41.87, "Age ten."), (42.83, "Your cousin turns Fluminense."),
+ (44.87, "Every Sunday lunch, you two stop speaking."), (47.67, "Every Sunday dinner, you make up."),
+ (49.95, "Age eighteen. The national exam."), (52.7, "The gates close at 1 p.m. sharp."), (55.5, "Every year, TV crews film"),
+ (57.42, "the people who arrive at 1:01."), (59.3, "This year, you're the star."), (61.34, "Age twenty-two. Your first job."),
+ (64.25, "Payday."), (65.05, "8:00: salary in."), (66.97, "8:03: Pix to Mom."), (68.89, "8:09: power, water, rent."),
+ (71.61, "8:16: credit card."), (73.57, "8:19: broke."), (75.61, "Nineteen minutes."), (77.1, "A personal best."),
+ (78.38, "You commute two hours a day. Standing."), (81.26, "You don't live at home."), (82.54, "You sleep there."),
+ (83.66, "You live on the train."), (85.26, "When a day goes really wrong,"), (87.02, "you call it \"a 7-1.\""), (88.82, "You'll say it a lot."),
+ (90.2, "Age thirty."), (91.32, "Thursday night is still football with friends."), (94.12, "Your knees retire before you do."),
+ (96.32, "Age sixty-five."), (97.88, "Your pension: about 1,900 reais."), (100.68, "You retire on Friday."),
+ (102.32, "On Monday, you're selling iced mate on the beach."), (105.3, "On Sunday, you're yelling at the TV."),
+ (107.66, "Age seventy."), (109.14, "Your first grandchild is born."), (111.14, "You buy the Flamengo onesie"), (112.74, "before the diapers."),
+ (113.94, "Priorities."), (114.9, "A ball made of socks."), (116.58, "A table split in two colors."), (118.58, "Ninety minutes, every Sunday."),
+ (120.65, "Rio is still beautiful."), (123.05, "That was your life in Brazil."),
+ (124.93, "Which country should we do next?"), (126.61, "Tell us in the comments.")]
+CAPS = [(txt, SH(a) + .1, (SH(PH[i + 1][0]) + .05 if i + 1 < len(PH) else SH(128.0))) for i, (a, txt) in enumerate(PH)]
 CAP_L = {}
 def caption(fr, t, y0):
     for i, (txt, a, b) in enumerate(CAPS):
@@ -180,7 +270,7 @@ for i in range(n0, n1):
         u = (t - LOOP_T) / (END - 1 / FPS - LOOP_T); z = 1 + .1 * (1 - eio(u))
         g = G0.resize((W, H), Image.BILINEAR, box=(W / 2 - W / z / 2, H / 2 - H / z / 2, W / 2 + W / z / 2, H / 2 + H / z / 2))
         a = min(1, (t - LOOP_T) / .5)
-        if a < 1: fr = bg_frame("13", 1, 1, 1, (.5, .5), (.5, .5)); fr = Image.blend(fr, g, a)
+        if a < 1: fr = bg_frame("46", 1, 1.0, 1.0, (.5, .58), (.5, .58)); fr = Image.blend(fr, g, a)
         else: fr = g
     else:
         k = max(j for j, s in enumerate(SHOTS) if s[1] <= t); n, a, z0, z1, f0, f1 = SHOTS[k]; b = SHOTS[k + 1][1]
@@ -194,7 +284,7 @@ for i in range(n0, n1):
     for key, bld, a, b, pop in OV:
         if a <= t < b:
             put(fr, key, bld, t - a, b - a, pop)
-            if not key.startswith("shade") and key not in ("end", "hexa"): low = max(low, L[key][1][3] if L[key][1] else 0)
+            if not key.startswith("shade") and key not in ("end", "hexa") and not key.startswith("vsseal"): low = max(low, L[key][1][3] if L[key][1] else 0)
     if t < LOOP_T: caption(fr, t, low - 85)   # caption right under the card: the faces start lower
     elif t < END - .35: caption(fr, t, 1100)
     draw_age(fr, t)
