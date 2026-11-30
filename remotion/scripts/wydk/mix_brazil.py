@@ -87,6 +87,6 @@ for a, b in ((15.8, 16.3), (31.5, 31.96), (73.1, 73.57), (113.5, 113.94), (120.2
     w = np.clip(np.minimum((t - (A - .15)) / .15, ((B_ + .25) - t) / .25), 0, 1); duck = np.where(m, duck * (1 - .85 * w), duck)
 mus = np.zeros((N, 2), np.float32); mus[i0:] = loop[:N - i0]
 g *= np.clip((END - t) / 1.0, 0, 1)
-# 2026-11-30 owner: no sound effects in this episode (he adds popular local sounds himself): narration + channel BGM only
-mix = nar + mus * (g * duck)[:, None]
+# 2026-11-30 owner: no BGM in this episode (he adds a popular local track himself): narration + sound effects + ambience
+mix = nar + fx + amb
 sf.write(OUT, mix / max(1, np.abs(mix).max() / .95), SR); print('ok', round(N / SR, 2))
