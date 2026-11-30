@@ -51,11 +51,11 @@ _SH = [   # (picture, narration time it starts on, z0, z1, focus0, focus1)
     ("03", 8.64, 1.00, 1.18, (.5, .62), (.5, .64)),     # push into the parents' faces
     ("04", 11.16, 1.16, 1.02, (.3, .5), (.55, .45)),    # drift across the city to the Sugarloaf
     ("05", 13.26, 1.00, 1.30, (.6, .62), (.62, .64)),   # push to the brush on the belly
-    ("06", 16.30, 1.08, 1.22, (.5, .66), (.56, .66)),   # slide along the row of stars to the empty one
+    ("06", 16.30, 1.00, 1.10, (.5, .40), (.56, .42)),   # slide along the row of stars to the empty one (card sits low here: the face is up top)
     ("07", 18.62, 1.10, 1.00, (.4, .5), (.5, .5)),      # pull back from Dad's hands to the room
-    ("08", 20.78, 1.00, 1.75, (.5, .5), (.5, .6)),      # the baby is small: a long push into the crib
+    ("08", 20.78, 1.15, 2.30, (.5, .55), (.47, .63)),      # the baby is small: a long push into the crib
     ("09", 23.02, 1.12, 1.00, (.4, .6), (.45, .58)),    # the family walks in
-    ("10", 25.12, 1.00, 1.22, (.62, .6), (.66, .62)),   # push to the counted coins
+    ("10", 25.12, 1.00, 1.08, (.6, .43), (.64, .45)),   # push to the counted coins, faces kept under the card
     ("11", 28.76, 1.00, 1.20, (.45, .5), (.48, .55)),   # push to the onesie
     ("12", 31.96, 1.10, 1.14, (.35, .58), (.8, .6)),    # pan from Mom to the baby in the onesie
     ("13", 33.12, 1.18, 1.00, (.48, .56), (.5, .52)),   # pull back from the boy into the street
@@ -116,7 +116,9 @@ def money(l, title, big, usd, seed, big_size):   # ruble figure + the dollar val
     card(l, (110, Y0, 970, Y0 + 390), seed=seed); outlined(l, (540, Y0 + 98), title, F_HAND(62), fill=INK, sw=0, shadow=False)
     outlined(l, (540, Y0 + 195), big, F_BIG(big_size), fill=AMBER); outlined(l, (540, Y0 + 310), usd, F_BIG(88), fill=CREAM, sw=8)
 def c_55(l): card3(l, "OUT OF EVERY", "1 IN 55", "babies on Earth", 11, big_size=140)
-def c_hexa(l): card2(l, "WRITTEN ON MOM'S BELLY", "BORN A 6-TIME CHAMPION", 13, AMBER, big_size=78)
+def c_hexa(l):   # printed low: in this close-up Mom's face fills the top of the frame
+    card(l, (110, 1300, 970, 1530), seed=13); outlined(l, (540, 1360), "WRITTEN ON MOM'S BELLY", F_HAND(62), fill=INK, sw=0, shadow=False)
+    outlined(l, (540, 1458), "BORN A 6-TIME CHAMPION", F_BIG(78), fill=AMBER)
 def c_5(l): card2(l, "BRAZIL HAS", "5 WORLD CUPS", 2, SAGE, big_size=116)
 def c_6(l): card2(l, "YOUR JOB", "BRING THE 6TH", 3, AMBER, big_size=124)
 def c_2000(l): money(l, "HALF THE FAMILIES LIVE ON", "< 2,000 R$ / MONTH", "≈ $360 / MONTH", 4, 92)   # 5.54 R$ = 1 USD (BCB PTAX, 2026-11-27)
@@ -192,7 +194,7 @@ for i in range(n0, n1):
     for key, bld, a, b, pop in OV:
         if a <= t < b:
             put(fr, key, bld, t - a, b - a, pop)
-            if not key.startswith("shade") and key != "end": low = max(low, L[key][1][3] if L[key][1] else 0)
+            if not key.startswith("shade") and key not in ("end", "hexa"): low = max(low, L[key][1][3] if L[key][1] else 0)
     if t < LOOP_T: caption(fr, t, low - 85)   # caption right under the card: the faces start lower
     elif t < END - .35: caption(fr, t, 1100)
     draw_age(fr, t)
