@@ -23,6 +23,9 @@ def gull(d=.45):   # a seagull's cry: a falling squawk with a rough edge
 def horn(d=.35, f0=410):   # a car horn: two detuned tones, softened
     tt = S.t_(d); x = np.sign(np.sin(2 * np.pi * f0 * tt)) + np.sign(np.sin(2 * np.pi * f0 * 1.26 * tt))
     return S.lp(x, 1800) * np.minimum(1, tt / .02) * np.minimum(1, (d - tt) / .04)
+def ferry_horn(d=1.8):   # owner picked this one from the Lemo-built samples (2026-12-01): a low ship's horn at the start of the ferry scene
+    tt = S.t_(d); x = np.sin(2 * np.pi * 140 * tt) + .6 * np.sin(2 * np.pi * 280 * tt) + .3 * np.sin(2 * np.pi * 420 * tt)
+    return S.lp(x, 900) * np.minimum(1, tt / .15) * np.minimum(1, (d - tt) / .4) + S.rumble(d) * .1
 def murmur(d):   # a room full of people talking
     return S.bp(S.noise(d), 300, 1400) * (1 + .5 * np.sin(2 * np.pi * 2.3 * S.t_(d)) * np.sin(2 * np.pi * .7 * S.t_(d)))
 # --- the series' roulette, card pops, age chime
@@ -74,7 +77,7 @@ F = [
     (63.4, S.creak(), -24, .3),
     (72.0, S.thump(f=120), -20, 0), (72.3, S.clack(1.2), -28, .1),
     (77.6, murmur(1.2), -26, 0),
-    (82.0, gull(), -28, .4), (83.3, gull(.3), -32, -.3),
+    (81.4, ferry_horn(), -20, -.2), (82.6, gull(), -28, .4), (83.3, gull(.3), -32, -.3),
     (84.3, S.whoosh(.3), -22, .3), (84.6, gull(.5), -22, .4),
     (87.6, S.click(2.4), -30, .3), (88.1, S.click(2.4), -30, .3), (88.6, S.click(2.4), -30, .3), (89.1, S.click(2.4), -30, .3),
     (90.3, S.step(), -25, -.2), (90.8, S.step(), -25, -.1),
