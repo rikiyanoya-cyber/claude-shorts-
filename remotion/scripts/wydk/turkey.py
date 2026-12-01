@@ -54,7 +54,7 @@ _SH = [   # (picture = cut number, narration time it starts on, z0, z1, focus0, 
     ("07", 20.35, 1.00, 1.10, (.45, .55), (.5, .60)),   # the pointing ring
     ("08", 23.07, 1.10, 1.00, (.45, .62), (.5, .60)),   # parents out of the door
     ("09", 25.59, 1.00, 1.12, (.40, .60), (.42, .62)),  # Grandma and the toddler
-    ("10", 27.35, 1.00, 1.12, (.5, .62), (.45, .66)),   # along the row of tea glasses
+    ("10", 27.35, 1.00, 1.06, (.5, .45), (.47, .47)),   # along the row of tea glasses
     ("11", 29.08, 1.00, 1.12, (.45, .62), (.42, .65)),  # the plate and the full belly
     ("12", 31.08, 1.12, 1.00, (.35, .80), (.5, .65)),   # from the crying boy out to the street
     ("13", 34.08, 1.00, 1.10, (.30, .70), (.30, .72)),  # Grandma charges out with the bottle
@@ -66,7 +66,7 @@ _SH = [   # (picture = cut number, narration time it starts on, z0, z1, focus0, 
     ("19", 50.56, 1.10, 1.00, (.5, .60), (.5, .58)),    # first desk
     ("20", 53.40, 1.00, 1.06, (.55, .43), (.58, .45)),   # the banknotes (faces kept under the card)
     ("21", 56.40, 1.00, 1.04, (.45, .43), (.5, .44)),   # the same notes into the landlord's hand (faces under the card)
-    ("22", 60.68, 1.10, 1.00, (.5, .60), (.5, .58)),    # the balance and the empty wallet
+    ("22", 60.68, 1.06, 1.00, (.5, .42), (.5, .43)),    # the balance and the empty wallet
     ("23", 63.12, 1.00, 1.14, (.6, .65), (.75, .68)),   # to the man in the child's bed
     ("24", 65.96, 1.00, 1.04, (.5, .43), (.5, .45)),    # the lit windows (top row under the card)
     ("25", 68.85, 1.00, 1.10, (.55, .62), (.6, .62)),   # "did you eat?"
@@ -76,19 +76,18 @@ _SH = [   # (picture = cut number, narration time it starts on, z0, z1, focus0, 
     ("29", 77.29, 1.00, 1.04, (.5, .43), (.5, .44)),    # the waving crowd (faces under the card)
     ("30", 78.77, 1.00, 1.10, (.40, .60), (.5, .55)),   # from the photo to the frozen groom
     ("31", 81.21, 1.00, 1.10, (.40, .60), (.40, .62)),  # on the ferry
-    ("32", 84.01, 1.00, 1.12, (.45, .60), (.45, .62)),  # the theft
-    ("33", 87.37, 1.00, 1.12, (.55, .60), (.70, .62)),  # to the seagull with the watch
+    ("32", 84.01, 1.00, 1.06, (.45, .40), (.45, .43)),  # the theft
+    ("33", 87.37, 1.00, 1.08, (.55, .42), (.65, .44)),  # to the seagull with the watch
     ("34", 89.81, 1.10, 1.00, (.30, .75), (.5, .65)),   # stepping over the cat
     ("35", 93.17, 1.12, 1.00, (.5, .65), (.5, .60)),    # the cats own the street
-    ("36", 97.60, 1.00, 1.12, (.45, .75), (.40, .78)),  # the staff at work
+    ("36", 97.60, 1.00, 1.08, (.45, .62), (.42, .64)),  # the staff at work
     ("37", 99.36, 1.00, 1.12, (.6, .60), (.65, .62)),   # the first grandchild
     ("38", 103.08, 1.08, 1.00, (.5, .60), (.5, .57)),   # the room fills again
     ("39", 105.36, 1.00, 1.10, (.5, .55), (.6, .60)),   # and now you point too
     ("40", 108.32, 1.00, 1.10, (.40, .60), (.40, .62)), # you wave them off
-    ("41", 111.44, 1.00, 1.10, (.5, .62), (.40, .65)),  # the same row of tea glasses
+    ("41", 111.44, 1.00, 1.06, (.5, .45), (.45, .47)),  # the same row of tea glasses
     ("42", 113.17, 1.00, 1.12, (.45, .62), (.40, .65)), # the same plate
-    ("43", 114.81, 1.10, 1.00, (.5, .60), (.5, .60)),   # one glass of tea
-    ("44", 116.13, 1.00, 1.12, (.6, .62), (.80, .70)),  # the plate you didn't ask for
+    ("44", 114.81, 1.00, 1.14, (.6, .62), (.80, .70)),  # the plate you didn't ask for (owner: no separate tea-glass shot)
     ("45", 117.81, 1.10, 1.00, (.5, .50), (.5, .50)),   # the city at dusk
     ("46", 120.21, 1.10, 1.00, (.5, .66), (.5, .60)),   # on the ferry with the grandchildren
     ("END", 999.0, 1, 1, (.5, .5), (.5, .5)),
@@ -158,6 +157,7 @@ def c_7in10(l):   # the title sits right of the AGE badge
     outlined(l, (540, Y0 + 200), "7 IN 10", F_BIG(140), fill=AMBER); outlined(l, (540, Y0 + 300), "still live with their parents", F_HAND(60), fill=INK, sw=0, shadow=False)
 def c_500(l): card2(l, "YOUR WEDDING", "500 GUESTS", 8, AMBER, big_size=130)
 def c_11(l): card2(l, "YOU KNOW", "11", 9, BRICK, big_size=160)
+def c_staff(l): card2(l, "YOUR JOB TITLE", "STAFF", 12, SAGE, big_size=150)
 def c_end(l):
     card(l, (110, 560, 970, 1060), seed=21); outlined(l, (540, 680), "WHICH COUNTRY", F_BIG(100), fill=CREAM); outlined(l, (540, 810), "NEXT?", F_BIG(150), fill=AMBER)
     outlined(l, (540, 960), "Tell us in the comments", F_HAND(70), fill=INK, sw=0, shadow=False)
@@ -181,9 +181,99 @@ def draw_age(fr, t):
     fr.alpha_composite(l, (int(210 - l.width / 2), int(330 - l.height / 2)))
 
 OV = [("shade1", shade, 5.6, LOOP_T, False)] + [(k, fn, SH(a), SH(b) if b else LOOP_T, pop) for k, fn, a, b, pop in [
-    ("150", c_150, 4.18, 8.6, True), ("traffic", c_traffic, 15.11, 17.3, True), ("40", c_40, 18.27, 20.3, True),
-    ("exam", c_exam, 44.96, 47.5, True), ("wage", c_wage, 53.4, 56.35, True), ("rent", c_rent, 56.4, 60.6, True),
-    ("7in10", c_7in10, 66.2, 68.8, True), ("500", c_500, 75.49, 77.25, True), ("11", c_11, 77.29, 78.72, True)]] + [("end", c_end, LOOP_T, END - .35, True)]
+    ("150", c_150, 4.18, 8.6, True), ("wage", c_wage, 53.4, 56.35, True), ("rent", c_rent, 56.4, 60.6, True),
+    ("staff", c_staff, 97.6, 99.3, True)]] + [("end", c_end, LOOP_T, END - .35, True)]
+
+# ---------- code-made animated graphics (owner 2026-12-01: "more parts made in code"): count-ups, icon grids, tallies, map tags.
+# Each one = a card base built once + per-frame drawing on a copy, shown with the same fade/pop as the static cards.
+def cnt(k, n, d=1.0): return int(round(n * ease(min(1, max(0, k) / d))))
+def base_card(h, seed):
+    def b(l): card(l, (110, Y0, 970, Y0 + h), seed=seed)
+    return b
+def title(d, txt, y=Y0 + 70, x=540, size=60): d.text((x, y), txt, font=F_HAND(size), anchor="mm", fill=INK + (255,))
+def big(l, txt, y, color=AMBER, size=124): outlined(l, (540, y), txt, F_BIG(size), fill=color)
+def head(d, cx, cy, r, fill, outline=INK):   # the series' round-headed person, as an icon
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=fill + (255,), outline=outline + (255,), width=4)
+    d.rounded_rectangle([cx - r * .9, cy + r * 1.05, cx + r * .9, cy + r * 2.4], int(r * .6), fill=fill + (255,), outline=outline + (255,), width=4)
+def tulip(d, cx, cy, s, full=1.0):   # a Turkish tea glass on its saucer
+    w = 26 * s; h = 56 * s
+    pts = [(cx - w, cy - h), (cx - w * .55, cy - h * .45), (cx - w * .8, cy), (cx + w * .8, cy), (cx + w * .55, cy - h * .45), (cx + w, cy - h)]
+    d.polygon(pts, fill=(250, 246, 236, 255), outline=INK + (255,))
+    top = cy - h * full * .82
+    tea = [(x, max(y, top)) for x, y in pts]; d.polygon(tea, fill=(150, 46, 30, 255))
+    d.line(pts + [pts[0]], fill=INK + (255,), width=4); d.ellipse([cx - w * 1.5, cy - 6 * s, cx + w * 1.5, cy + 8 * s], fill=CREAM + (255,), outline=INK + (255,), width=4)
+def cat(d, cx, cy, r, fill):   # a cat head: circle + two ear triangles + eyes
+    d.polygon([(cx - r * .95, cy - r * .2), (cx - r * .75, cy - r * 1.35), (cx - r * .2, cy - r * .85)], fill=fill + (255,), outline=INK + (255,))
+    d.polygon([(cx + r * .95, cy - r * .2), (cx + r * .75, cy - r * 1.35), (cx + r * .2, cy - r * .85)], fill=fill + (255,), outline=INK + (255,))
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=fill + (255,), outline=INK + (255,), width=4)
+    for ex in (-.38, .38): d.ellipse([cx + ex * r - 6, cy - 8, cx + ex * r + 6, cy + 6], fill=INK + (255,))
+CATC = [(222, 140, 60), (40, 40, 44), (245, 242, 235), (150, 150, 150)]
+def g_traffic(l, d, k):
+    title(d, "STUCK IN TRAFFIC, PER DRIVER", Y0 + 90); big(l, f"{cnt(k, 118, 1.2)} HOURS / YEAR", Y0 + 200, BRICK, 104)
+def g_40(l, d, k):
+    title(d, "DAY ONE", Y0 + 90); big(l, f"{cnt(k, 40, 1.4)} RELATIVES", Y0 + 200, AMBER, 124)
+def g_exam(l, d, k):
+    title(d, "UNIVERSITY EXAM APPLICANTS", Y0 + 90); big(l, f"{cnt(k, 2425560, 1.6):,}", Y0 + 200, AMBER, 130)
+def g_tea(l, d, k):
+    n = min(9, 1 + int(max(0, k) / .17)); title(d, "GLASSES OF TEA TODAY", Y0 + 90, 560, 56)
+    for i in range(n): tulip(d, 190 + i * 87, Y0 + 255, 1.0)
+    outlined(l, (915, Y0 + 92), str(n), F_BIG(84), fill=AMBER)
+def g_balance(l, d, k):   # wage and rent as two bars that grow to the same length, then "LEFT: 0 TL" slams down
+    title(d, "PERFECTLY BALANCED", Y0 + 70, 590); g = ease(min(1, k / .8)); L_ = 560
+    for j, (lab, col) in enumerate((("WAGE", SAGE), ("RENT", BRICK))):
+        y = Y0 + 125 + j * 70; d.text((160, y + 24), lab, font=F_BIG(46), anchor="lm", fill=INK + (255,))
+        d.rounded_rectangle([330, y, 330 + L_, y + 48], 14, outline=INK + (255,), width=4)
+        if g > .02: d.rounded_rectangle([330, y, 330 + L_ * g, y + 48], 14, fill=col + (255,), outline=INK + (255,), width=4)
+    if k > 1.0:
+        s = back((k - 1.0) / .3); f = F_BIG(int(96 * max(.2, s)))
+        outlined(l, (540, Y0 + 330), "LEFT: 0 TL", f, fill=AMBER)
+def g_7in10(l, d, k):
+    title(d, "UNMARRIED, YOUR AGE", Y0 + 70, 590); big(l, "7 IN 10", Y0 + 165, AMBER, 120)
+    for i in range(10):
+        on = i < 7 and k > .3 + i * .16
+        head(d, 165 + i * 83, Y0 + 255, 24, AMBER if on else (200, 196, 182))
+    d.text((540, Y0 + 368), "still live with their parents", font=F_HAND(54), anchor="mm", fill=INK + (255,))
+def g_guests(l, d, k, know=False):
+    if not know: title(d, "YOUR WEDDING", Y0 + 70, 590); big(l, f"{cnt(k, 500, 1.2)} GUESTS", Y0 + 160, AMBER, 112)
+    else: title(d, "OUT OF 500, YOU KNOW", Y0 + 70, 590); big(l, "11", Y0 + 160, BRICK, 120)
+    shown = 500 if know else cnt(k, 500, 1.2)
+    for i in range(shown):
+        r_, c_ = divmod(i, 50); x = 152 + c_ * 15.7; y = Y0 + 238 + r_ * 15.5
+        hit = know and i in KNOW11; rr = 10 if hit else 5
+        col = (AMBER if hit else (205, 200, 186)) if know else TEAL
+        d.ellipse([x - rr, y - rr, x + rr, y + rr], fill=col + (255,), outline=(INK + (255,)) if hit else None, width=3)
+import random as _r
+_rr = _r.Random(7); KNOW11 = set(_rr.sample(range(500), 11))
+def g_know(l, d, k): g_guests(l, d, k, True)
+def g_simit(l, d, k):   # the tally of simits lost to seagulls this year, rolling up to 365
+    title(d, "SIMITS LOST TO SEAGULLS", Y0 + 90); big(l, f"{cnt(k, 365, 2.6)}", Y0 + 200, BRICK, 140)
+    d.text((540, Y0 + 300), "this year", font=F_HAND(56), anchor="mm", fill=INK + (255,))
+def g_cats(l, d, k):
+    n = 1 if k < .45 else min(4, 1 + int((k - .45) / .28) + 1)
+    title(d, "CATS IN YOUR BUILDING", Y0 + 70, 560, 56); outlined(l, (915, Y0 + 72), str(n), F_BIG(84), fill=AMBER)
+    for i in range(n): cat(d, 250 + i * 190, Y0 + 205, 58, CATC[i])
+    if k > 1.9: d.text((540, Y0 + 318), "who owns whom? the cats own you.", font=F_HAND(52), anchor="mm", fill=INK + (255,))
+def g_tags(l, d, k):   # Europe / Asia on the two shores of the Bosphorus
+    for x, y, txt, col, dx in ((250, 1180, "EUROPE", SAGE, 0), (830, 1330, "ASIA", AMBER, .25)):
+        if k < dx: continue
+        card(l, (x - 150, y - 55, x + 150, y + 55), fill=col, seed=int(x)); outlined(l, (x, y + 4), txt, F_BIG(68), fill=CREAM, sw=6)
+DYN = [(key, base, fn, SH(a), SH(b)) for key, base, fn, a, b in [
+    ("tags", None, g_tags, 11.6, 14.6), ("traffic", base_card(290, 2), g_traffic, 15.11, 17.3), ("40", base_card(290, 3), g_40, 18.27, 20.3),
+    ("tea1", base_card(320, 21), g_tea, 27.35, 29.0), ("exam", base_card(290, 4), g_exam, 44.96, 47.5), ("bal", base_card(400, 22), g_balance, 60.68, 63.05),
+    ("7in10", base_card(410, 7), g_7in10, 66.2, 68.8), ("500", base_card(420, 8), g_guests, 75.49, 77.25), ("11", base_card(420, 9), g_know, 77.29, 78.72),
+    ("simit", base_card(350, 23), g_simit, 84.01, 87.3), ("cats", base_card(370, 24), g_cats, 93.17, 97.55), ("tea2", base_card(320, 21), g_tea, 111.44, 113.12)]]
+def put_dyn(fr, key, base, fn, k, dur):
+    if base is not None: lay0, bb = layer("dyn_" + key, base)
+    else: lay0, bb = Image.new("RGBA", (W, H), (0, 0, 0, 0)), (0, 0, W, H)
+    l = lay0.copy(); fn(l, ImageDraw.Draw(l), k); bb = l.getbbox() if base is None else bb
+    if bb is None: return 0
+    a = min(1, k / .12) * min(1, (dur - k) / .15); s = back(k / .3)
+    crop = l.crop(bb)
+    if abs(s - 1) > .005: crop = crop.resize((max(1, int(crop.width * s)), max(1, int(crop.height * s))), Image.BILINEAR)
+    if a < 1: crop.putalpha(crop.getchannel("A").point(lambda v: int(v * a)))
+    cx, cy = (bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2
+    fr.alpha_composite(crop, (int(cx - crop.width / 2), int(cy - crop.height / 2)))
+    return bb[3] if base is not None else 0
 _T = [0.0, 1.68, 3.08, 4.08, 7.24, 8.72, 11.04, 12.75, 14.71, 17.39, 18.27, 20.35, 23.07, 24.1, 25.59, 27.35, 29.08, 31.08, 32.2, 34.08, 35.68,
       37.0, 39.36, 41.8, 44.96, 47.56, 50.56, 53.4, 56.4, 58.92, 60.68, 63.12, 65.96, 68.85, 70.61, 71.65, 73.41, 75.49, 77.29, 78.77, 81.21,
       84.01, 85.93, 87.37, 89.81, 93.17, 94.37, 95.85, 97.6, 99.36, 103.08, 105.36, 108.32, 111.44, 113.17, 114.81, 116.13, 117.81, 120.21,
@@ -237,6 +327,8 @@ for i in range(n0, n1):
         if a <= t < b:
             put(fr, key, bld, t - a, b - a, pop)
             if not key.startswith("shade") and key != "end": low = max(low, L[key][1][3] if L[key][1] else 0)
+    for key, base, fn, a, b in DYN:
+        if a <= t < b: low = max(low, put_dyn(fr, key, base, fn, t - a, b - a))
     if t < LOOP_T: caption(fr, t, low - 85)   # caption right under the card: the faces start lower
     elif t < END - .35: caption(fr, t, 1100)
     draw_age(fr, t)

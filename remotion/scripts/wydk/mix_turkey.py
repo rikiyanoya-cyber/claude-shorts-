@@ -30,7 +30,13 @@ E = json.load(open(f'{W}/globe/events.json'))
 tick, ding, pop, up = ld(f'{SFX}/u_tick.mp3'), ld(f'{SFX}/u_ding.mp3'), ld(f'{SFX}/u_pop.mp3'), ld(f'{SFX}/ageup.wav')
 for t in E['ticks']: put(fx, tick, t, -14)
 put(fx, ding, E['stop1'], -6)
-for t in (4.18, 15.11, 18.27, 44.96, 53.4, 56.4, 66.2, 75.49, 77.29, 122.05): put(fx, pop, SH(t), -12)
+for t in (4.18, 11.6, 11.85, 15.11, 18.27, 27.35, 44.96, 53.4, 56.4, 60.68, 66.2, 75.49, 77.29, 84.01, 93.17, 97.6, 111.44, 122.05): put(fx, pop, SH(t), -12)
+# code-made graphics: a soft tick for each counted step (tea glasses, heads lighting up, cats) and a stamp for "LEFT: 0 TL"
+for a0 in (27.35, 111.44):
+    for j in range(1, 9): put(fx, S.click(2.6), SH(a0) + j * .17, -30, .2)
+for j in range(7): put(fx, S.click(2.2), SH(66.2) + .3 + j * .16, -30, 0)
+for j in range(3): put(fx, pop, SH(93.17) + .45 + j * .28, -18, -.2 + j * .2)
+put(fx, S.thump(f=70), SH(60.68) + 1.0, -14); put(fx, ding, SH(60.68) + 1.05, -20)
 for t in (17.39, 23.07, 31.08, 41.8, 50.56, 63.12, 73.41, 81.21, 89.81, 99.36, 108.32): put(fx, up, SH(t), -13)
 # --- ambience beds (start 0.3 s before the picture: J-cut)
 def bed(kind, d):
@@ -77,13 +83,13 @@ F = [
     (108.6, S.creak(), -26, .4), (109.2, S.thump(f=90), -27, .4),
     (111.7, S.whoosh(.5), -30, .2), (112.1, S.click(2.0), -25, 0), (112.5, S.click(2.2), -26, .1),
     (113.5, S.thump(f=170), -24, 0),
-    (115.0, S.click(2.1), -28, 0), (116.4, S.thump(f=160), -25, .2),
+    (115.6, S.thump(f=160), -25, .2),
     (118.2, gull(.4), -33, -.3), (120.6, gull(.4), -32, .4),
 ]
 for t, x, db, pan in F: put(fx, x, SH(t), db, pan)
 for k, t in enumerate((4.08, 7.24, 8.72, 11.04, 14.71, 17.39, 20.35, 23.07, 25.59, 27.35, 29.08, 31.08, 34.08, 37.0, 39.36, 41.8, 44.96, 47.56, 50.56, 53.4,
                        56.4, 60.68, 63.12, 65.96, 68.85, 71.65, 73.41, 75.49, 77.29, 78.77, 81.21, 84.01, 87.37, 89.81, 93.17, 97.6, 99.36, 103.08,
-                       105.36, 108.32, 111.44, 113.17, 114.81, 116.13, 117.81, 120.21)):   # the ink pull at each cut
+                       105.36, 108.32, 111.44, 113.17, 114.81, 117.81, 120.21)):   # the ink pull at each cut
     put(fx, S.whoosh(.3), max(0, SH(t) - .02) if k else 5.6, -32, .3 if k % 2 else -.3)
 mix = nar + fx + amb
 sf.write(OUT, mix / max(1, np.abs(mix).max() / .95), SR); print('ok', round(N / SR, 2))
