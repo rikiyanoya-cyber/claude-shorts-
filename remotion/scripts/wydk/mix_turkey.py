@@ -33,7 +33,7 @@ E = json.load(open(f'{W}/globe/events.json'))
 tick, ding, pop, up = ld(f'{SFX}/u_tick.mp3'), ld(f'{SFX}/u_ding.mp3'), ld(f'{SFX}/u_pop.mp3'), ld(f'{SFX}/ageup.wav')
 for t in E['ticks']: put(fx, tick, t, -14)
 put(fx, ding, E['stop1'], -6)
-for t in (4.18, 11.6, 11.85, 15.11, 18.27, 27.35, 44.96, 53.4, 56.4, 60.68, 66.2, 75.49, 77.29, 84.01, 93.17, 97.6, 111.44, 122.05): put(fx, pop, SH(t), -12)
+for t in (4.18, 11.6, 11.85, 15.11, 18.27, 27.35, 44.96, 53.4, 56.4, 60.68, 66.2, 84.01, 93.17, 97.6, 111.44, 122.05): put(fx, pop, SH(t), -12)
 # code-made graphics: a soft tick for each counted step (tea glasses, heads lighting up, cats) and a stamp for "LEFT: 0 TL"
 for a0 in (27.35, 111.44):
     for j in range(1, 9): put(fx, S.click(2.6), SH(a0) + j * .17, -30, .2)
@@ -50,7 +50,7 @@ def bed(kind, d):
     if kind == 'sea': return S.lp(S.brown(d), 600) * (1 + .7 * np.sin(2 * np.pi * .18 * S.t_(d)) ** 2) + S.lp(S.brown(d), 120) * .6   # water + the ferry engine
     return S.lp(S.brown(d), 500)
 BEDS = [(4.08, 11.04, 'room', -31), (11.04, 14.71, 'city', -27), (14.71, 17.39, 'street', -24), (17.39, 23.07, 'crowd', -27), (23.07, 31.08, 'room', -32),
-        (31.08, 39.36, 'street', -27), (39.36, 44.96, 'room', -32), (44.96, 47.56, 'crowd', -33), (47.56, 73.41, 'room', -32), (73.41, 81.21, 'crowd', -26),
+        (31.08, 39.36, 'street', -27), (39.36, 44.96, 'room', -32), (44.96, 47.56, 'crowd', -33), (47.56, 73.41, 'room', -32),
         (81.21, 89.81, 'sea', -24), (89.81, 99.36, 'street', -27), (99.36, 103.08, 'room', -32), (103.08, 108.32, 'crowd', -28), (108.32, 117.81, 'room', -32),
         (117.81, 120.21, 'city', -27), (120.21, 122.05, 'sea', -25)]
 for a, b, k, db in BEDS:
@@ -76,7 +76,6 @@ F = [
     (61.0, S.clack(.9), -22, 0), (62.3, S.click(.8), -26, 0),
     (63.4, S.creak(), -24, .3),
     (72.0, S.thump(f=120), -20, 0), (72.3, S.clack(1.2), -28, .1),
-    (77.6, murmur(1.2), -26, 0),
     (81.4, ferry_horn(), -20, -.2), (82.6, gull(), -28, .4), (83.3, gull(.3), -32, -.3),
     (84.3, S.whoosh(.3), -22, .3), (84.6, gull(.5), -22, .4),
     (87.6, S.click(2.4), -30, .3), (88.1, S.click(2.4), -30, .3), (88.6, S.click(2.4), -30, .3), (89.1, S.click(2.4), -30, .3),
@@ -94,5 +93,8 @@ for k, t in enumerate((4.08, 7.24, 8.72, 11.04, 14.71, 17.39, 20.35, 23.07, 25.5
                        56.4, 60.68, 63.12, 65.96, 68.85, 71.65, 73.41, 75.49, 77.29, 78.77, 81.21, 84.01, 87.37, 89.81, 93.17, 97.6, 99.36, 103.08,
                        105.36, 108.32, 111.44, 113.17, 114.81, 117.81, 120.21)):   # the ink pull at each cut
     put(fx, S.whoosh(.3), max(0, SH(t) - .02) if k else 5.6, -32, .3 if k % 2 else -.3)
+# 2026-12-01 owner: no sound effects at the wedding (marry / 500 guests / you know 11 / the rest know): narration only there
+_t = np.arange(N) / SR; _w = (_t > SH(73.41) - .05) & (_t < SH(81.21) - .1)
+fx[_w] = 0; amb[_w] = 0
 mix = nar + fx + amb
 sf.write(OUT, mix / max(1, np.abs(mix).max() / .95), SR); print('ok', round(N / SR, 2))

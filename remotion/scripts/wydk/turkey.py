@@ -54,12 +54,12 @@ _SH = [   # (picture = cut number, narration time it starts on, z0, z1, focus0, 
     ("07", 20.35, 1.00, 1.10, (.45, .55), (.5, .60)),   # the pointing ring
     ("08", 23.07, 1.10, 1.00, (.45, .62), (.5, .60)),   # parents out of the door
     ("09", 25.59, 1.00, 1.12, (.40, .60), (.42, .62)),  # Grandma and the toddler
-    ("10", 27.35, 1.00, 1.06, (.5, .45), (.47, .47)),   # along the row of tea glasses
-    ("11", 29.08, 1.00, 1.12, (.45, .62), (.42, .65)),  # the plate and the full belly
+    ("10", 27.35, 1.40, 1.58, (.56, .60), (.56, .62)),   # along the row of tea glasses
+    ("11", 29.08, 1.40, 1.58, (.60, .60), (.62, .62)),  # the plate and the full belly
     ("12", 31.08, 1.12, 1.00, (.35, .80), (.5, .65)),   # from the crying boy out to the street
     ("13", 34.08, 1.00, 1.10, (.30, .70), (.30, .72)),  # Grandma charges out with the bottle
     ("14", 37.00, 1.00, 1.14, (.40, .70), (.45, .75)),  # the splash on the knee
-    ("15", 39.36, 1.10, 1.00, (.5, .62), (.5, .60)),    # cologne for everyone
+    ("15", 39.36, 1.08, 1.00, (.5, .58), (.5, .56)),    # cologne for everyone
     ("16", 41.80, 1.00, 1.12, (.5, .62), (.5, .66)),    # into the sweating face
     ("17", 44.96, 1.12, 1.00, (.5, .60), (.5, .55)),    # the stadium of desks
     ("18", 47.56, 1.00, 1.12, (.45, .60), (.55, .60)),  # across to the complaining cloud
@@ -69,8 +69,8 @@ _SH = [   # (picture = cut number, narration time it starts on, z0, z1, focus0, 
     ("22", 60.68, 1.06, 1.00, (.5, .42), (.5, .43)),    # the balance and the empty wallet
     ("23", 63.12, 1.00, 1.14, (.6, .65), (.75, .68)),   # to the man in the child's bed
     ("24", 65.96, 1.00, 1.04, (.5, .43), (.5, .45)),    # the lit windows (top row under the card)
-    ("25", 68.85, 1.00, 1.10, (.55, .62), (.6, .62)),   # "did you eat?"
-    ("26", 71.65, 1.00, 1.12, (.5, .65), (.5, .66)),    # the tray arrives
+    ("25", 68.85, 1.30, 1.48, (.64, .60), (.66, .62)),   # "did you eat?"
+    ("26", 71.65, 1.35, 1.60, (.55, .62), (.55, .64)),    # the tray arrives
     ("27", 73.41, 1.00, 1.06, (.5, .43), (.5, .45)),    # the couple (faces kept low, clear of the caption)
     ("28", 75.49, 1.12, 1.00, (.5, .60), (.5, .55)),    # the whole hall
     ("29", 77.29, 1.00, 1.04, (.5, .43), (.5, .44)),    # the waving crowd (faces under the card)
@@ -78,32 +78,35 @@ _SH = [   # (picture = cut number, narration time it starts on, z0, z1, focus0, 
     ("31", 81.21, 1.00, 1.10, (.40, .60), (.40, .62)),  # on the ferry
     ("32", 84.01, 1.00, 1.06, (.45, .40), (.45, .43)),  # the theft
     ("33", 87.37, 1.00, 1.08, (.55, .42), (.65, .44)),  # to the seagull with the watch
-    ("34", 89.81, 1.10, 1.00, (.30, .75), (.5, .65)),   # stepping over the cat
-    ("35", 93.17, 1.12, 1.00, (.5, .65), (.5, .60)),    # the cats own the street
-    ("36", 97.60, 1.00, 1.08, (.45, .62), (.42, .64)),  # the staff at work
+    ("34", 89.81, 1.00, 1.10, (.5, .55), (.5, .62)),   # stepping over the cat
+    ("35", 93.17, 1.00, 1.10, (.45, .55), (.45, .62)),    # the cats own the street
+    ("36", 97.60, 1.00, 1.08, (.5, .60), (.45, .62)),  # the staff at work
     ("37", 99.36, 1.00, 1.12, (.6, .60), (.65, .62)),   # the first grandchild
     ("38", 103.08, 1.08, 1.00, (.5, .60), (.5, .57)),   # the room fills again
     ("39", 105.36, 1.00, 1.10, (.5, .55), (.6, .60)),   # and now you point too
     ("40", 108.32, 1.00, 1.10, (.40, .60), (.40, .62)), # you wave them off
-    ("41", 111.44, 1.00, 1.06, (.5, .45), (.45, .47)),  # the same row of tea glasses
-    ("42", 113.17, 1.00, 1.12, (.45, .62), (.40, .65)), # the same plate
+    ("41", 111.44, 1.40, 1.58, (.56, .60), (.56, .62)),  # the same row of tea glasses
+    ("42", 113.17, 1.40, 1.58, (.56, .60), (.60, .62)), # the same plate
     ("44", 114.81, 1.00, 1.14, (.6, .62), (.80, .70)),  # the plate you didn't ask for (owner: no separate tea-glass shot)
     ("45", 117.81, 1.10, 1.00, (.5, .50), (.5, .50)),   # the city at dusk
     ("46", 120.21, 1.10, 1.00, (.5, .66), (.5, .60)),   # on the ferry with the grandchildren
     ("END", 999.0, 1, 1, (.5, .5), (.5, .5)),
 ]
+ZMAX = {n: max(z0, z1) for n, a, z0, z1, f0, f1 in _SH}
 SHOTS = [(n, max(GLOBE_END, SH(a)), z0, z1, f0, f1) for n, a, z0, z1, f0, f1 in _SH]
 WIPE = .32   # Lemo-Opuscar ink-pull cut: the next picture is pulled over the last one with a ragged ink front
 IMG = {}
+
 def load(n):
     if n in IMG: return IMG[n]
     im = Image.open(f"{WD}/img2x/{n}.jpg").convert("RGB")
-    s = max(W * 1.16 / im.width, H * 1.16 / im.height); im = im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS)
+    s = max(W * 1.16 / im.width, H * 1.16 / im.height) * max(1, min(ZMAX.get(n, 1), 2.4))   # close-ups load bigger (capped by the 4x source)
+    im = im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS)
     IMG[n] = im; return im
 def bg_frame(n, u, z0, z1, f0, f1):
     im = load(n); e = eio(u); z = z0 + (z1 - z0) * e
     fx, fy = f0[0] + (f1[0] - f0[0]) * e, f0[1] + (f1[1] - f0[1]) * e
-    cw, ch = min(W / z, im.width), min(H / z, im.height)
+    sc = max(1, min(ZMAX.get(n, 1), 2.4)); cw, ch = min(W * sc / z, im.width), min(H * sc / z, im.height)
     cx = min(max(cw / 2, fx * im.width), im.width - cw / 2); cy = min(max(ch / 2, fy * im.height), im.height - ch / 2)
     return im.resize((W, H), Image.BILINEAR, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)).convert("RGBA")
 _YY = np.arange(H, dtype=np.float32)[:, None]; _XX = np.arange(W, dtype=np.float32)[None, :]
