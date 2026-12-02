@@ -80,6 +80,17 @@ for g, (hi, d) in ICONS.items():
 cue('whoosh', G['payslip'][0] + 1.85, -18)          # the BEFORE TAX stamp
 for g in ('map2002', 'map2007', 'map2014', 'mapDoctors', 'mapMoney', 'mapSpain', 'mapGermany', 'mapRemit', 'mapNepal', 'mapInflow', 'mapReturn'):
     cue('whoosh', G[g][0] - .05, -26)                # maps slide in
+# story foley from the owner's ElevenLabs library (claude-shorts-/assets/sfx/elevenlabs)
+cue('envelope', G['gate2'][0] + .1, -22)            # Grandma opens the envelope
+cue('cash', G['minwage'][0] + 2.2, -20)             # €825 lands
+cue('banknotes', G['payslip'][0] + .2, -24, dur=1.2, fade_out=.3)
+cue('banknotes', G['table_phone'][0] + .3, -26, dur=1.0, fade_out=.3)   # "my money built something"
+cue('phone', G['gma1'][0] + .3, -24)                # the video call with the parents
+cue('phone', G['gma3'][0] + .3, -26)                # hearts on WhatsApp
+for k_ in ('street2', 'spain2', 'table_boxes', 'table_atm', 'shop2'):  # a few of the big cartoon reactions get a soft hit
+    cue('impact', G[k_][0] + .05, -22, dur=1.2, fade_out=.4)
+cue('rev_cymbal', at(39, -3.9), -24, dur=2.9)       # swells into the silence before Round 4
+for k_ in ('scoreIntro', 'nopoint', 'scoreFinal'): cue('pop', G[k_][0] + .15, -20)
 # round 4: everything stops for the title (silence), then the quiet room comes back
 r4a, r4b = int(at(39, -1.0) * SR), int(at(39, .2) * SR); out[r4a:r4b] *= 0
 mix = nar + out
