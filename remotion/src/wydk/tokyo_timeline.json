@@ -1,0 +1,536 @@
+{
+"end": 118.67,
+"caps": [
+{
+"a": 0.05,
+"b": 1.6,
+"en": "Let's spin the wheel...",
+"ja": "ルーレットを回そう…"
+},
+{
+"a": 1.6,
+"b": 6.53,
+"en": "Out of every sixteen hundred babies born on Earth, one is born here.",
+"ja": "地球で生まれる赤ちゃん1600人のうち、1人がここで生まれる。"
+},
+{
+"a": 6.53,
+"b": 7.96,
+"en": "Welcome to Tokyo.",
+"ja": "ようこそ、東京へ。"
+},
+{
+"a": 7.96,
+"b": 10.11,
+"en": "Fourteen million people.",
+"ja": "人口1400万人。"
+},
+{
+"a": 10.11,
+"b": 12.91,
+"en": "And at eight a.m., they're all on your train.",
+"ja": "そして朝8時、全員があなたの電車に乗っている。"
+},
+{
+"a": 12.91,
+"b": 16.46,
+"en": "In Japan, giving birth isn't covered by health insurance.",
+"ja": "日本では、出産に健康保険がきかない。"
+},
+{
+"a": 16.46,
+"b": 19.55,
+"en": "The government gives your parents five hundred thousand yen.",
+"ja": "そのかわり、国が両親に50万円をくれる。"
+},
+{
+"a": 19.55,
+"b": 21.05,
+"en": "The average hospital bill?",
+"ja": "出産費用の平均は？"
+},
+{
+"a": 21.05,
+"b": 23.37,
+"en": "Six hundred forty-eight thousand.",
+"ja": "東京で64万8000円。"
+},
+{
+"a": 23.37,
+"b": 25.23,
+"en": "Your very first bill.",
+"ja": "人生最初の請求書。"
+},
+{
+"a": 25.23,
+"b": 26.46,
+"en": "Age six.",
+"ja": "6歳。"
+},
+{
+"a": 26.46,
+"b": 31.77,
+"en": "On your back: a randoseru, a stiff leather backpack you'll carry for six years.",
+"ja": "背中にはランドセル。6年間、毎日背負う硬い革のかばん。"
+},
+{
+"a": 31.77,
+"b": 35.07,
+"en": "At lunch, you serve your classmates in a little white apron.",
+"ja": "給食では、白いエプロンでクラスメイトに配る。"
+},
+{
+"a": 35.07,
+"b": 37.39,
+"en": "Then you clean the classroom yourselves.",
+"ja": "そのあと、教室も自分たちで掃除する。"
+},
+{
+"a": 37.39,
+"b": 38.61,
+"en": "No janitors.",
+"ja": "用務員さんはいない。"
+},
+{
+"a": 38.61,
+"b": 39.82,
+"en": "Age nine.",
+"ja": "9歳。"
+},
+{
+"a": 39.82,
+"b": 41.12,
+"en": "You drop your wallet.",
+"ja": "財布を落とす。"
+},
+{
+"a": 41.12,
+"b": 43.7,
+"en": "The next day, it's waiting at the police box.",
+"ja": "次の日、交番で待っている。"
+},
+{
+"a": 43.7,
+"b": 45.21,
+"en": "Money still inside.",
+"ja": "お金もそのまま。"
+},
+{
+"a": 45.21,
+"b": 50.09,
+"en": "But leave your umbrella outside a convenience store for five minutes...",
+"ja": "でも、コンビニの外に傘を5分置いておくと…"
+},
+{
+"a": 50.09,
+"b": 51.07,
+"en": "gone forever.",
+"ja": "もう二度と戻らない。"
+},
+{
+"a": 51.07,
+"b": 52.43,
+"en": "In Tokyo, wallets come home.",
+"ja": "東京では、財布は帰ってくる。"
+},
+{
+"a": 52.43,
+"b": 54.58,
+"en": "Umbrellas go on adventures.",
+"ja": "傘は冒険に出る。"
+},
+{
+"a": 54.58,
+"b": 55.94,
+"en": "Age eighteen.",
+"ja": "18歳。"
+},
+{
+"a": 55.94,
+"b": 58.43,
+"en": "Your first job: the convenience store.",
+"ja": "初めてのバイトはコンビニ。"
+},
+{
+"a": 58.43,
+"b": 62.31,
+"en": "You ship packages, take electricity bills, sell concert tickets.",
+"ja": "荷物を送れる。電気代を払える。コンサートのチケットも買える。"
+},
+{
+"a": 62.31,
+"b": 63.94,
+"en": "It's basically city hall.",
+"ja": "ほぼ市役所。"
+},
+{
+"a": 63.94,
+"b": 65.37,
+"en": "Age twenty-two.",
+"ja": "22歳。"
+},
+{
+"a": 65.37,
+"b": 72.44,
+"en": "Your first task at your new company: six a.m., alone on a blue tarp, saving a spot for the cherry blossom party.",
+"ja": "新しい会社での最初の仕事：朝6時、ひとりでブルーシートの上。花見の場所取り。"
+},
+{
+"a": 72.44,
+"b": 75.2,
+"en": "Once, a train left twenty seconds early.",
+"ja": "ある日、電車が20秒早く出発した。"
+},
+{
+"a": 75.2,
+"b": 77.19,
+"en": "The railway company apologized.",
+"ja": "鉄道会社は謝罪した。"
+},
+{
+"a": 77.19,
+"b": 78.81,
+"en": "Nobody had even noticed.",
+"ja": "誰も気づいていなかったのに。"
+},
+{
+"a": 78.81,
+"b": 81.87,
+"en": "Age twenty-five. Your first apartment.",
+"ja": "25歳。初めてのひとり暮らし。"
+},
+{
+"a": 81.87,
+"b": 84.83,
+"en": "Your first real enemy: garbage sorting.",
+"ja": "最初の本当の敵：ゴミの分別。"
+},
+{
+"a": 84.83,
+"b": 86.0,
+"en": "Remove the cap.",
+"ja": "キャップを外す。"
+},
+{
+"a": 86.0,
+"b": 87.06,
+"en": "Peel the label.",
+"ja": "ラベルをはがす。"
+},
+{
+"a": 87.06,
+"b": 87.78,
+"en": "Rinse.",
+"ja": "すすぐ。"
+},
+{
+"a": 87.78,
+"b": 88.62,
+"en": "Crush.",
+"ja": "つぶす。"
+},
+{
+"a": 88.62,
+"b": 91.11,
+"en": "Get it wrong, and your bag just sits there.",
+"ja": "間違えると、ゴミ袋はそこに残される。"
+},
+{
+"a": 91.11,
+"b": 92.31,
+"en": "Waiting for you.",
+"ja": "あなたを待っている。"
+},
+{
+"a": 92.31,
+"b": 93.79,
+"en": "Age twenty-eight.",
+"ja": "28歳。"
+},
+{
+"a": 93.79,
+"b": 95.12,
+"en": "You want a day off.",
+"ja": "休みがほしい。"
+},
+{
+"a": 95.12,
+"b": 96.1,
+"en": "It's your right.",
+"ja": "それは権利。"
+},
+{
+"a": 96.1,
+"b": 98.61,
+"en": "But first... you apologize.",
+"ja": "でもその前に…謝る。"
+},
+{
+"a": 98.61,
+"b": 100.19,
+"en": "Age thirty-five.",
+"ja": "35歳。"
+},
+{
+"a": 100.19,
+"b": 102.19,
+"en": "You ask an A I on your phone.",
+"ja": "スマホのAIに質問する。"
+},
+{
+"a": 102.19,
+"b": 104.75,
+"en": "Then you stamp your name seal on the papers...",
+"ja": "そして書類にハンコを押して…"
+},
+{
+"a": 104.75,
+"b": 106.42,
+"en": "and send them by fax.",
+"ja": "FAXで送る。"
+},
+{
+"a": 106.42,
+"b": 107.74,
+"en": "Age seventy.",
+"ja": "70歳。"
+},
+{
+"a": 107.74,
+"b": 111.62,
+"en": "Twelve thousand yen a year, and every city bus is yours.",
+"ja": "年1万2000円で、都バスが乗り放題。"
+},
+{
+"a": 111.62,
+"b": 112.58,
+"en": "And the trains?",
+"ja": "そして電車は？"
+},
+{
+"a": 112.58,
+"b": 114.29,
+"en": "Still right on time.",
+"ja": "今も時間ぴったり。"
+},
+{
+"a": 114.29,
+"b": 116.15,
+"en": "That was your life in Tokyo.",
+"ja": "これが、東京でのあなたの人生。"
+},
+{
+"a": 116.15,
+"b": 118.67,
+"en": "Which country next? Tell us in the comments.",
+"ja": "次はどの国？コメントで教えてね。"
+}
+],
+"shots": [
+{
+"a": 0,
+"b": 1.6,
+"k": "G0"
+},
+{
+"a": 6.5,
+"b": 10.1,
+"k": "01"
+},
+{
+"a": 10.1,
+"b": 12.9,
+"k": "02"
+},
+{
+"a": 12.9,
+"b": 16.5,
+"k": "03"
+},
+{
+"a": 16.5,
+"b": 19.6,
+"k": "03b"
+},
+{
+"a": 19.6,
+"b": 23.4,
+"k": "Gbars"
+},
+{
+"a": 23.4,
+"b": 25.2,
+"k": "04"
+},
+{
+"a": 25.2,
+"b": 28.8,
+"k": "05"
+},
+{
+"a": 28.8,
+"b": 31.8,
+"k": "05b"
+},
+{
+"a": 31.8,
+"b": 35.1,
+"k": "06"
+},
+{
+"a": 35.1,
+"b": 38.6,
+"k": "07"
+},
+{
+"a": 38.6,
+"b": 41.1,
+"k": "08"
+},
+{
+"a": 41.1,
+"b": 43.7,
+"k": "09"
+},
+{
+"a": 43.7,
+"b": 45.2,
+"k": "09b"
+},
+{
+"a": 45.2,
+"b": 50.1,
+"k": "10a"
+},
+{
+"a": 50.1,
+"b": 51.1,
+"k": "10"
+},
+{
+"a": 51.1,
+"b": 52.4,
+"k": "11a"
+},
+{
+"a": 52.4,
+"b": 54.6,
+"k": "11"
+},
+{
+"a": 54.6,
+"b": 58.4,
+"k": "12"
+},
+{
+"a": 58.4,
+"b": 62.3,
+"k": "Gicons"
+},
+{
+"a": 62.3,
+"b": 63.9,
+"k": "12b"
+},
+{
+"a": 63.9,
+"b": 68.5,
+"k": "13"
+},
+{
+"a": 68.5,
+"b": 72.4,
+"k": "13b"
+},
+{
+"a": 72.4,
+"b": 75.2,
+"k": "14a"
+},
+{
+"a": 75.2,
+"b": 78.8,
+"k": "14"
+},
+{
+"a": 78.8,
+"b": 81.9,
+"k": "15a"
+},
+{
+"a": 81.9,
+"b": 84.8,
+"k": "15c"
+},
+{
+"a": 84.8,
+"b": 86.0,
+"k": "15d"
+},
+{
+"a": 86.0,
+"b": 87.1,
+"k": "15e"
+},
+{
+"a": 87.1,
+"b": 87.8,
+"k": "15"
+},
+{
+"a": 87.8,
+"b": 88.6,
+"k": "15b"
+},
+{
+"a": 88.6,
+"b": 92.3,
+"k": "16"
+},
+{
+"a": 92.3,
+"b": 96.1,
+"k": "17a"
+},
+{
+"a": 96.1,
+"b": 98.6,
+"k": "17"
+},
+{
+"a": 98.6,
+"b": 102.2,
+"k": "18"
+},
+{
+"a": 102.2,
+"b": 104.8,
+"k": "19"
+},
+{
+"a": 104.8,
+"b": 106.4,
+"k": "20"
+},
+{
+"a": 106.4,
+"b": 108.7,
+"k": "21a"
+},
+{
+"a": 108.7,
+"b": 111.6,
+"k": "21"
+},
+{
+"a": 111.6,
+"b": 114.3,
+"k": "22"
+},
+{
+"a": 114.3,
+"b": 118.7,
+"k": "23"
+}
+]
+}
