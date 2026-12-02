@@ -29,7 +29,7 @@ const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), lerp=(a,b,u)=>a+(b-a)*u;
 const ease=u=>1-Math.pow(1-clamp(u),3), eio=u=>{u=clamp(u);return u*u*(3-2*u)}, back=u=>{u=clamp(u);const k=1.7;return 1+(k+1)*Math.pow(u-1,3)+k*Math.pow(u-1,2)};
 const CAPTIONS=new URLSearchParams(location.search).get('cap')==='1';
 // narration line starts (s) from the assembled 6-voice narration
-const L=[1.0,8.911,13.415,18.335,26.162];
+const L=[1.0,8.911,13.415,17.327,26.223];
 const TXT=["Quick question. Tomorrow, someone offers you a job abroad. Same work. Two and a half times the pay. Do you go?",
  "Over four and a half million people from one country said yes.","And yes... the wheel landed on Romania. Again.",
  "To understand why, start with a map. Romania: nineteen million people, on the eastern edge of the European Union.",
@@ -37,7 +37,7 @@ const TXT=["Quick question. Tomorrow, someone offers you a job abroad. Same work
 // picture shots: [img, t0, t1, z0, z1, fx0, fy0, fx1, fy1]  (focus = point of the picture kept at the screen centre)
 const SHOTS=[['c01',0,4.9,1.00,1.10,.50,.55,.47,.52],['c01',4.9,8.9,1.18,1.32,.40,.55,.33,.56],
  ['c02',8.9,10.9,1.10,1.22,.50,.50,.52,.47],['c03',10.9,13.5,1.18,1.30,.52,.42,.52,.40],
- ['MAP',13.5,26.3],['c04',26.3,29.4,1.00,1.10,.50,.62,.62,.64],['c06',29.4,31.5,1.14,1.04,.52,.62,.50,.58]];
+ ['MAP',13.5,26.25],['c04',26.25,29.5,1.00,1.10,.50,.62,.62,.64],['c06',29.5,32.9,1.14,1.04,.52,.62,.50,.58]];
 const WIPE=.35;
 function placeImg(img,s,t){
   const u=eio((t-s[1])/(s[2]-s[1])), z=lerp(s[3],s[4],u), fx=lerp(s[5],s[7],u), fy=lerp(s[6],s[8],u);
@@ -55,7 +55,7 @@ const ROU=world.features.find(f=>f.id==='642');
 const EU=new Set(['040','056','100','191','196','203','208','233','246','250','276','300','348','372','380','428','440','442','470','528','616','620','642','703','705','724','752']);
 const grat=d3.geoGraticule10();
 let stars=[];{let s=7;const r=()=>{s=(s*16807)%2147483647;return s/2147483647};for(let i=0;i<260;i++)stars.push([r()*W,r()*H,r()*1.8+.4,r()]);}
-function globe(t){ // 13.5 .. 18.3: spin, click stop on Romania, zoom in, Romania blinks
+function globe(t){ // 13.5 .. 17.35: spin, click stop on Romania, zoom in, Romania blinks
   const a=t-13.5, CLICK=1.6, ARR=3.1;
   let lon,lat,R;
   if(a<CLICK){lon=25-760*(1-ease(a/CLICK)*0+ (1-a/CLICK))*1; lon=25-760*Math.pow(1-a/CLICK,2); lat=-20; R=380;}
@@ -74,8 +74,8 @@ function globe(t){ // 13.5 .. 18.3: spin, click stop on Romania, zoom in, Romani
     s+=`<circle cx="${c[0]}" cy="${c[1]}" r="${40+220*k}" fill="none" stroke="${AMBER}" stroke-width="${10*(1-k)+2}" opacity="${1-k}"/>`;}
   return s;
 }
-function europe(t){ // 18.3 .. 26.3: flat Europe, EU tinted, Romania glows, "eastern edge" arrow
-  const a=t-18.3;
+function europe(t){ // 17.35 .. 26.25: flat Europe, EU tinted, Romania glows, "eastern edge" arrow
+  const a=t-17.35;
   const proj=d3.geoConicConformal().rotate([-15,0]).center([0,52]).parallels([35,65]).scale(lerp(1500,1700,eio(a/8))).translate([W/2+ lerp(0,-120,eio(a/8)),H/2+20]);
   const path=d3.geoPath(proj);
   let s=`<rect width="${W}" height="${H}" fill="#9DB3AF"/>`;
@@ -103,9 +103,9 @@ const fmt=n=>Math.round(n).toLocaleString('en-US');
 const CARDS=[
  [5.8,8.85,k=>`<div class="lab" style="font-size:44px">SAME WORK</div><div class="big" style="font-size:128px">×2.5 PAY</div>`,'left:110px;top:110px;width:560px;padding:22px 0 30px'],
  [9.3,13.45,k=>`<div class="big" style="font-size:108px">${fmt(4.6e6*ease(k/1.8))}</div><div class="lab" style="font-size:46px">people born in Romania live abroad</div><div class="src">UN DESA 2024</div>`,'left:90px;top:96px;width:760px;padding:26px 0 18px'],
- [15.9,18.25,k=>`<div class="big" style="font-size:120px;color:${CREAM}">AGAIN.</div>`,'left:1300px;top:120px;width:470px;padding:30px 0'],
- [19.2,26.25,k=>`<div class="lab" style="font-size:48px">ROMANIA</div><div class="big" style="font-size:112px">${fmt(19e6*ease((k-.4)/1.6))}</div><div class="lab" style="font-size:42px">people</div>`,'left:110px;top:110px;width:600px;padding:24px 0 22px'],
- [23.3,26.25,k=>`<div class="lab" style="font-size:44px;line-height:1.1">EASTERN EDGE<br>OF THE EU</div>`,'left:1320px;top:150px;width:420px;padding:22px 0'],
+ [15.9,17.3,k=>`<div class="big" style="font-size:120px;color:${CREAM}">AGAIN.</div>`,'left:1300px;top:120px;width:470px;padding:30px 0'],
+ [18.2,26.2,k=>`<div class="lab" style="font-size:48px">ROMANIA</div><div class="big" style="font-size:112px">${fmt(19e6*ease((k-.4)/1.6))}</div><div class="lab" style="font-size:42px">people</div>`,'left:110px;top:110px;width:600px;padding:24px 0 22px'],
+ [22.5,26.2,k=>`<div class="lab" style="font-size:44px;line-height:1.1">EASTERN EDGE<br>OF THE EU</div>`,'left:1320px;top:150px;width:420px;padding:22px 0'],
 ];
 const IMGS={}; for(const n of ['c01','c02','c03','c04','c06']){const d=document.createElement('div');d.className='pic';const i=document.createElement('img');i.src='img/'+n+'.jpg';d.appendChild(i);d.style.display='none';document.getElementById('stage').insertBefore(d,document.getElementById('map'));IMGS[n]=[d,i];}
 function showPic(n,shot,t,z,clip){const [d,i]=IMGS[n];d.style.display='block';d.style.zIndex=z;d.style.clipPath=clip||'none';placeImg(i,shot,t);}
@@ -113,13 +113,13 @@ function draw(t){
   for(const n in IMGS) IMGS[n][0].style.display='none';
   const map=document.getElementById('map'); map.style.display='none'; map.style.zIndex=0;
   const k=Math.max(0,SHOTS.findIndex(s=>s[1]<=t&&t<s[2])); const s=SHOTS[k]; const prev=SHOTS[k-1]; const inW=k>0&&t-s[1]<WIPE, p=ease((t-s[1])/WIPE);
-  if(s[0]==='MAP'){ map.style.display='block'; map.style.zIndex=1; map.innerHTML=t<18.3?globe(t):europe(t);
+  if(s[0]==='MAP'){ map.style.display='block'; map.style.zIndex=1; map.innerHTML=t<17.35?globe(t):europe(t);
     if(inW&&prev) showPic(prev[0],prev,prev[2],2,`polygon(${p*W}px 0, ${W}px 0, ${W}px ${H}px, ${p*W}px ${H}px)`); }
   else{ if(inW&&prev){ if(prev[0]==='MAP'){map.style.display='block';map.innerHTML=europe(prev[2]-.01);} else showPic(prev[0],prev,prev[2],1);
           showPic(s[0],s,t,3,jag(p,k)); }
         else showPic(s[0],s,t,3); }
   // fade to black at the very end of the preview
-  document.getElementById('stage').style.opacity = t>30.9? clamp(1-(t-30.9)/.6) : 1;
+  document.getElementById('stage').style.opacity = t>32.3? clamp(1-(t-32.3)/.6) : 1;
   // cards
   let html='';
   for(const [a,b,f,pos] of CARDS){ if(t<a||t>=b) continue; const kk=t-a, al=Math.min(1,kk/.12)*Math.min(1,(b-t)/.15), sc=back(kk/.3);

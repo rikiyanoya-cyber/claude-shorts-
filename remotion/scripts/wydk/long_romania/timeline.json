@@ -1,0 +1,513 @@
+[
+ {
+  "i": 0,
+  "spk": "N",
+  "t0": 1.0,
+  "t1": 8.461,
+  "text": "Quick question. Tomorrow, someone offers you a job abroad. Same work. Two and a half times the pay. Do you go?"
+ },
+ {
+  "i": 1,
+  "spk": "N",
+  "t0": 8.911,
+  "t1": 12.965,
+  "text": "Over four and a half million people from one country said yes."
+ },
+ {
+  "i": 2,
+  "spk": "N",
+  "t0": 13.415,
+  "t1": 16.877,
+  "text": "And yes... the wheel landed on Romania. Again."
+ },
+ {
+  "i": 3,
+  "spk": "N",
+  "t0": 17.327,
+  "t1": 25.773,
+  "text": "To understand why, start with a map. Romania: nineteen million people, on the eastern edge of the European Union."
+ },
+ {
+  "i": 4,
+  "spk": "N",
+  "t0": 26.223,
+  "t1": 32.429,
+  "text": "For decades, almost no one could leave. Then the doors opened... one by one."
+ },
+ {
+  "i": 5,
+  "spk": "N",
+  "t0": 32.879,
+  "t1": 41.907,
+  "text": "Two thousand two: Romanians can travel to most of Western Europe without a visa. Within a few years, moves to Italy and Spain grow more than tenfold."
+ },
+ {
+  "i": 6,
+  "spk": "N",
+  "t0": 42.357,
+  "t1": 51.404,
+  "text": "Two thousand seven: Romania joins the E U. That year, more than half a million Romanians move to richer countries... the peak of the exodus."
+ },
+ {
+  "i": 7,
+  "spk": "N",
+  "t0": 51.854,
+  "t1": 56.36,
+  "text": "Twenty fourteen: the last work restrictions in Germany and the U K expire."
+ },
+ {
+  "i": 8,
+  "spk": "N",
+  "t0": 56.81,
+  "t1": 66.618,
+  "text": "Why go? Because the gap was enormous. In two thousand eight, even after adjusting for prices, a Romanian salary was worth less than a third of a German one."
+ },
+ {
+  "i": 9,
+  "spk": "N",
+  "t0": 67.068,
+  "t1": 70.16,
+  "text": "So people left. And three things happened."
+ },
+ {
+  "i": 10,
+  "spk": "N",
+  "t0": 70.61,
+  "t1": 78.432,
+  "text": "One: the country lost its trained people. Thousands of doctors left... for hospitals in France, Germany and the United States."
+ },
+ {
+  "i": 11,
+  "spk": "N",
+  "t0": 78.882,
+  "t1": 85.977,
+  "text": "Two: the money flowed back. Billions of euros a year, sent home to parents, children and half-built houses."
+ },
+ {
+  "i": 12,
+  "spk": "N",
+  "t0": 86.427,
+  "t1": 97.595,
+  "text": "Three: the country got older. Romanian women now have about one point four children on average. In twenty twenty-five, about a hundred and four thousand more people died than were born."
+ },
+ {
+  "i": 13,
+  "spk": "N",
+  "t0": 98.045,
+  "t1": 105.247,
+  "text": "And here's the twist: today, more deaths than births... not emigration... is the bigger reason Romania is shrinking."
+ },
+ {
+  "i": 14,
+  "spk": "N",
+  "t0": 105.697,
+  "t1": 111.46,
+  "text": "Big forces. But every number here is a person who had to choose. Let's meet two of them."
+ },
+ {
+  "i": 15,
+  "spk": "N",
+  "t0": 111.91,
+  "t1": 118.869,
+  "text": "Christmas Eve, twenty twenty-six. A village in Romania. Andrei comes home every Christmas... in a different car."
+ },
+ {
+  "i": 16,
+  "spk": "I",
+  "t0": 119.219,
+  "t1": 122.418,
+  "text": "Nice car. So... how much is your rent?"
+ },
+ {
+  "i": 17,
+  "spk": "N",
+  "t0": 122.768,
+  "t1": 129.621,
+  "text": "They grew up on the same street. In two thousand eight, at eighteen, Andrei left... first for a building site in Spain."
+ },
+ {
+  "i": 18,
+  "spk": "N",
+  "t0": 130.071,
+  "t1": 138.607,
+  "text": "Terrible timing. That year, the financial crisis hit, Spain's building boom collapsed, and Romanian moves to Spain fell by seventy percent."
+ },
+ {
+  "i": 19,
+  "spk": "N",
+  "t0": 139.057,
+  "t1": 142.779,
+  "text": "So he moved again. Germany. He's been there ever since."
+ },
+ {
+  "i": 20,
+  "spk": "N",
+  "t0": 143.229,
+  "t1": 150.024,
+  "text": "Ioana stayed. Every Christmas, the same fight: who made the right choice? Tonight, we score it."
+ },
+ {
+  "i": 21,
+  "spk": "A",
+  "t0": 150.374,
+  "t1": 153.236,
+  "text": "Simple. I earn two and a half times more than you."
+ },
+ {
+  "i": 22,
+  "spk": "I",
+  "t0": 153.586,
+  "t1": 157.283,
+  "text": "Now subtract your rent. And your bread. And your beer."
+ },
+ {
+  "i": 23,
+  "spk": "N",
+  "t0": 157.633,
+  "t1": 164.556,
+  "text": "She has a point. Adjusted for prices, Romanian pay has climbed from twenty-nine percent of Germany's to sixty-six."
+ },
+ {
+  "i": 24,
+  "spk": "N",
+  "t0": 165.006,
+  "t1": 171.762,
+  "text": "Romania's minimum wage? A hundred and fifteen euros a month in two thousand seven. Eight hundred and twenty-five today."
+ },
+ {
+  "i": 25,
+  "spk": "N",
+  "t0": 172.212,
+  "t1": 181.131,
+  "text": "In two thousand eight, leaving made you three times richer. Today? About one and a half. Point to Andrei... a smaller point than it used to be."
+ },
+ {
+  "i": 26,
+  "spk": "A",
+  "t0": 181.481,
+  "t1": 182.671,
+  "text": "I work in logistics."
+ },
+ {
+  "i": 27,
+  "spk": "I",
+  "t0": 183.021,
+  "t1": 184.507,
+  "text": "You stack boxes, Andrei."
+ },
+ {
+  "i": 28,
+  "spk": "I",
+  "t0": 184.957,
+  "t1": 186.978,
+  "text": "Fun fact: that's before tax."
+ },
+ {
+  "i": 29,
+  "spk": "A",
+  "t0": 187.328,
+  "t1": 189.143,
+  "text": "...I know what \"before tax\" means."
+ },
+ {
+  "i": 30,
+  "spk": "N",
+  "t0": 189.493,
+  "t1": 191.281,
+  "text": "So much for two and a half times."
+ },
+ {
+  "i": 31,
+  "spk": "N",
+  "t0": 191.731,
+  "t1": 199.019,
+  "text": "Andrei has an engineering degree. He's not unusual: about half of Romanian graduates abroad work below their skills."
+ },
+ {
+  "i": 32,
+  "spk": "N",
+  "t0": 199.469,
+  "t1": 205.357,
+  "text": "And ask Romanian emigrants in general... almost nine in ten say they're not using their full potential."
+ },
+ {
+  "i": 33,
+  "spk": "N",
+  "t0": 205.807,
+  "t1": 219.177,
+  "text": "Ioana became a doctor... right when Romania stopped losing them. Between twenty sixteen and twenty twenty-two, doctors' pay more than doubled, and the number leaving each year fell by more than two-thirds. Point to Ioana."
+ },
+ {
+  "i": 34,
+  "spk": "I",
+  "t0": 219.527,
+  "t1": 221.594,
+  "text": "I own my apartment. No mortgage."
+ },
+ {
+  "i": 35,
+  "spk": "N",
+  "t0": 221.944,
+  "t1": 229.353,
+  "text": "So does almost everyone here. Ninety-three percent of Romanians own their home. Barely one percent are still paying for it."
+ },
+ {
+  "i": 36,
+  "spk": "N",
+  "t0": 229.803,
+  "t1": 236.006,
+  "text": "The catch? Her mother lives in the next room. Romania has the most overcrowded homes in the E U."
+ },
+ {
+  "i": 37,
+  "spk": "VM",
+  "t0": 236.356,
+  "t1": 241.086,
+  "text": "Bigger than it needed to be... you had to prove the sacrifice was worth it."
+ },
+ {
+  "i": 38,
+  "spk": "N",
+  "t0": 241.436,
+  "t1": 246.44,
+  "text": "He has a big, empty house. She has a small, full one. Draw."
+ },
+ {
+  "i": 39,
+  "spk": "N",
+  "t0": 246.89,
+  "t1": 249.991,
+  "text": "Round four. This is where the jokes stop."
+ },
+ {
+  "i": 40,
+  "spk": "N",
+  "t0": 250.441,
+  "t1": 255.741,
+  "text": "Andrei's son grew up with his grandmother. For six years, his parents were a face on a phone."
+ },
+ {
+  "i": 41,
+  "spk": "N",
+  "t0": 256.191,
+  "t1": 267.352,
+  "text": "Officially, about fifty thousand Romanian children have a parent working abroad. A national survey estimated over half a million. One number counts paperwork. The other asks families."
+ },
+ {
+  "i": 42,
+  "spk": "N",
+  "t0": 267.802,
+  "t1": 273.184,
+  "text": "Researchers found these children often do better at school... but face a higher risk of depression."
+ },
+ {
+  "i": 43,
+  "spk": "N",
+  "t0": 273.634,
+  "t1": 287.351,
+  "text": "Their mothers pay too. There's even a name for the depression some women bring home after years of caring for elderly Italians: \"Italy syndrome.\" It's not an official diagnosis. But psychiatrists in Romania see it every year."
+ },
+ {
+  "i": 44,
+  "spk": "N",
+  "t0": 287.801,
+  "t1": 293.464,
+  "text": "Romanians have a word for the whole feeling: dor... the ache of missing someone far away."
+ },
+ {
+  "i": 45,
+  "spk": "VF",
+  "t0": 293.814,
+  "t1": 301.254,
+  "text": "Parents send money home. Children send hearts on WhatsApp. The most expensive tax in Romania is called dor."
+ },
+ {
+  "i": 46,
+  "spk": "N",
+  "t0": 301.604,
+  "t1": 303.037,
+  "text": "Nobody gets this point."
+ },
+ {
+  "i": 47,
+  "spk": "A",
+  "t0": 303.387,
+  "t1": 305.249,
+  "text": "At least my money built something."
+ },
+ {
+  "i": 48,
+  "spk": "N",
+  "t0": 305.599,
+  "t1": 315.014,
+  "text": "He's not wrong. In twenty twenty-four, Romanians abroad sent home six point eight billion euros... more than every foreign company invested in Romania that year."
+ },
+ {
+  "i": 49,
+  "spk": "A",
+  "t0": 315.364,
+  "t1": 317.391,
+  "text": "So I'm basically an investor."
+ },
+ {
+  "i": 50,
+  "spk": "I",
+  "t0": 317.741,
+  "t1": 319.352,
+  "text": "You're basically an A T M."
+ },
+ {
+  "i": 51,
+  "spk": "N",
+  "t0": 319.702,
+  "t1": 323.612,
+  "text": "Then the doorbell rings. The man delivering dinner is from Nepal."
+ },
+ {
+  "i": 52,
+  "spk": "N",
+  "t0": 324.062,
+  "t1": 332.467,
+  "text": "Romania now hires tens of thousands of workers from outside Europe... and in twenty twenty-four they sent one point seven billion euros home."
+ },
+ {
+  "i": 53,
+  "spk": "N",
+  "t0": 332.917,
+  "t1": 342.022,
+  "text": "And the strangest number of all: since twenty twenty-two, more people have been moving into Romania than out. In twenty twenty-five, about a hundred thousand more."
+ },
+ {
+  "i": 54,
+  "spk": "N",
+  "t0": 342.472,
+  "t1": 347.004,
+  "text": "For someone in Kathmandu, Romania is the Germany. Point to Andrei."
+ },
+ {
+  "i": 55,
+  "spk": "N",
+  "t0": 347.454,
+  "t1": 350.404,
+  "text": "Last round. Will Andrei ever come home?"
+ },
+ {
+  "i": 56,
+  "spk": "N",
+  "t0": 350.854,
+  "t1": 360.403,
+  "text": "Many do. By the O E C D's estimate, somewhere between a hundred and sixty and two hundred thousand a year were coming back from Europe. Here's what coming home sounds like."
+ },
+ {
+  "i": 57,
+  "spk": "VM",
+  "t0": 360.753,
+  "t1": 369.92,
+  "text": "Twenty years in Italy. I came back and opened a little hardware shop. Then I found out I have to pay a tax to put a poster in my own window."
+ },
+ {
+  "i": 58,
+  "spk": "VF",
+  "t0": 370.27,
+  "t1": 375.605,
+  "text": "Came back from Germany last August. No regrets. Still wondering what I was thinking."
+ },
+ {
+  "i": 59,
+  "spk": "VM",
+  "t0": 375.955,
+  "t1": 379.898,
+  "text": "I came back to stay. Six months later, I'm leaving again."
+ },
+ {
+  "i": 60,
+  "spk": "VF",
+  "t0": 380.248,
+  "t1": 384.785,
+  "text": "I came back for my parents. They need my hands now... not just my money."
+ },
+ {
+  "i": 61,
+  "spk": "N",
+  "t0": 385.135,
+  "t1": 391.314,
+  "text": "Coming home isn't simple. But every reason to do it is sitting at this table. Point to Ioana."
+ },
+ {
+  "i": 62,
+  "spk": "N",
+  "t0": 391.764,
+  "t1": 401.224,
+  "text": "But there's one more person at this table. Andrei's son is fifteen. He thinks in German. His school, his friends, his life... all there."
+ },
+ {
+  "i": 63,
+  "spk": "VF",
+  "t0": 401.574,
+  "t1": 408.587,
+  "text": "His school, his friends, his whole life is here. He won't want to live in Romania. He won't send money there."
+ },
+ {
+  "i": 64,
+  "spk": "N",
+  "t0": 408.937,
+  "t1": 415.308,
+  "text": "The money that rebuilt Romania's villages came from the generation that left. Their children may never send it."
+ },
+ {
+  "i": 65,
+  "spk": "N",
+  "t0": 415.758,
+  "t1": 419.903,
+  "text": "Two points each. And the only round nobody won was family."
+ },
+ {
+  "i": 66,
+  "spk": "N",
+  "t0": 420.353,
+  "t1": 432.897,
+  "text": "In two thousand eight, leaving was the obvious answer. In twenty twenty-four, fewer Romanians moved abroad than in any year since joining the E U. Andrei didn't choose wrong. The math just changed while he was gone."
+ },
+ {
+  "i": 67,
+  "spk": "I",
+  "t0": 433.247,
+  "t1": 435.437,
+  "text": "So... how much is your rent?"
+ },
+ {
+  "i": 68,
+  "spk": "A",
+  "t0": 435.787,
+  "t1": 437.001,
+  "text": "...Merry Christmas, Ioana."
+ },
+ {
+  "i": 69,
+  "spk": "N",
+  "t0": 437.351,
+  "t1": 445.929,
+  "text": "Now you. What would it take for YOU to leave your country... double the pay? Triple? Never? Tell us where you're from, and your number."
+ },
+ {
+  "i": 70,
+  "spk": "N",
+  "t0": 446.379,
+  "t1": 450.329,
+  "text": "And if you're Romanian: did you leave, or stay... and was it worth it?"
+ },
+ {
+  "i": 71,
+  "spk": "N",
+  "t0": 450.779,
+  "t1": 454.487,
+  "text": "Got a number wrong? Tell us. We'll fix it at the start of the next video."
+ },
+ {
+  "i": 72,
+  "spk": "N",
+  "t0": 454.937,
+  "t1": 460.758,
+  "text": "Next: Hungary. Right next door... and far fewer people left. Why?"
+ }
+]

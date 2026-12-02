@@ -1,7 +1,7 @@
 # Opening 30 s sound for "Stay or Leave?": code-made SFX (roulette ticks, click, whooshes, card pops, count ticks, barrier creak)
 # + the generated ElevenLabs ambiences. No comedy stingers. Narration (if present) at in/narration.wav, else SFX only.
 import sys, os, subprocess, wave, numpy as np
-SR=48000; END=31.5; N=int(END*SR); rng=np.random.default_rng(3)
+SR=48000; END=32.9; N=int(END*SR); rng=np.random.default_rng(3)
 ld=lambda p: np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',p,'-f','f32le','-ac','2','-ar',str(SR),'-'],capture_output=True,check=True).stdout,np.float32).reshape(-1,2).copy()
 t_=lambda d: np.arange(int(d*SR))/SR
 def lp(x,f):  # one-pole lowpass
@@ -38,13 +38,13 @@ put(tick(1800,.05),15.1,-18); put(whoosh(1.4),15.12,-22); put(thump(55),16.6,-14
 for j in range(3): put(ding(1046,.25),16.6+.16*2*j,-30)
 put(pop(),15.9,-20)
 # 18.3 Europe map: whoosh into the map, glow chime, count ticks for 19,000,000, pops for cards and arrow
-put(whoosh(.6),18.2,-22); put(ding(880,1.2),18.7,-32)
-put(pop(),19.2,-20); k=19.6; g=.08
-while k<21.2: put(tick(2200+600*(k-19.6)),k,-31); k+=g; g=max(.035,g*.92)
-put(whoosh(.5),23.25,-28,.4); put(pop(),23.3,-22)
+put(whoosh(.6),17.25,-22); put(ding(880,1.2),17.75,-32)
+put(pop(),18.2,-20); k=18.6; g=.08
+while k<20.2: put(tick(2200+600*(k-18.6)),k,-31); k+=g; g=max(.035,g*.92)
+put(whoosh(.5),22.45,-28,.4); put(pop(),22.5,-22)
 # 26.3 border at dawn: wind + distant village, barrier creak as the doors open
-amb=ld('sfx/snow_village.mp3'); d=int(5.2*SR); a=amb[:d]*np.minimum(1,np.arange(d)/SR/.4)[:,None]
-put(a,26.1,-30); put(whoosh(.4),26.25,-30,.3); put(creak(1.0),29.3,-22,.3); put(thump(80,.3),30.25,-24,.3)
+amb=ld('sfx/snow_village.mp3'); d=int(6.6*SR); a=amb[:d]*np.minimum(1,np.arange(d)/SR/.4)[:,None]
+put(a,26.1,-30); put(whoosh(.4),26.2,-30,.3); put(creak(1.0),29.4,-22,.3); put(thump(80,.3),30.35,-24,.3)
 nar='in/narration.wav'
 mix=out + (np.pad(ld(nar),((0,N),(0,0)))[:N] if os.path.exists(nar) else 0)
 mix*=np.minimum(1,(END-np.arange(N)/SR)/.6)[:,None]
