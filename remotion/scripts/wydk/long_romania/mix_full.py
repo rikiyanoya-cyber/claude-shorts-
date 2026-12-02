@@ -65,8 +65,8 @@ for i, off in ((25, 4.5), (33, 9.5), (54, 2.0), (61, 4.0)): cue('pop', at(i, off
 G = json.load(open('gtimes.json'))
 COUNT = {'births': [(.5, 1.2), (1.5, 1.4)], 'minwage': [(1.0, .9)], 'payslip': [(.4, 1.2)], 'recap': [(1.3, 1.2)]}
 BARS = {'pay2008': [.35, .7], 'twist': [.5, 1.1], 'pay66': [.35, .7], 'minwage': [.4, 1.2], 'ratio': [.4, 1.3], 'doctors': [.35, .7],
-        'crowded': [.35], 'kids': [.35, .7], 'mapRemit': [1.8, 2.1]}
-ICONS = {'grads': (5, 7.74), 'nine': (9, 3.64), 'homes': (93, 7.86)}   # (icons that light, shot length)
+        'crowded': [.35], 'mortgage': [.35, .7], 'kids': [.35, .7], 'mapRemit': [1.8, 2.1]}
+ICONS = {'grads': (5, G['grads'][1]), 'nine': (9, G['nine'][1]), 'homes': (93, G['homes'][1])}   # (icons that light, shot length)
 for g, hits in COUNT.items():
     for off, d in hits: cue('counter', G[g][0] + off, -24, dur=d, fade_out=.25)
 for g, offs in BARS.items():
@@ -95,6 +95,14 @@ for k_ in ('scoreIntro', 'nopoint', 'scoreFinal'): cue('pop', G[k_][0] + .15, -2
 r4a, r4b = int(at(39, -1.0) * SR), int(at(39, .2) * SR); out[r4a:r4b] *= 0
 mix = nar + out
 mix *= np.minimum(1, (END - np.arange(N) / SR) / .8)[:, None]
+m = (mix / max(1, np.abs(mix).max() / .9) * 32767).astype('<i2')
+# cold open (reviewer 2026-12-02): the Andrei/Ioana car moment plays first, then a whoosh into the episode from the top
+ta, tb = L[15][0] - .12, L[17][0] - .12; A_, B_ = int(ta * SR), int(tb * SR)
+tease = mix[A_:B_].copy(); tease *= np.minimum(1, (len(tease) - np.arange(len(tease))) / SR / .25)[:, None]
+mix = np.concatenate([tease, mix]); out2 = np.zeros_like(mix); CUE_T = len(tease) / SR
+wh = CACHE.get('sfx/whoosh.mp3')
+if wh is not None:
+    x = wh / rms(wh) * vr * 10 ** (-20 / 20); a = int((CUE_T - .25) * SR); mix[a:a + len(x)] += x[:len(mix) - a]
 m = (mix / max(1, np.abs(mix).max() / .9) * 32767).astype('<i2')
 with wave.open('mix_full.wav', 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(m.tobytes())
 print('missing (not yet generated):', sorted(missing))

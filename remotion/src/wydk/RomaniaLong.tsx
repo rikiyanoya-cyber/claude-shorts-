@@ -32,7 +32,7 @@ const PLAN: Record<number, Item[]> = {
   20: ["street3", "street4", { g: "scoreIntro" }],
   21: ["table"], 22: ["table_fingers"], 23: ["table_point", { g: "pay66" }], 24: [{ g: "minwage" }, "table_gma", "table_ioana2"], 25: ["table_trophy", { g: "ratio" }, "table_shrug"],
   26: ["table_proud"], 27: ["table_boxes"], 28: ["wh1", { g: "payslip" }], 30: ["wh2"], 31: [{ g: "grads" }], 32: ["wh3", { g: "nine" }], 33: ["hosp1", { g: "doctors" }, "hosp2"],
-  34: ["flat1"], 35: [{ g: "homes" }], 36: ["flat2", { g: "crowded" }, "flat3"], 37: ["house1"], 38: ["house2", "house3"],
+  34: ["flat1"], 35: [{ g: "homes" }, { g: "mortgage" }], 36: ["flat2", { g: "crowded" }, "flat3"], 37: ["house1"], 38: ["house2", "house3"],
   39: [{ g: "round4" }], 40: ["gma1"], 41: ["gma2", { g: "kids" }, "gma2c"], 42: ["gma2b"], 43: ["italy", "italy2", "italy3"], 44: ["gma_window", { g: "dor" }], 45: ["gma3", "gma3b"], 46: [{ g: "nopoint" }],
   47: ["table_phone"], 48: ["table_phone2", { g: "mapRemit" }], 49: ["table_atm"], 51: ["door"], 52: ["site", { g: "mapNepal" }, "site2"], 53: [{ g: "mapInflow" }, "nepal", "nepal1b"], 54: ["nepal2"],
   55: ["table_mother"], 56: ["airport", { g: "mapReturn" }], 57: ["shop1", "shop2"], 58: ["back1"], 59: ["back2"], 60: ["back3"], 61: ["table_warm", "table_warm2"],
@@ -59,7 +59,7 @@ const SHOTS: Shot[] = (() => {
 const Picture: React.FC<{ k: string; u: number; d: number; i: number }> = ({ k, u, d, i }) => {
   let z: number, x = 0;
   if (STAR.has(k)) { const p = interpolate(u, [0, .18], [0, 1], { extrapolateRight: "clamp" }); z = 1 + .07 * ease(p) + .01 * u / d; }
-  else { const e = ease(Math.min(1, u / d)); z = i % 2 ? 1.06 - .05 * e : 1.01 + .05 * e; x = (i % 3 - 1) * 14 * e; }
+  else { const e = ease(Math.min(1, u / d)), a = Math.min(.12, Math.max(.05, .016 * d)); z = i % 2 ? 1.01 + a - a * e : 1.01 + a * e; x = (i % 3 - 1) * Math.min((14 + 4 * d) * e, (z - 1) * W / 2 - 2); }
   return <AbsoluteFill style={{ transform: `translateX(${x}px) scale(${z})`, transformOrigin: "50% 45%" }}>
     <Img src={staticFile(`rolong/c${NUM[k]}.jpg`)} style={{ width: W, height: H, objectFit: "cover" }} />
   </AbsoluteFill>;
@@ -91,7 +91,8 @@ const G: React.FC<{ name: string; k: number; d: number }> = ({ name, k, d }) => 
     case "grads": return <IconGrid k={k} dur={d} title="ROMANIAN GRADUATES ABROAD" n={10} hi={5} cols={10} icon="person" dimHi label="about 1 in 2 work below their skills" source="OECD, 2015/16 data" />;
     case "nine": return <IconGrid k={k} dur={d} title="NOT USING THEIR FULL POTENTIAL" n={10} hi={9} cols={10} icon="person" dimHi label="almost 9 in 10 Romanian emigrants say so" source="OECD, 2014 survey, self-reported" />;
     case "doctors": return <Bars k={k} dur={d} title="DOCTORS LEAVING FOR EUROPE, PER YEAR" bars={[{ label: "2012", v: 1532, c: CREAM }, { label: "2021", v: 461, c: SAGE }]} note="2016–2022: doctors' pay more than doubled" source="Zapata et al. 2025" />;
-    case "homes": return <IconGrid k={k} dur={d} title="OWN THEIR HOME" n={100} hi={93} cols={20} icon="house" label="93.2% own · 1.1% still pay a mortgage (EU: 24.8%)" source="Eurostat 2025" />;
+    case "homes": return <IconGrid k={k} dur={d} title="OWN THEIR HOME" n={100} hi={93} cols={20} icon="house" label="93.2% of Romanians own their home" source="Eurostat 2025" />;
+    case "mortgage": return <Bars k={k} dur={d} title="STILL PAYING A MORTGAGE" bars={[{ label: "Romania", v: 1.1, c: AMBER, text: "1.1%" }, { label: "EU average", v: 24.8, c: CREAM, text: "24.8%" }]} max={30} note="almost every home is fully paid off" source="Eurostat 2025" />;
     case "crowded": return <Bars k={k} dur={d} title="OVERCROWDED HOMES" bars={[{ label: "Romania", v: 40.4, c: BRICK, text: "40.4%" }]} max={50} note="the highest in the EU" source="Eurostat 2025" />;
     case "round4": return <BigTitle k={k} dur={d} top="ROUND 4" main="FAMILY" sub="This is where the jokes stop." />;
     case "kids": return <Bars k={k} dur={d} title="CHILDREN WITH A PARENT WORKING ABROAD" bars={[{ label: "Official count", v: 50364, c: CREAM }, { label: "National survey", v: 536000, c: AMBER }]} note="one counts paperwork, the other asks families" source="ANPDCA Dec 31, 2025 · Salvați Copiii 2021–22" />;
@@ -157,7 +158,7 @@ const Payslip: React.FC<{ k: number }> = ({ k }) => <AbsoluteFill style={{ backg
     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}><Lab s={50}>per month</Lab><Roll k={k - .4} to={2897} d={1.2} s={110} pre="€" /></div>
     <div style={{ marginTop: 26, display: "inline-block", padding: "8px 26px", border: `7px solid ${BRICK}`, borderRadius: 14, transform: `rotate(-6deg) scale(${back(prog(k, 1.9, .3)) * 1.0})`, opacity: prog(k, 1.9, .15) }}>
       <Big s={70} c={BRICK} sw={0}>BEFORE TAX</Big></div>
-    <Lab s={30} style={{ marginTop: 18 }}>German Federal Employment Agency, 2025</Lab>
+    <Lab s={40} style={{ marginTop: 18 }}>German Federal Employment Agency, 2025</Lab>
   </div>
 </AbsoluteFill>;
 const RemitBars: React.FC<{ k: number }> = ({ k }) => <foreignObject x={1180} y={640} width={700} height={380}>
@@ -169,9 +170,9 @@ const RemitBars: React.FC<{ k: number }> = ({ k }) => <foreignObject x={1180} y=
 const Recap: React.FC<{ k: number }> = ({ k }) => <AbsoluteFill style={{ background: TEAL }}>
   <div style={{ position: "absolute", left: 0, right: 0, top: 110, textAlign: "center" }}><Big s={76} c={CREAM} sw={7}>THE MATH CHANGED</Big></div>
   <div style={{ position: "absolute", left: 160, top: 330, width: 760, textAlign: "center", opacity: prog(k, .3, .4) }}>
-    <Lab s={46} c={CREAM}>Romanian pay vs German pay</Lab><Big s={150}>29% → 66%</Big><Lab s={36} c={CREAM}>2008 → today · Eurostat</Lab></div>
+    <Lab s={46} c={CREAM}>Romanian pay vs German pay</Lab><Big s={150}>29% → 66%</Big><Lab s={44} c={CREAM}>2008 → today · Eurostat</Lab></div>
   <div style={{ position: "absolute", left: 1000, top: 330, width: 780, textAlign: "center", opacity: prog(k, 1.2, .4) }}>
-    <Lab s={46} c={CREAM}>moved to OECD countries, 2024</Lab><Roll k={k - 1.3} to={213000} d={1.2} s={150} c={SAGE} /><Lab s={36} c={CREAM}>lowest since joining the EU · OECD 2026</Lab></div>
+    <Lab s={46} c={CREAM}>moved to OECD countries, 2024</Lab><Roll k={k - 1.3} to={213000} d={1.2} s={150} c={SAGE} /><Lab s={44} c={CREAM}>lowest since joining the EU · OECD 2026</Lab></div>
 </AbsoluteFill>;
 const Poll: React.FC<{ k: number }> = ({ k }) => <AbsoluteFill style={{ background: TEAL, alignItems: "center" }}>
   <div style={{ marginTop: 140 }}><Big s={86} c={CREAM} sw={7}>WHAT WOULD IT TAKE?</Big></div>
@@ -185,7 +186,7 @@ const Poll: React.FC<{ k: number }> = ({ k }) => <AbsoluteFill style={{ backgrou
 const at = (i: number, off = 0) => L[i][0] + off;
 const CARDS: { a: number; d: number; x: number; y: number; w: number; body: (k: number) => React.ReactNode }[] = [
   { a: 5.75, d: 3.1, x: 110, y: 110, w: 560, body: () => <><Lab s={44}>SAME WORK</Lab><Big s={128}>×2.5 PAY</Big></> },
-  { a: 9.3, d: 4.1, x: 90, y: 96, w: 760, body: (k) => <><Roll k={k} to={4.6e6} d={1.8} s={108} /><Lab s={46}>people born in Romania live abroad</Lab><Lab s={30}>UN DESA 2024</Lab></> },
+  { a: 9.3, d: 4.1, x: 90, y: 96, w: 760, body: (k) => <><Roll k={k} to={4.6e6} d={1.8} s={108} /><Lab s={46}>people born in Romania live abroad</Lab><Lab s={38}>UN DESA 2024</Lab></> },
   { a: 15.9, d: 1.4, x: 1300, y: 120, w: 470, body: () => <Big s={120} c={CREAM}>AGAIN.</Big> },
   { a: 18.2, d: 3.1, x: 110, y: 110, w: 600, body: (k) => <><Lab s={48}>ROMANIA</Lab><Roll k={k - .3} to={19e6} d={1.6} s={112} /><Lab s={42}>people</Lab></> },
   { a: 22.5, d: 3.65, x: 1320, y: 150, w: 420, body: () => <Lab s={44}>EASTERN EDGE<br />OF THE EU</Lab> },
@@ -218,12 +219,23 @@ const ShotView: React.FC<{ s: Shot; t: number }> = ({ s, t }) => {
   const u = t - s.a, d = s.b - s.a, it = s.item;
   if (typeof it === "string") return <>{<Picture k={it} u={u} d={d} i={s.idx} />}{it === "bus_split" && <YearTags k={u} />}</>;
   if ("seq" in it) return <Seq which={it.seq} t={t} a={s.a} />;
-  return <G name={it.g} k={u} d={d} />;
+  const zz = 1 + .045 * ease(Math.min(1, u / d));   // a slow push so no chart sits still
+  return <AbsoluteFill style={{ transform: `scale(${zz})` }}><G name={it.g} k={u} d={d} /></AbsoluteFill>;
 };
 const YearTags: React.FC<{ k: number }> = ({ k }) => <>
   {[["2008", 300, CREAM], ["2024", 1340, AMBER]].map(([y, x, c], i) => <div key={i} style={{ position: "absolute", left: x as number, top: 130, width: 280, textAlign: "center", padding: "10px 0",
     background: INK, border: `5px solid ${c}`, borderRadius: 20, opacity: prog(k, .2 + i * .5, .3), transform: `scale(${back(prog(k, .2 + i * .5, .35))})` }}><Big s={96} c={c as string} sw={0}>{y}</Big></div>)}
   <div style={{ position: "absolute", left: 957, top: 0, width: 6, height: H, background: INK, opacity: .9 }} /></>;
+// who is who: a small name tag the first time each person appears (viewers abroad mixed up the two older women)
+const TAGS: [string, string, string][] = [["street1", "ANDREI", "left in 2008"], ["street2", "IOANA", "stayed"], ["table", "GRANDMA", "she raised Andrei's son"], ["flat2", "IOANA'S MOTHER", "lives in the next room"], ["table_son", "ANDREI'S SON", "15, grew up in Germany"]];
+const NameTag: React.FC<{ t: number }> = ({ t }) => {
+  for (const [key, who, what] of TAGS) { const sh = SHOTS.find((x) => x.item === key); if (!sh) continue; const k = t - sh.a - .4, d = Math.min(3.2, sh.b - sh.a - .5);
+    if (k < 0 || k > d) continue; const al = Math.min(1, k / .2) * Math.min(1, (d - k) / .3);
+    return <div style={{ position: "absolute", left: 80, bottom: 90, opacity: al, transform: `translateX(${(1 - ease(Math.min(1, k / .3))) * -60}px)` }}>
+      <div style={{ background: INK, padding: "10px 26px 12px", borderRadius: 16, border: `5px solid ${AMBER}` }}><Big s={64} c={AMBER} sw={0}>{who}</Big>
+        <Lab s={40} c={CREAM}>{what}</Lab></div></div>; }
+  return null;
+};
 const sceneOf = (it: Item) => typeof it === "string" ? it.replace(/[0-9]+$|_.*$/, "") : "g";
 
 const useFonts = () => {
@@ -236,9 +248,15 @@ const Grain: React.FC<{ f: number }> = ({ f }) => <AbsoluteFill style={{ pointer
     <rect width={W} height={H} filter="url(#g)" opacity={.05} /></svg>
   <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 60%, rgba(10,14,14,.32) 100%)" }} /></AbsoluteFill>;
 
+export const RL_TEASE: [number, number] = [lineStart(15), lineStart(17)];
+const TD = RL_TEASE[1] - RL_TEASE[0];
+export const RL_TOTAL = RL_END + TD;
 export const RomaniaLong: React.FC = () => {
   useFonts();
-  const f = useCurrentFrame(), t = f / FPS;
+  const f0 = useCurrentFrame(), t0 = f0 / FPS;
+  return <Body t={t0 < TD ? RL_TEASE[0] + t0 : t0 - TD} f={f0} />;
+};
+const Body: React.FC<{ t: number; f: number }> = ({ t, f }) => {
   const k = Math.max(0, SHOTS.findIndex((s) => s.a <= t && t < s.b)), s = SHOTS[Math.min(k, SHOTS.length - 1)], prev = SHOTS[k - 1];
   const CUT = .3, u = (t - s.a) / CUT;
   let body: React.ReactNode = <ShotView s={s} t={t} />;
@@ -265,6 +283,7 @@ export const RomaniaLong: React.FC = () => {
       {CARDS.map((c, i) => <CardBox key={i} k={t - c.a} dur={c.d} x={c.x} y={c.y} w={c.w}>{c.body(t - c.a)}</CardBox>)}
       {typeof s.item === "string" && <RunningScore t={t} />}
       <RoundTitle t={t} />
+      <NameTag t={t} />
       <Grain f={f} />
     </AbsoluteFill>
   </AbsoluteFill>;

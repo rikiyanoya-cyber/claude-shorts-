@@ -42,7 +42,7 @@ export const CardBox: React.FC<{ k: number; dur: number; x: number; y: number; w
     boxShadow: "12px 14px 0 rgba(19,27,26,.6)", textAlign: "center", opacity: al, transform: `scale(${sc}) rotate(${(1 - Math.min(1, k / .3)) * -2}deg)` }}>{children}</div>;
 };
 const Src: React.FC<{ children: React.ReactNode }> = ({ children }) =>
-  <div style={{ position: "absolute", right: 56, bottom: 40, fontFamily: "PH", fontSize: 30, color: CREAM, opacity: .8 }}>{children}</div>;
+  <div style={{ position: "absolute", right: 48, bottom: 34, fontFamily: "PH", fontSize: 42, color: CREAM, background: "rgba(19,27,26,.55)", padding: "4px 18px", borderRadius: 12 }}>{children}</div>;
 const Title: React.FC<{ k: number; children: React.ReactNode; c?: string; band?: boolean }> = ({ k, children, c = CREAM, band }) =>
   <div style={{ position: "absolute", left: 0, right: 0, top: band ? 0 : 70, padding: band ? "52px 0 34px" : 0, textAlign: "center", opacity: prog(k, .1, .4),
     background: band ? "linear-gradient(rgba(14,28,30,.82), rgba(14,28,30,.55) 70%, rgba(14,28,30,0))" : "none", transform: `translateY(${(1 - prog(k, .1, .4)) * -20}px)` }}><Big s={Math.min(76, Math.floor(1700 / Math.max(1, String(children).length) / .62))} c={c} sw={7}>{children}</Big></div>;
@@ -149,7 +149,7 @@ export const Bars: React.FC<{ k: number; dur: number; title: string; bars: Bar[]
         <div style={{ position: "absolute", left: x0, top: y, width: Math.max(8, wv), height: 82, background: b.c ?? CREAM, border: `6px solid ${INK}`, borderRadius: 16, boxShadow: "8px 10px 0 rgba(0,0,0,.35)" }} />
         <div style={{ position: "absolute", left: x0 + Math.max(8, wv) + 26, top: y - 6, opacity: prog(k, .6 + i * .35, .3) }}><Big s={76} c={b.c ?? CREAM} sw={7}>{b.text ?? unit(b.v * u)}</Big></div>
       </div>; })}
-    {note && <div style={{ position: "absolute", left: 0, right: 0, bottom: 120, textAlign: "center", opacity: prog(k, 1.6, .4) }}><Lab s={50} c={CREAM}>{note}</Lab></div>}
+    {note && <div style={{ position: "absolute", left: 0, right: 0, bottom: 120, textAlign: "center", opacity: prog(k, 1.6, .4) }}><Lab s={64} c={CREAM}>{note}</Lab></div>}
     {source && <Src>{source}</Src>}
   </AbsoluteFill>;
 };
@@ -167,7 +167,7 @@ export const IconGrid: React.FC<{ k: number; dur: number; title: string; n: numb
         return icon === "person" ? <Person key={i} x={cx} y={cy + 6 * s} s={s * 1.5 * pop} c={c} /> :
           <g key={i} transform={`translate(${cx} ${cy}) scale(${s * .9 * pop})`}><path d="M-16 4 L0 -12 L16 4 L16 18 L-16 18 Z" fill={c} stroke={INK} strokeWidth={3.5} strokeLinejoin="round" /></g>; })}
     </svg>
-    {label && <div style={{ position: "absolute", left: 0, right: 0, top: y0 + rows * cell + 30, textAlign: "center", opacity: prog(k, 1.2, .4) }}><Lab s={54} c={CREAM}>{label}</Lab></div>}
+    {label && <div style={{ position: "absolute", left: 0, right: 0, top: y0 + rows * cell + 30, textAlign: "center", opacity: prog(k, 1.2, .4) }}><Lab s={72} c={CREAM}>{label}</Lab></div>}
     {source && <Src>{source}</Src>}
   </AbsoluteFill>;
 };
@@ -185,7 +185,7 @@ export const ThenNow: React.FC<{ k: number; dur: number; title: string; a: [stri
     {col(560, a[0], a[1], .4, CREAM)}{col(1060, b[0], b[1], 1.2, AMBER)}
     <svg width={W} height={H} style={{ position: "absolute" }}><path d={`M 900 ${560} Q 960 ${470} 1030 ${520}`} fill="none" stroke={CREAM} strokeWidth={10} strokeLinecap="round" opacity={prog(k, 1.0, .4)} />
       <polygon points="1040,500 1046,540 1010,528" fill={CREAM} opacity={prog(k, 1.0, .4)} /></svg>
-    {note && <div style={{ position: "absolute", left: 0, right: 0, bottom: 70, textAlign: "center", opacity: prog(k, 1.8, .4) }}><Lab s={48} c={CREAM}>{note}</Lab></div>}
+    {note && <div style={{ position: "absolute", left: 0, right: 0, bottom: 70, textAlign: "center", opacity: prog(k, 1.8, .4) }}><Lab s={62} c={CREAM}>{note}</Lab></div>}
     {source && <Src>{source}</Src>}
   </AbsoluteFill>;
 };
