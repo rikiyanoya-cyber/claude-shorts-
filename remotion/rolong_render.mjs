@@ -9,5 +9,5 @@ const serveUrl = await bundle({ entryPoint: path.join(__dirname, "src", "index.t
 const composition = await selectComposition({ serveUrl, id, inputProps: {}, browserExecutable });
 if (args[0] === "--stills") { fs.mkdirSync(args[1], { recursive: true });
   for (const f of args.slice(2).map(Number)) await renderStill({ serveUrl, composition, frame: f, output: path.join(args[1], `${f}.jpg`), imageFormat: "jpeg", jpegQuality: 85, browserExecutable });
-} else await renderMedia({ serveUrl, composition, codec: "h264", crf: 18, outputLocation: args[0], browserExecutable, concurrency: 3, muted: true });
+} else await renderMedia({ serveUrl, composition, codec: "h264", crf: 18, outputLocation: args[0], browserExecutable, concurrency: 4, muted: true });
 console.log("done");
