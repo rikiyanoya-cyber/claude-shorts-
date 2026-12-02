@@ -61,13 +61,22 @@ cue('whoosh', at(72, 0) + 4.9, -22)                                 # the fly-in
 cue('whoosh', 13.35, -22); cue('roulette', 13.45, -18, dur=2.4, fade_out=.3); cue('whoosh', 15.0, -22)
 for i in (21, 26, 34, 47, 55, 62, 65): cue('whoosh', at(i, -1.3), -24)   # round titles
 for i, off in ((25, 4.5), (33, 9.5), (54, 2.0), (61, 4.0)): cue('pop', at(i, off), -18)  # points on the scoreboard
-# numbers: a ticking counter whenever a number rolls up or a bar / icon row grows (owner 2026-12-02)
+# three different sounds (owner 2026-12-02): numbers rolling up = 'counter', bars growing = 'bar_grow', icons lighting = 'icon_on' (one per icon)
 G = json.load(open('gtimes.json'))
-NUMS = {'pay2008': [(.35, 1.6)], 'births': [(.5, 1.2), (1.5, 1.4)], 'twist': [(.5, 1.4)], 'pay66': [(.35, 1.6)], 'minwage': [(.4, 1.8)],
-        'ratio': [(.4, 1.8)], 'payslip': [(.4, 1.2)], 'grads': [(.6, 2.0)], 'nine': [(.6, 1.6)], 'doctors': [(.35, 1.6)], 'homes': [(.6, 2.2)],
-        'crowded': [(.35, .9)], 'kids': [(.35, 1.6)], 'mapRemit': [(1.8, 1.1)], 'recap': [(1.3, 1.2)]}
-for g, hits in NUMS.items():
+COUNT = {'births': [(.5, 1.2), (1.5, 1.4)], 'minwage': [(1.0, .9)], 'payslip': [(.4, 1.2)], 'recap': [(1.3, 1.2)]}
+BARS = {'pay2008': [.35, .7], 'twist': [.5, 1.1], 'pay66': [.35, .7], 'minwage': [.4, 1.2], 'ratio': [.4, 1.3], 'doctors': [.35, .7],
+        'crowded': [.35], 'kids': [.35, .7], 'mapRemit': [1.8, 2.1]}
+ICONS = {'grads': (5, 7.74), 'nine': (9, 3.64), 'homes': (93, 7.86)}   # (icons that light, shot length)
+for g, hits in COUNT.items():
     for off, d in hits: cue('counter', G[g][0] + off, -24, dur=d, fade_out=.25)
+for g, offs in BARS.items():
+    for off in offs: cue('bar_grow', G[g][0] + off, -22)
+def ez(u): return 3 * u * u * (1 - u) * .0 + u * u * (3 - 2 * u)   # close to the on-screen ease
+for g, (hi, d) in ICONS.items():
+    span = min(2.2, d * .45); step = 1 if hi <= 12 else 6            # the 93 houses: one tick for every 6 houses
+    for j in range(0, hi, step):
+        u = next((x / 200 for x in range(201) if hi * ez(x / 200) >= j + 1), 1.0)
+        cue('icon_on', G[g][0] + .6 + u * span, -26 if hi > 12 else -22)
 cue('whoosh', G['payslip'][0] + 1.85, -18)          # the BEFORE TAX stamp
 for g in ('map2002', 'map2007', 'map2014', 'mapDoctors', 'mapMoney', 'mapSpain', 'mapGermany', 'mapRemit', 'mapNepal', 'mapInflow', 'mapReturn'):
     cue('whoosh', G[g][0] - .05, -26)                # maps slide in
