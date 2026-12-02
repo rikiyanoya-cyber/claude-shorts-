@@ -56,12 +56,23 @@ cue('car_door', at(15, 1.0), -18)                                   # Andrei ste
 cue('coins', at(48, .6), -24, dur=2.0, fade_out=.8)                 # remittances on the map
 cue('doorbell', at(51, .3), -16)                                    # the doorbell
 cue('glasses', at(68, .4), -16)                                     # Merry Christmas toast
-cue('roulette', at(72, 0), -22, dur=3.0, fade_out=.8)               # the closing wheel toward Hungary
-cue('whoosh', 13.35, -22); cue('roulette', 13.45, -18, dur=2.0); cue('zoom_in', 15.0, -20)
+cue('roulette_end', at(72, 0) - .1, -20, dur=4.6, fade_out=.4)      # the closing wheel stops on Hungary
+cue('whoosh', at(72, 0) + 4.9, -22)                                 # the fly-in to Hungary
+cue('whoosh', 13.35, -22); cue('roulette', 13.45, -18, dur=2.4, fade_out=.3); cue('whoosh', 15.0, -22)
 for i in (21, 26, 34, 47, 55, 62, 65): cue('whoosh', at(i, -1.3), -24)   # round titles
 for i, off in ((25, 4.5), (33, 9.5), (54, 2.0), (61, 4.0)): cue('pop', at(i, off), -18)  # points on the scoreboard
+# numbers: a ticking counter whenever a number rolls up or a bar / icon row grows (owner 2026-12-02)
+G = json.load(open('gtimes.json'))
+NUMS = {'pay2008': [(.35, 1.6)], 'births': [(.5, 1.2), (1.5, 1.4)], 'twist': [(.5, 1.4)], 'pay66': [(.35, 1.6)], 'minwage': [(.4, 1.8)],
+        'ratio': [(.4, 1.8)], 'payslip': [(.4, 1.2)], 'grads': [(.6, 2.0)], 'nine': [(.6, 1.6)], 'doctors': [(.35, 1.6)], 'homes': [(.6, 2.2)],
+        'crowded': [(.35, .9)], 'kids': [(.35, 1.6)], 'mapRemit': [(1.8, 1.1)], 'recap': [(1.3, 1.2)]}
+for g, hits in NUMS.items():
+    for off, d in hits: cue('counter', G[g][0] + off, -24, dur=d, fade_out=.25)
+cue('whoosh', G['payslip'][0] + 1.85, -18)          # the BEFORE TAX stamp
+for g in ('map2002', 'map2007', 'map2014', 'mapDoctors', 'mapMoney', 'mapSpain', 'mapGermany', 'mapRemit', 'mapNepal', 'mapInflow', 'mapReturn'):
+    cue('whoosh', G[g][0] - .05, -26)                # maps slide in
 # round 4: everything stops for the title (silence), then the quiet room comes back
-r4a, r4b = int(at(39, -2.8) * SR), int(at(39, 1.0) * SR); out[r4a:r4b] *= 0
+r4a, r4b = int(at(39, -1.0) * SR), int(at(39, .2) * SR); out[r4a:r4b] *= 0
 mix = nar + out
 mix *= np.minimum(1, (END - np.arange(N) / SR) / .8)[:, None]
 m = (mix / max(1, np.abs(mix).max() / .9) * 32767).astype('<i2')
