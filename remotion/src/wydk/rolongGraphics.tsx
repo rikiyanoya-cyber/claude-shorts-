@@ -45,7 +45,7 @@ const Src: React.FC<{ children: React.ReactNode }> = ({ children }) =>
   <div style={{ position: "absolute", right: 56, bottom: 40, fontFamily: "PH", fontSize: 30, color: CREAM, opacity: .8 }}>{children}</div>;
 const Title: React.FC<{ k: number; children: React.ReactNode; c?: string; band?: boolean }> = ({ k, children, c = CREAM, band }) =>
   <div style={{ position: "absolute", left: 0, right: 0, top: band ? 0 : 70, padding: band ? "52px 0 34px" : 0, textAlign: "center", opacity: prog(k, .1, .4),
-    background: band ? "linear-gradient(rgba(14,28,30,.82), rgba(14,28,30,.55) 70%, rgba(14,28,30,0))" : "none", transform: `translateY(${(1 - prog(k, .1, .4)) * -20}px)` }}><Big s={76} c={c} sw={7}>{children}</Big></div>;
+    background: band ? "linear-gradient(rgba(14,28,30,.82), rgba(14,28,30,.55) 70%, rgba(14,28,30,0))" : "none", transform: `translateY(${(1 - prog(k, .1, .4)) * -20}px)` }}><Big s={Math.min(76, Math.floor(1700 / Math.max(1, String(children).length) / .62))} c={c} sw={7}>{children}</Big></div>;
 
 // ---------- a little person and a coin (map travellers)
 export const Person: React.FC<{ x: number; y: number; s?: number; c?: string }> = ({ x, y, s = 1, c = CREAM }) => (
@@ -237,5 +237,29 @@ export const GlobeStop: React.FC<{ k: number; dur: number; lon: number; lat: num
       <path d={path(geoGraticule10()) ?? ""} fill="none" stroke="#2F5A52" strokeWidth={1.4} opacity={.6} />
       {world.features.map((f: any) => { const d = path(f); return d ? <path key={f.id + f.properties?.name} d={d} fill={f.id === id && near ? (blink ? AMBER : "#F3D49A") : f.id === "642" ? "#E3C58F" : "#C9BE9F"} stroke={INK} strokeWidth={1.3} /> : null; })}
     </svg>
+  </AbsoluteFill>;
+};
+
+// ---------- the ending: the wheel stops on Hungary, then the camera flies down into Hungary (Budapest pinned)
+export const HungaryEnd: React.FC<{ k: number }> = ({ k }) => {
+  const world = useWorld(); if (!world) return null;
+  const lon = 19.4, lat = 47.1, S1 = 4.4, Z0 = 5.0, Z1 = 8.2;
+  const u = prog(k, 0, S1), L = lon - 520 * (1 - u) ** 2;
+  const zu = interpolate(k, [Z0, Z1], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) });
+  const R = Math.exp(Math.log(520) + (Math.log(9000) - Math.log(520)) * zu) * (1 + .01 * Math.max(0, k - Z1));
+  const proj = geoOrthographic().scale(R).translate([W / 2, H / 2 + 30]).rotate([-L, -lat + 18 * (1 - u)]).clipAngle(90), path = geoPath(proj);
+  const stopped = k > S1, blink = stopped && k < Z0 && Math.floor(k * 5) % 2 === 0;
+  const bp = proj([19.04, 47.5]) as [number, number], pin = prog(k, Z1 - .3, .4), card = k - (Z1 - .1);
+  return <AbsoluteFill style={{ background: TEALD }}>
+    <svg width={W} height={H}>
+      <path d={path({ type: "Sphere" } as any) ?? ""} fill={zu > .6 ? SEA : TEAL} stroke={INK} strokeWidth={8} />
+      <path d={path(geoGraticule10()) ?? ""} fill="none" stroke={zu > .6 ? "#B9CBC7" : "#2F5A52"} strokeWidth={1.4} opacity={.6} />
+      {world.features.map((f: any) => { const d = path(f); if (!d) return null;
+        const fill = f.id === "348" ? (stopped ? (blink ? "#F3D49A" : AMBER) : "#C9BE9F") : f.id === "642" ? "#E3C58F" : zu > .6 ? CREAM : "#C9BE9F";
+        return <path key={f.id + f.properties?.name} d={d} fill={fill} stroke={INK} strokeWidth={f.id === "348" ? 2 + 4 * zu : 1.3 + 1.5 * zu} />; })}
+      {pin > 0 && <g transform={`translate(${bp[0]} ${bp[1]}) scale(${back(pin)})`}><circle r={16} fill={BRICK} stroke={INK} strokeWidth={5} /><circle r={5} fill={CREAM} /></g>}
+      {pin > 0 && <text x={bp[0] + 30} y={bp[1] + 12} fontFamily="PH" fontSize={44} fill={INK} opacity={pin}>Budapest</text>}
+    </svg>
+    <CardBox k={card} dur={99} x={1240} y={120} w={560}><Lab s={48}>NEXT</Lab><Big s={118}>HUNGARY</Big></CardBox>
   </AbsoluteFill>;
 };

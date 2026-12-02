@@ -8,12 +8,12 @@ import React from "react";
 import { AbsoluteFill, Img, staticFile, useCurrentFrame, interpolate, delayRender, continueRender } from "remotion";
 import TL from "./rolong_timeline.json";
 import { W, H, INK, CREAM, AMBER, TEAL, SAGE, BRICK, prog, back, ease, fmt, Lab, Big, Roll, CardBox, FlowMap, YearSlider, Bars, IconGrid, ThenNow,
-  Score, ScoreIntro, BigTitle, GlobeStop, Person, useProj } from "./rolongGraphics";
+  Score, ScoreIntro, BigTitle, GlobeStop, HungaryEnd, Person, useProj } from "./rolongGraphics";
 
 const FPS = 30;
 const L = TL.lines as [number, number, string, string][];
 export const RL_END = TL.end;
-const PAUSE: Record<number, number> = { 21: 1.4, 26: 1.4, 34: 1.4, 39: 2.8, 47: 1.4, 55: 1.4, 62: 1.2, 65: 1.4, 69: 1.2 };
+const PAUSE: Record<number, number> = { 21: .5, 26: .5, 34: .5, 39: 1.0, 47: .5, 55: .5, 62: .5, 65: .5, 69: .5 };   // 2026-12-02 owner: no long gaps between topics
 const lineStart = (i: number) => i === 0 ? 0 : L[i][0] - (PAUSE[i] ?? 0) - .12;
 
 // cut number for each picture key (the order of the delivered pictures)
@@ -81,7 +81,7 @@ const G: React.FC<{ name: string; k: number; d: number }> = ({ name, k, d }) => 
     case "mapMoney": return <FlowMap k={k} dur={d} title="THE MONEY FLOWED BACK" flows={["826", "276", "380", "724"].map((c, i) => ({ to: c, a: .5 + i * .25, w: 1, kind: "coins" as const, dir: "in" as const }))} source="billions of euros a year" />;
     case "births": return <Births k={k} />;
     case "twist": return <Twist k={k} />;
-    case "mapSpain": return <FlowMap k={k} dur={d} title="2008: THE CRASH" flows={[{ to: "724", a: .4, w: 1.6, thin: 1.4 }]} source="moves to Spain fell by 70%"><Bolt k={k} /></FlowMap>;
+    case "mapSpain": return <FlowMap k={k} dur={d} title="2008: THE CRASH" flows={[{ to: "724", a: .4, w: 2.2, thin: 1.6 }]} source="moves to Spain fell by 70%"><Bolt k={k} /></FlowMap>;
     case "mapGermany": return <FlowMap k={k} dur={d} title="SO: GERMANY" flows={[{ to: "724", a: 0, w: .5, fade: .3 }, { from: "724", to: "276", a: .5, w: 1.2 }]} lit={["276"]} />;
     case "scoreIntro": return <ScoreIntro k={k} dur={d} />;
     case "pay66": return <Bars k={k} dur={d} title="ROMANIAN PAY, AS A SHARE OF GERMAN PAY" bars={[{ label: "2008", v: 29, c: CREAM }, { label: "Today", v: 66, c: AMBER }]} max={100} unit={(v) => `${Math.round(v)}%`} note="adjusted for prices" source="Eurostat" />;
@@ -105,7 +105,7 @@ const G: React.FC<{ name: string; k: number; d: number }> = ({ name, k, d }) => 
     case "scoreFinal": return <AbsoluteFill style={{ background: TEAL }}><Score leave={2} stay={2} big label="FAMILY: NO WINNER" /></AbsoluteFill>;
     case "recap": return <Recap k={k} />;
     case "poll": return <Poll k={k} />;
-    case "hungary": return <GlobeStop k={k} dur={d} lon={19.5} lat={47.2} id="348" />;
+    case "hungary": return <HungaryEnd k={k} />;
   }
   return null;
 };
@@ -140,7 +140,7 @@ const Twist: React.FC<{ k: number }> = ({ k }) => <AbsoluteFill style={{ backgro
       <div style={{ position: "absolute", left: 740, top: (y as number) - 240, width: 900 * (wv as number) * u, height: 90, background: c as string, border: `6px solid ${INK}`, borderRadius: 16 }} /></div>; })}
   <div style={{ position: "absolute", left: 740, top: 690, opacity: prog(k, 1.9, .4) }}><Lab s={46} c={AMBER}>↑ the bigger reason today</Lab></div>
 </AbsoluteFill>;
-const Bolt: React.FC<{ k: number }> = ({ k }) => { const p = useProj("europe"); const [x, y] = p([-1.5, 44]) as [number, number]; const u = prog(k, 1.2, .2);
+const Bolt: React.FC<{ k: number }> = ({ k }) => { const p = useProj("europe"); const [x, y] = p([-4.2, 40.6]) as [number, number]; const u = prog(k, 1.2, .2);
   return <g opacity={u} transform={`translate(${x} ${y}) scale(${back(u) * 1.6})`}><polygon points="-10,-60 18,-60 2,-8 22,-8 -18,60 -6,8 -26,8" fill={AMBER} stroke={INK} strokeWidth={5} strokeLinejoin="round" /></g>; };
 const Ratio: React.FC<{ k: number }> = ({ k }) => <AbsoluteFill style={{ background: TEAL }}>
   <div style={{ position: "absolute", left: 0, right: 0, top: 110, textAlign: "center" }}><Big s={76} c={CREAM} sw={7}>HOW MUCH RICHER IF YOU LEFT</Big></div>
@@ -216,10 +216,14 @@ const jag = (p: number, k: number) => { const fr = -120 + p * (W + 240), pts: st
   return `polygon(0 0, ${pts.join(",")}, 0 ${H}px)`; };
 const ShotView: React.FC<{ s: Shot; t: number }> = ({ s, t }) => {
   const u = t - s.a, d = s.b - s.a, it = s.item;
-  if (typeof it === "string") return <Picture k={it} u={u} d={d} i={s.idx} />;
+  if (typeof it === "string") return <>{<Picture k={it} u={u} d={d} i={s.idx} />}{it === "bus_split" && <YearTags k={u} />}</>;
   if ("seq" in it) return <Seq which={it.seq} t={t} a={s.a} />;
   return <G name={it.g} k={u} d={d} />;
 };
+const YearTags: React.FC<{ k: number }> = ({ k }) => <>
+  {[["2008", 300, CREAM], ["2024", 1340, AMBER]].map(([y, x, c], i) => <div key={i} style={{ position: "absolute", left: x as number, top: 130, width: 280, textAlign: "center", padding: "10px 0",
+    background: INK, border: `5px solid ${c}`, borderRadius: 20, opacity: prog(k, .2 + i * .5, .3), transform: `scale(${back(prog(k, .2 + i * .5, .35))})` }}><Big s={96} c={c as string} sw={0}>{y}</Big></div>)}
+  <div style={{ position: "absolute", left: 957, top: 0, width: 6, height: H, background: INK, opacity: .9 }} /></>;
 const sceneOf = (it: Item) => typeof it === "string" ? it.replace(/[0-9]+$|_.*$/, "") : "g";
 
 const useFonts = () => {
@@ -244,18 +248,25 @@ export const RomaniaLong: React.FC = () => {
     if (k === 3) body = <>   {/* whip pan into the globe */}
       <AbsoluteFill style={{ transform: `translateX(${-p * W}px)`, filter: `blur(${Math.sin(p * Math.PI) * 22}px)` }}><ShotView s={prev} t={prev.b - .01} /></AbsoluteFill>
       <AbsoluteFill style={{ transform: `translateX(${(1 - p) * W}px)`, filter: `blur(${Math.sin(p * Math.PI) * 22}px)` }}><ShotView s={s} t={t} /></AbsoluteFill></>;
+    else if (typeof s.item !== typeof prev.item) body = <ShotView s={s} t={t} />;   // picture <-> graphic: a clean cut, no double image
     else if (same || typeof s.item !== "string" || typeof prev.item !== "string") body = <><ShotView s={prev} t={prev.b - .01} /><AbsoluteFill style={{ opacity: p }}><ShotView s={s} t={t} /></AbsoluteFill></>;
     else body = <><ShotView s={prev} t={prev.b - .01} /><AbsoluteFill style={{ clipPath: jag(p, k) }}><ShotView s={s} t={t} /></AbsoluteFill></>;
   }
-  const fade = interpolate(t, [RL_END - .8, RL_END], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  return <AbsoluteFill style={{ backgroundColor: INK, overflow: "hidden" }}>
-    <AbsoluteFill style={{ opacity: fade }}>
+  // old-TV switch-off after "See you in the next video." (same move as IAEp2): squeeze to a bright line, then a dot, then black
+  const q = t - (TL as any).tvoff;
+  const sy = q < 0 ? 1 : q < .22 ? Math.max(.004, 1 - Math.pow(q / .22, .6)) : .004, sx = q < .22 ? 1 : q < .42 ? Math.max(.002, 1 - (q - .22) / .2) : .002;
+  const glow = q < 0 ? 0 : Math.min(1, q / .12);
+  const tv: React.CSSProperties = q < 0 ? {} : { transform: `scale(${sx}, ${sy})`, filter: `brightness(${1 + 3 * glow}) saturate(${1 - .8 * glow})`, opacity: q > .42 ? 0 : 1 };
+  return <AbsoluteFill style={{ backgroundColor: q > 0 ? "#000" : INK, overflow: "hidden" }}>
+    {q > 0 && q < 1.1 && <div style={{ position: "absolute", left: 960, top: 540, width: q < .42 ? 1920 * sx : 10, height: q < .42 ? 1080 * sy + 4 : 10, transform: "translate(-50%,-50%)", borderRadius: 999, zIndex: 5,
+      background: "#fff", boxShadow: "0 0 40px 12px rgba(200,220,255,.9)", opacity: q < .42 ? Math.min(1, q / .15) : Math.max(0, 1 - (q - .42) / .65) }} />}
+    <AbsoluteFill style={tv}>
       {body}
       {CARDS.map((c, i) => <CardBox key={i} k={t - c.a} dur={c.d} x={c.x} y={c.y} w={c.w}>{c.body(t - c.a)}</CardBox>)}
       {typeof s.item === "string" && <RunningScore t={t} />}
       <RoundTitle t={t} />
+      <Grain f={f} />
     </AbsoluteFill>
-    <Grain f={f} />
   </AbsoluteFill>;
 };
 export const RL_SHOTS = SHOTS;
