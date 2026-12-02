@@ -109,7 +109,7 @@ const CARDS: CardDef[] = [
   { a: 86.0, b: 87.06, h: 220, body: () => <Big s={120}>2. LABEL</Big> },
   { a: 87.06, b: 87.78, h: 220, body: () => <Big s={120}>3. RINSE</Big> },
   { a: 87.78, b: 88.6, h: 220, body: () => <Big s={120} c={BRICK}>4. CRUSH!</Big> },
-  { a: 107.9, b: 111.55, h: 300, body: () => <><Lab s={60}>EVERY CITY BUS, ALL YEAR</Lab><Big s={130}>¥12,000</Big></> },
+  { a: 108.75, b: 111.55, h: 300, body: () => <><Lab s={60}>EVERY CITY BUS, ALL YEAR</Lab><Big s={130}>¥12,000</Big></> },
   { a: 116.15, b: TK_END, h: 360, body: () => <><Big s={100} c={CREAM}>WHICH COUNTRY</Big><Big s={150}>NEXT?</Big><Lab s={56}>Tell us in the comments</Lab></> },
 ];
 
@@ -138,7 +138,7 @@ const jag = (p: number, k: number) => { const fr = -120 + p * (W + 240), pts: st
   return `polygon(0 0, ${pts.join(",")}, 0 ${H}px)`; };
 const ShotView: React.FC<{ i: number; t: number }> = ({ i, t }) => {
   const s = SHOTS[i], u = t - s.a, d = s.b - s.a;
-  if (s.k === "G0") return <Globe t={t} />;
+  if (s.k === "G0") return <Img src={staticFile(`tokyo/globe/f${String(Math.min(194, Math.round(t * FPS))).padStart(4, "0")}.jpg`)} style={{ width: W, height: H }} />;   // the series' space-globe roulette (globe_space_spin.py)
   if (s.k === "Gbars") return <BirthBars k={u} />;
   if (s.k === "Gicons") return <StoreIcons k={u} />;
   return <Pic k={s.k} u={u} d={d} i={i} />;
@@ -161,12 +161,16 @@ export const TokyoReel: React.FC = () => {
   const graphic = s.k.startsWith("G");
   // the AGE badge sits at the top (y 268-392, under the Instagram clock); once it is on screen, cards start below it
   const cy = t >= AGES[0][0] && t < 116 ? 420 : 330;
-  const capY = card ? cy + card.h + 40 : graphic ? 1560 : cy + 20;
+  // owner 2026-12-02: captions must never sit on a face. Shots whose faces are high get the caption low (over bodies / the bed / the desk);
+  // the packed train (before the AGE badge) takes it at the very top; the four garbage-step cards already say the words, so no caption there.
+  const LOW = new Set(["G0", "03", "03b", "04", "15a", "17a", "21"]);
+  const capY = LOW.has(s.k) ? 1330 : s.k === "02" ? 290 : card ? cy + card.h + 40 : graphic ? 1560 : cy + 20;
+  const noCap = t >= 84.83 && t < 88.6;
   return <AbsoluteFill style={{ background: INK }}>
     {body}
     {!graphic && <AbsoluteFill style={{ background: "linear-gradient(rgba(19,27,26,.35), rgba(19,27,26,0) 32%)" }} />}
     {CARDS.map((c, j) => <Card key={j} k={t - c.a} d={c.b - c.a} y={cy}>{c.body(t - c.a)}</Card>)}
     <AgeBadge t={t} />
-    {t < 116.1 && <Caption t={t} y={capY} />}
+    {t < 116.1 && !noCap && <Caption t={t} y={capY} />}
   </AbsoluteFill>;
 };

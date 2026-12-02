@@ -35,7 +35,10 @@ bed('train', 72.4, 78.8, -26); bed('train', 111.6, 114.3, -27)
 bed('quiet_room', 78.8, 92.3, -32); bed('quiet_room', 92.3, 106.4, -33)
 bed('car_interior_driving', 106.4, 111.6, -30)      # the city bus
 # ---- the opening wheel and the zoom
-cue('roulette_end', .1, -18, dur=3.7, fout=.3); cue('whoosh', 4.25, -20); cue('pop', 1.9, -20)
+cue('roulette', .15, -18, dur=2.5, fout=.2)        # spin 1 stops on Japan (2.6 s)
+cue('pop', 1.9, -20); cue('whoosh', 3.1, -24)
+cue('counter', 3.45, -22, dur=1.45, fout=.15)      # the regions roulette lands on Kanto (4.85 s)
+cue('notification_ping', 5.15, -22); cue('whoosh', 5.4, -22)   # Tokyo pin, zoom in
 cue('counter', 7.96, -24, dur=1.1, fout=.2)          # 14,000,000 rolls up
 # ---- story moments
 cue('banknotes', 16.6, -22, dur=1.2, fout=.3); cue('counter', 16.8, -26, dur=1.1, fout=.2)
@@ -65,7 +68,7 @@ cue('screen_tap_refresh', 98.8, -22); cue('notification_ping', 99.6, -26)
 cue('badge_table_thud', 102.55, -18)                # the name seal
 cue('radio_squelch', 104.85, -24, dur=1.4, fout=.3) # the fax
 cue('turn_signal_click', 107.0, -20)                # the pass on the reader
-cue('cash_register_a', 107.95, -22)
+cue('cash_register_a', 108.8, -22)
 cue('pop', 116.15, -18)
 for t in (12.9, 25.2, 38.6, 54.6, 63.9, 78.8, 92.3, 98.6, 106.4): cue('whoosh', t - .05, -26)   # chapter cuts
 for t in (12.95, 25.25, 38.65, 54.65, 63.95, 78.85, 92.35, 98.65, 106.45): cue('pop', t + .1, -24)  # AGE badge
