@@ -1,0 +1,527 @@
+{
+"end": 142.167,
+"caps": [
+{
+"a": 0.0,
+"b": 1.4,
+"en": "Let's spin the wheel.",
+"de": "Drehen wir das Rad."
+},
+{
+"a": 1.4,
+"b": 2.61,
+"en": "...Switzerland.",
+"de": "…die Schweiz."
+},
+{
+"a": 2.61,
+"b": 6.71,
+"en": "About one in seventeen hundred babies on Earth is born here.",
+"de": "Etwa eines von 1700 Babys auf der Welt wird hier geboren."
+},
+{
+"a": 6.71,
+"b": 8.62,
+"en": "Your town: Olten.",
+"de": "Deine Stadt: Olten."
+},
+{
+"a": 8.62,
+"b": 11.81,
+"en": "Ask the Swiss, and they'll say, \"Why there?\"",
+"de": "Frag die Schweizer, und sie sagen: „Wieso gerade dort?\""
+},
+{
+"a": 11.81,
+"b": 14.66,
+"en": "And one enemy will follow you for life.",
+"de": "Und ein Feind wird dich dein Leben lang begleiten."
+},
+{
+"a": 14.66,
+"b": 16.51,
+"en": "No name. No face.",
+"de": "Kein Name. Kein Gesicht."
+},
+{
+"a": 16.51,
+"b": 18.8,
+"en": "Just a note, taped to the stairwell.",
+"de": "Nur ein Zettel, im Treppenhaus angeklebt."
+},
+{
+"a": 18.8,
+"b": 21.38,
+"en": "Three weeks old. Your first note.",
+"de": "Drei Wochen alt. Dein erster Zettel."
+},
+{
+"a": 21.38,
+"b": 23.87,
+"en": "\"Please keep quiet after ten p.m.\"",
+"de": "„Bitte ab 22 Uhr Ruhe.\""
+},
+{
+"a": 23.87,
+"b": 25.06,
+"en": "No signature.",
+"de": "Keine Unterschrift."
+},
+{
+"a": 25.06,
+"b": 27.51,
+"en": "Probably your neighbor. A Bünzli.",
+"de": "Wohl der Nachbar. Ein Bünzli."
+},
+{
+"a": 27.51,
+"b": 31.09,
+"en": "That's the Swiss word for someone a little too into rules.",
+"de": "Das Schweizer Wort für jemanden, der Regeln etwas zu sehr liebt."
+},
+{
+"a": 31.09,
+"b": 33.28,
+"en": "They invented it to laugh at themselves.",
+"de": "Erfunden, um über sich selbst zu lachen."
+},
+{
+"a": 33.28,
+"b": 35.59,
+"en": "Age six. Sunday morning.",
+"de": "Sechs Jahre alt. Sonntagmorgen."
+},
+{
+"a": 35.59,
+"b": 37.26,
+"en": "You grab the empty bottles.",
+"de": "Du nimmst die leeren Flaschen."
+},
+{
+"a": 37.26,
+"b": 38.87,
+"en": "Mom stops you at the door.",
+"de": "Mama hält dich an der Tür auf."
+},
+{
+"a": 38.87,
+"b": 40.09,
+"en": "\"It's Sunday.\"",
+"de": "„Es ist Sonntag.\""
+},
+{
+"a": 40.09,
+"b": 43.92,
+"en": "In some towns, even the clink of glass breaks the rules.",
+"de": "In manchen Orten bricht schon das Klirren von Glas die Regeln."
+},
+{
+"a": 43.92,
+"b": 45.08,
+"en": "Age ten. French class begins.",
+"de": "Zehn Jahre alt. Französisch beginnt."
+},
+{
+"a": 45.08,
+"b": 48.42,
+"en": "You'll study it for years...",
+"de": "Du lernst es jahrelang…"
+},
+{
+"a": 48.42,
+"b": 54.41,
+"en": "and when you finally meet someone from the French-speaking side, you'll probably speak English.",
+"de": "und wenn du endlich jemanden aus der Romandie triffst, redet ihr wahrscheinlich Englisch."
+},
+{
+"a": 54.41,
+"b": 56.68,
+"en": "Age eighteen. Driver's license.",
+"de": "Achtzehn. Führerschein."
+},
+{
+"a": 56.68,
+"b": 58.94,
+"en": "Next door, Aargau's plates say \"AG.\"",
+"de": "Nebenan haben die Aargauer Autos „AG\" auf dem Nummernschild."
+},
+{
+"a": 58.94,
+"b": 62.45,
+"en": "The rest of Switzerland says it stands for \"Achtung Gefahr.\"",
+"de": "Der Rest der Schweiz sagt, das heisst „Achtung Gefahr\"."
+},
+{
+"a": 62.45,
+"b": 64.13,
+"en": "Warning: danger.",
+"de": "Warnung: Gefahr."
+},
+{
+"a": 64.13,
+"b": 66.25,
+"en": "Aargau doesn't fight it very hard.",
+"de": "Der Aargau wehrt sich nicht sehr dagegen."
+},
+{
+"a": 66.25,
+"b": 69.14,
+"en": "Age twenty-two. Your first apartment.",
+"de": "Zweiundzwanzig. Deine erste Wohnung."
+},
+{
+"a": 69.14,
+"b": 71.68,
+"en": "One washing machine for the whole building.",
+"de": "Eine Waschmaschine für das ganze Haus."
+},
+{
+"a": 71.68,
+"b": 74.83,
+"en": "Your slot: every other Tuesday, seven to one.",
+"de": "Dein Waschtag: jeder zweite Dienstag, sieben bis eins."
+},
+{
+"a": 74.83,
+"b": 76.8,
+"en": "You sneak in a load on a Sunday.",
+"de": "Du wäschst heimlich am Sonntag."
+},
+{
+"a": 76.8,
+"b": 79.28,
+"en": "Next morning... note number two.",
+"de": "Am nächsten Morgen… Zettel Nummer zwei."
+},
+{
+"a": 79.28,
+"b": 80.39,
+"en": "No signature.",
+"de": "Keine Unterschrift."
+},
+{
+"a": 80.39,
+"b": 82.31,
+"en": "But everyone knows it was you.",
+"de": "Aber alle wissen, dass du es warst."
+},
+{
+"a": 82.31,
+"b": 85.2,
+"en": "Age thirty-one. Your baby arrives.",
+"de": "Einunddreissig. Dein Baby kommt."
+},
+{
+"a": 85.2,
+"b": 89.61,
+"en": "And both sets of grandparents start a quiet war over who gets which day.",
+"de": "Und beide Grosseltern führen einen stillen Krieg darum, wer welchen Tag bekommt."
+},
+{
+"a": 89.61,
+"b": 92.3,
+"en": "Mention daycare? That's an insult.",
+"de": "Kita erwähnen? Eine Beleidigung."
+},
+{
+"a": 92.3,
+"b": 96.63,
+"en": "Age thirty-five. The voting envelope arrives. Again.",
+"de": "Fünfunddreissig. Das Abstimmungscouvert kommt. Schon wieder."
+},
+{
+"a": 96.63,
+"b": 101.28,
+"en": "Today's question: should farmers get paid for not cutting their cows' horns?",
+"de": "Heute: Sollen Bauern Geld bekommen, wenn sie ihren Kühen die Hörner lassen?"
+},
+{
+"a": 101.28,
+"b": 103.83,
+"en": "The farmer behind it said the cows asked him.",
+"de": "Der Bauer dahinter sagte, die Kühe hätten ihn gefragt."
+},
+{
+"a": 103.83,
+"b": 108.1,
+"en": "The whole country thought about it very seriously...",
+"de": "Das ganze Land dachte sehr ernsthaft darüber nach…"
+},
+{
+"a": 108.1,
+"b": 109.36,
+"en": "and said no.",
+"de": "und sagte Nein."
+},
+{
+"a": 109.36,
+"b": 113.45,
+"en": "Age forty. A friend asks, \"What's the capital of Switzerland?\"",
+"de": "Vierzig. Ein Freund fragt: „Was ist die Hauptstadt der Schweiz?\""
+},
+{
+"a": 113.45,
+"b": 117.47,
+"en": "You start to say \"Bern\"... and stop.",
+"de": "Du willst „Bern\" sagen… und stockst."
+},
+{
+"a": 117.47,
+"b": 118.77,
+"en": "The constitution never names one.",
+"de": "Die Verfassung nennt keine."
+},
+{
+"a": 118.77,
+"b": 120.67,
+"en": "Age fifty. You open the nuclear bunker.",
+"de": "Fünfzig. Du öffnest den Schutzraum."
+},
+{
+"a": 120.67,
+"b": 122.87,
+"en": "There's a spot for everyone in the country.",
+"de": "Es gibt einen Platz für alle im Land."
+},
+{
+"a": 122.87,
+"b": 124.67,
+"en": "Inside: wine.",
+"de": "Drinnen: Wein."
+},
+{
+"a": 124.67,
+"b": 127.27,
+"en": "If the world ends, at least there's Merlot.",
+"de": "Wenn die Welt untergeht, gibt es wenigstens Merlot."
+},
+{
+"a": 127.27,
+"b": 131.19,
+"en": "Age sixty-five. You watch the street from behind the curtain.",
+"de": "Fünfundsechzig. Du beobachtest die Strasse hinter dem Vorhang."
+},
+{
+"a": 131.19,
+"b": 133.32,
+"en": "One Sunday morning, you hear it.",
+"de": "An einem Sonntagmorgen hörst du es."
+},
+{
+"a": 133.32,
+"b": 135.3,
+"en": "The neighbor kid's washing machine.",
+"de": "Die Waschmaschine des Nachbarsjungen."
+},
+{
+"a": 135.3,
+"b": 136.61,
+"en": "You pick up a pen.",
+"de": "Du nimmst einen Stift."
+},
+{
+"a": 136.61,
+"b": 139.79,
+"en": "...You don't sign it.",
+"de": "…Du unterschreibst nicht."
+},
+{
+"a": 139.79,
+"b": 141.01,
+"en": "That was your life in Switzerland.",
+"de": "Das war dein Leben in der Schweiz."
+},
+{
+"a": 141.01,
+"b": 142.17,
+"en": "Which country next?",
+"de": "Welches Land als Nächstes?"
+}
+],
+"shots": [
+{
+"a": 0,
+"k": "G0"
+},
+{
+"a": 6.71,
+"k": "S01"
+},
+{
+"a": 8.62,
+"k": "S02"
+},
+{
+"a": 11.81,
+"k": "S07"
+},
+{
+"a": 14.66,
+"k": "S03"
+},
+{
+"a": 16.51,
+"k": "S04"
+},
+{
+"a": 18.8,
+"k": "S05"
+},
+{
+"a": 21.38,
+"k": "S06"
+},
+{
+"a": 23.87,
+"k": "S04"
+},
+{
+"a": 25.06,
+"k": "S08"
+},
+{
+"a": 28.3,
+"k": "S09"
+},
+{
+"a": 33.28,
+"k": "S10"
+},
+{
+"a": 35.59,
+"k": "S11"
+},
+{
+"a": 37.26,
+"k": "S12"
+},
+{
+"a": 40.09,
+"k": "S13"
+},
+{
+"a": 43.92,
+"k": "S14"
+},
+{
+"a": 48.42,
+"k": "S15"
+},
+{
+"a": 51.4,
+"k": "S16"
+},
+{
+"a": 54.41,
+"k": "S17"
+},
+{
+"a": 56.68,
+"k": "S18"
+},
+{
+"a": 58.94,
+"k": "S19"
+},
+{
+"a": 62.45,
+"k": "S20"
+},
+{
+"a": 66.25,
+"k": "S21"
+},
+{
+"a": 69.14,
+"k": "S22"
+},
+{
+"a": 71.68,
+"k": "S23"
+},
+{
+"a": 74.83,
+"k": "S24"
+},
+{
+"a": 76.8,
+"k": "S25"
+},
+{
+"a": 80.39,
+"k": "S26"
+},
+{
+"a": 82.31,
+"k": "S27"
+},
+{
+"a": 85.2,
+"k": "S28"
+},
+{
+"a": 89.61,
+"k": "S29"
+},
+{
+"a": 92.3,
+"k": "S30"
+},
+{
+"a": 96.63,
+"k": "S31"
+},
+{
+"a": 101.28,
+"k": "S32"
+},
+{
+"a": 103.83,
+"k": "S33"
+},
+{
+"a": 108.1,
+"k": "Gno"
+},
+{
+"a": 109.36,
+"k": "S34"
+},
+{
+"a": 113.45,
+"k": "S35"
+},
+{
+"a": 117.47,
+"k": "Gbern"
+},
+{
+"a": 118.77,
+"k": "S36"
+},
+{
+"a": 122.87,
+"k": "S37"
+},
+{
+"a": 127.27,
+"k": "S38"
+},
+{
+"a": 131.19,
+"k": "S39"
+},
+{
+"a": 135.3,
+"k": "S40"
+},
+{
+"a": 136.61,
+"k": "S41"
+},
+{
+"a": 139.79,
+"k": "S42"
+}
+]
+}
