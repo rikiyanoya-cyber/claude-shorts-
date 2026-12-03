@@ -6,10 +6,13 @@
 import React from "react";
 import { AbsoluteFill, Img, staticFile, useCurrentFrame, interpolate, Easing, delayRender, continueRender } from "remotion";
 import TL from "./roudoku1_timeline.json";
+import NS from "./nsjp_faces.json";
 
 const W = 1920, H = 1080, FPS = 30;
 export const RD1_END = TL.end;
-type Cap = { a: number; b: number; t: string };
+type Cap = { a: number; b: number; t: string; who?: string };
+// owner 2026-12-03: one caption colour per character (the narration is Sumiko)
+const COL: Record<string, string> = { sumiko: "#FFFDF5", mari: "#FFC9A6", misaki: "#B9E2FF", kenta: "#C9EFB4", kazuko: "#E6CCFF" };
 const CAPS = TL.caps as Cap[], CHAPS = TL.chapters as Cap[];
 const SHOTS = (TL.shots as { a: number; k: string }[]).map((s, i, arr) => ({ ...s, b: i + 1 < arr.length ? arr[i + 1].a : RD1_END }));
 const MEMORY = new Set(["C15", "C24", "C58", "C61"]);   // flashbacks: softer and paler
@@ -34,7 +37,7 @@ const Caption: React.FC<{ t: number }> = ({ t }) => {
   const al = Math.min(1, (t - c.a) / .15) * Math.min(1, (c.b + .15 - t) / .15);
   const n = c.t.length, s = n <= 18 ? 64 : n <= 26 ? 58 : 52;
   return <div style={{ position: "absolute", left: 140, right: 140, bottom: 70, textAlign: "center", opacity: al }}>
-    <span style={{ fontFamily: "JP", fontSize: s, lineHeight: 1.35, color: "#FFFDF5", WebkitTextStroke: "10px rgba(30,24,18,.92)", paintOrder: "stroke fill",
+    <span style={{ fontFamily: "JP", fontWeight: 700, fontSize: s, lineHeight: 1.35, color: COL[c.who ?? "sumiko"], WebkitTextStroke: "10px rgba(30,24,18,.92)", paintOrder: "stroke fill",
       textShadow: "0 4px 12px rgba(0,0,0,.45)", letterSpacing: 2 }}>{c.t}</span>
   </div>;
 };
@@ -59,7 +62,9 @@ const Note: React.FC<{ t: number }> = ({ t }) => {   // fiction notice at the st
 
 const useFonts = () => {
   const [h] = React.useState(() => delayRender("rd-fonts"));
-  React.useEffect(() => { new FontFace("JP", `url(${staticFile("roudoku1/jp.ttf")})`).load().then((f) => { document.fonts.add(f); continueRender(h); }).catch(() => continueRender(h)); }, [h]);
+  // Hiragino Kaku Gothic is Apple's and not available here; Noto Sans JP Bold (open licence, the closest look) is used instead
+  React.useEffect(() => { Promise.all((NS as { f: string; r: string }[]).map((x) => new FontFace("JP", `url(${staticFile(`roudoku1/nsjp/${x.f}`)})`, { weight: "700", unicodeRange: x.r }).load()))
+    .then((fs) => { fs.forEach((f) => document.fonts.add(f)); continueRender(h); }).catch(() => continueRender(h)); }, [h]);
 };
 
 export const Roudoku1: React.FC = () => {
