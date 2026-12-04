@@ -41,7 +41,9 @@ for key, f, ch, sents in G:
     spans = []; pos = 0
     for b, s in sents:
         n = len(s); seg = C[pos:pos + n]; pos += n
-        spans.append((b, s, seg[0]['start'], max(c['end'] for c in seg)))
+        P = set('「」『』…、。？！　 ')   # quote marks and ellipses take the preceding pause's time; time the caption by its first spoken character
+        sp = [c for c in seg if c['text'] not in P] or seg
+        spans.append((b, s, sp[0]['start'], max(c['end'] for c in sp)))
     t += 0 if first else (2.5 if ch else .6); first = False
     # chapter titles inside a merged file get a 2 s gap before them
     cuts = [sp[2] - .35 for j, sp in enumerate(spans) if j > 0 and sp[1].startswith('第')]
