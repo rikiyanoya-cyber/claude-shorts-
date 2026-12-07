@@ -20,6 +20,7 @@ import { RomaniaLongOpen, RL_OPEN_END } from "./wydk/RomaniaLongOpen";
 import { RomaniaLong, RL_TOTAL } from "./wydk/RomaniaLong";
 import { TokyoReel, TK_END } from "./wydk/TokyoReel";
 import { SwissReel, SW_END } from "./wydk/SwissReel";
+import { EgyptReel, EG_END } from "./wydk/EgyptReel";
 import { Roudoku1, RD1_END } from "./wydk/Roudoku1";
 import { Fam1Episode, FAM1_SAMPLE_END, FAM1_FRAMES } from "./companies/Fam1Episode";
 
@@ -80,6 +81,7 @@ export const Root: React.FC = () => {
       <Composition id="McdEpisode" component={McdEpisode} width={1920} height={1080} fps={30} durationInFrames={MCD_EP_FRAMES} />
       <Composition id="NikeEpisode" component={NikeEpisode} width={1920} height={1080} fps={30} durationInFrames={NIKE_EP_FRAMES} />
       <Composition id="Roudoku1" component={Roudoku1} width={1920} height={1080} fps={30} durationInFrames={Math.round(RD1_END * 30)} />
+      <Composition id="EgyptReel" component={EgyptReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(EG_END * 30)} />
       <Composition id="SwissReel" component={SwissReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(SW_END * 30)} />
       <Composition id="TokyoReel" component={TokyoReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(TK_END * 30)} />
       <Composition id="RomaniaLong" component={RomaniaLong} width={1920} height={1080} fps={30} durationInFrames={Math.round(RL_TOTAL * 30)} />
