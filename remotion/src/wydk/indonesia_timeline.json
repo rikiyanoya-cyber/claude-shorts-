@@ -1,0 +1,738 @@
+{
+ "end": 138.76,
+ "ages": [
+  [
+   5.9,
+   0
+  ],
+  [
+   16.9,
+   6
+  ],
+  [
+   34.28,
+   8
+  ],
+  [
+   45.58,
+   10
+  ],
+  [
+   60.83,
+   22
+  ],
+  [
+   79.88,
+   28
+  ],
+  [
+   90.58,
+   40
+  ],
+  [
+   104.13,
+   45
+  ],
+  [
+   114.48,
+   65
+  ]
+ ],
+ "age_end": 133.33,
+ "endcard": 135.08,
+ "map": 91.78,
+ "big": 95.23,
+ "caps": [
+  {
+   "a": 0.14,
+   "b": 1.84,
+   "en": "Where will you be born today?",
+   "de": "Kamu bakal lahir di mana hari ini?"
+  },
+  {
+   "a": 1.86,
+   "b": 3.62,
+   "en": "Let's spin the wheel...",
+   "de": "Ayo putar rodanya..."
+  },
+  {
+   "a": 3.7,
+   "b": 4.86,
+   "en": "Indonesia.",
+   "de": "Indonesia."
+  },
+  {
+   "a": 4.88,
+   "b": 5.96,
+   "en": "Jakarta.",
+   "de": "Jakarta."
+  },
+  {
+   "a": 5.98,
+   "b": 8.4,
+   "en": "You're born in Cakung, East Jakarta.",
+   "de": "Kamu lahir di Cakung, Jakarta Timur."
+  },
+  {
+   "a": 8.42,
+   "b": 12.26,
+   "en": "Your grandparents came from Tegal, the town that invented the warteg.",
+   "de": "Kakek nenekmu dari Tegal, kota yang menciptakan warteg."
+  },
+  {
+   "a": 12.28,
+   "b": 15.64,
+   "en": "A rice stall where you eat first, then tell them what you had.",
+   "de": "Warung nasi tempat kamu makan dulu, baru bilang tadi makan apa."
+  },
+  {
+   "a": 15.66,
+   "b": 16.98,
+   "en": "They just believe you.",
+   "de": "Dan mereka percaya aja."
+  },
+  {
+   "a": 17.0,
+   "b": 18.02,
+   "en": "Lebaran.",
+   "de": "Lebaran."
+  },
+  {
+   "a": 18.04,
+   "b": 22.22,
+   "en": "You kneel in front of grandma and say sorry for everything you did this year.",
+   "de": "Kamu sungkem ke nenek dan minta maaf atas semua salahmu tahun ini."
+  },
+  {
+   "a": 22.24,
+   "b": 23.28,
+   "en": "You're six.",
+   "de": "Umurmu enam tahun."
+  },
+  {
+   "a": 23.3,
+   "b": 24.58,
+   "en": "What did you do?",
+   "de": "Emang kamu ngapain?"
+  },
+  {
+   "a": 24.6,
+   "b": 26.0,
+   "en": "She slips you an envelope.",
+   "de": "Nenek menyelipkan amplop ke tanganmu."
+  },
+  {
+   "a": 26.02,
+   "b": 27.56,
+   "en": "A brand-new bill.",
+   "de": "Uang baru."
+  },
+  {
+   "a": 27.58,
+   "b": 29.42,
+   "en": "So new it crackles.",
+   "de": "Saking barunya sampai kresek-kresek."
+  },
+  {
+   "a": 29.44,
+   "b": 30.58,
+   "en": "Then your mom says...",
+   "de": "Terus ibumu bilang..."
+  },
+  {
+   "a": 30.6,
+   "b": 32.63,
+   "en": "“I'll keep it safe for you.”",
+   "de": "“Ibu simpan dulu ya.”",
+   "who": "MOM"
+  },
+  {
+   "a": 32.65,
+   "b": 34.35,
+   "en": "You never see it again.",
+   "de": "Uang itu nggak pernah kamu lihat lagi."
+  },
+  {
+   "a": 34.37,
+   "b": 36.25,
+   "en": "Breakfast is chicken porridge.",
+   "de": "Sarapannya bubur ayam."
+  },
+  {
+   "a": 36.27,
+   "b": 39.15,
+   "en": "In Indonesia, how you eat it is a war.",
+   "de": "Di Indonesia, cara makannya itu perang."
+  },
+  {
+   "a": 39.17,
+   "b": 41.77,
+   "en": "Stirrers mix it into one beige mush.",
+   "de": "Tim diaduk mencampurnya jadi satu bubur krem."
+  },
+  {
+   "a": 41.79,
+   "b": 44.15,
+   "en": "Non-stirrers eat it in neat layers.",
+   "de": "Tim nggak diaduk makan lapis demi lapis dengan rapi."
+  },
+  {
+   "a": 44.17,
+   "b": 45.65,
+   "en": "Which side are you on?",
+   "de": "Kamu tim yang mana?"
+  },
+  {
+   "a": 45.67,
+   "b": 47.15,
+   "en": "Then it floods.",
+   "de": "Lalu banjir."
+  },
+  {
+   "a": 47.17,
+   "b": 48.79,
+   "en": "Sometimes on a sunny day.",
+   "de": "Kadang pas lagi cerah."
+  },
+  {
+   "a": 48.81,
+   "b": 51.55,
+   "en": "It rained in the mountains, and the river delivers it.",
+   "de": "Hujannya di gunung, sungainya yang mengantar."
+  },
+  {
+   "a": 51.57,
+   "b": 53.63,
+   "en": "Grandma measures it in body parts.",
+   "de": "Nenek mengukurnya pakai bagian badan."
+  },
+  {
+   "a": 53.65,
+   "b": 54.27,
+   "en": "Ankle?",
+   "de": "Semata kaki?"
+  },
+  {
+   "a": 54.29,
+   "b": 54.97,
+   "en": "Normal.",
+   "de": "Biasa."
+  },
+  {
+   "a": 54.99,
+   "b": 55.63,
+   "en": "Calf?",
+   "de": "Sebetis?"
+  },
+  {
+   "a": 55.65,
+   "b": 56.33,
+   "en": "Normal.",
+   "de": "Biasa."
+  },
+  {
+   "a": 56.35,
+   "b": 57.11,
+   "en": "Knee?",
+   "de": "Selutut?"
+  },
+  {
+   "a": 57.13,
+   "b": 58.45,
+   "en": "Lift the TV.",
+   "de": "Angkat TV-nya."
+  },
+  {
+   "a": 58.47,
+   "b": 59.95,
+   "en": "The neighbors go fishing.",
+   "de": "Tetangga pada mancing."
+  },
+  {
+   "a": 59.97,
+   "b": 60.91,
+   "en": "In the street.",
+   "de": "Di jalan."
+  },
+  {
+   "a": 60.93,
+   "b": 62.03,
+   "en": "First job.",
+   "de": "Kerja pertama."
+  },
+  {
+   "a": 62.05,
+   "b": 64.91,
+   "en": "Dinner is warteg takeaway, with a rubber band.",
+   "de": "Makan malamnya warteg dibungkus, pakai karet gelang."
+  },
+  {
+   "a": 64.93,
+   "b": 66.39,
+   "en": "You keep the rubber bands.",
+   "de": "Karetnya kamu simpan."
+  },
+  {
+   "a": 66.41,
+   "b": 69.15,
+   "en": "Six months later, there's a pile on your door handle.",
+   "de": "Enam bulan kemudian, karetnya numpuk di gagang pintu."
+  },
+  {
+   "a": 69.17,
+   "b": 72.41,
+   "en": "Every night, your mom texts you the same four words.",
+   "de": "Tiap malam, ibumu kirim pesan dengan kata-kata yang sama."
+  },
+  {
+   "a": 72.43,
+   "b": 73.53,
+   "en": "Remember them.",
+   "de": "Ingat-ingat ya."
+  },
+  {
+   "a": 73.55,
+   "b": 76.55,
+   "en": "By lunch on payday, half your salary is gone.",
+   "de": "Pas makan siang di hari gajian, separuh gajimu sudah habis."
+  },
+  {
+   "a": 76.57,
+   "b": 79.97,
+   "en": "Indonesians call it \"the salary that just passes through.\"",
+   "de": "Orang Indonesia menyebutnya \"gaji numpang lewat.\""
+  },
+  {
+   "a": 79.99,
+   "b": 81.03,
+   "en": "You get married.",
+   "de": "Kamu menikah."
+  },
+  {
+   "a": 81.05,
+   "b": 83.35,
+   "en": "The landlord wants the whole year's rent.",
+   "de": "Pemilik kontrakan minta sewa setahun penuh."
+  },
+  {
+   "a": 83.37,
+   "b": 84.25,
+   "en": "Up front.",
+   "de": "Di muka."
+  },
+  {
+   "a": 84.27,
+   "b": 86.69,
+   "en": "Six months of everything you both earn.",
+   "de": "Itu enam bulan penghasilan kalian berdua."
+  },
+  {
+   "a": 86.71,
+   "b": 87.37,
+   "en": "How?",
+   "de": "Gimana caranya?"
+  },
+  {
+   "a": 87.39,
+   "b": 88.43,
+   "en": "Nobody knows.",
+   "de": "Nggak ada yang tahu."
+  },
+  {
+   "a": 88.45,
+   "b": 90.65,
+   "en": "Somehow, every family does.",
+   "de": "Tapi entah gimana, semua keluarga bisa."
+  },
+  {
+   "a": 90.67,
+   "b": 91.83,
+   "en": "Lebaran again.",
+   "de": "Lebaran lagi."
+  },
+  {
+   "a": 91.85,
+   "b": 93.93,
+   "en": "You drive your kids home to Tegal.",
+   "de": "Kamu nyetir bawa anak-anak mudik ke Tegal."
+  },
+  {
+   "a": 93.95,
+   "b": 95.25,
+   "en": "So does everyone.",
+   "de": "Semua orang juga."
+  },
+  {
+   "a": 95.31,
+   "b": 98.05,
+   "en": "147 million people at once.",
+   "de": "147 juta orang sekaligus."
+  },
+  {
+   "a": 98.07,
+   "b": 99.61,
+   "en": "More than all of Japan.",
+   "de": "Lebih banyak dari seluruh penduduk Jepang."
+  },
+  {
+   "a": 99.63,
+   "b": 100.55,
+   "en": "And Jakarta?",
+   "de": "Dan Jakarta?"
+  },
+  {
+   "a": 100.57,
+   "b": 101.25,
+   "en": "Empty.",
+   "de": "Kosong."
+  },
+  {
+   "a": 101.27,
+   "b": 104.21,
+   "en": "For one week, you can cross it in ten minutes.",
+   "de": "Selama seminggu, kamu bisa melintasinya dalam sepuluh menit."
+  },
+  {
+   "a": 104.23,
+   "b": 105.45,
+   "en": "Independence Day.",
+   "de": "Tujuh belasan."
+  },
+  {
+   "a": 105.47,
+   "b": 109.11,
+   "en": "Your street greases a tall pole and hangs prizes at the top.",
+   "de": "Kampungmu mengolesi tiang tinggi dengan oli dan menggantung hadiah di atasnya."
+  },
+  {
+   "a": 109.13,
+   "b": 109.81,
+   "en": "A bike.",
+   "de": "Sepeda."
+  },
+  {
+   "a": 109.83,
+   "b": 110.81,
+   "en": "A TV.",
+   "de": "TV."
+  },
+  {
+   "a": 110.83,
+   "b": 113.25,
+   "en": "Grown men climb each other to reach them.",
+   "de": "Bapak-bapak saling memanjat untuk meraihnya."
+  },
+  {
+   "a": 113.27,
+   "b": 114.57,
+   "en": "You're the bottom guy.",
+   "de": "Kamu yang paling bawah."
+  },
+  {
+   "a": 114.59,
+   "b": 115.95,
+   "en": "You're sixty-five.",
+   "de": "Umurmu enam puluh lima."
+  },
+  {
+   "a": 115.97,
+   "b": 118.39,
+   "en": "Your grandson moves to Japan for work.",
+   "de": "Cucumu pindah ke Jepang untuk kerja."
+  },
+  {
+   "a": 118.41,
+   "b": 122.43,
+   "en": "This Lebaran, his seat at the table is a phone leaning on the rice cooker.",
+   "de": "Lebaran ini, kursinya di meja adalah HP yang disandarkan ke rice cooker."
+  },
+  {
+   "a": 122.45,
+   "b": 124.97,
+   "en": "\"Next year I'm coming home,\" he says.",
+   "de": "\"Tahun depan aku pulang,\" katanya."
+  },
+  {
+   "a": 124.99,
+   "b": 126.19,
+   "en": "They all say that.",
+   "de": "Semua juga bilang begitu."
+  },
+  {
+   "a": 126.21,
+   "b": 129.91,
+   "en": "So you ask him the four words your mom texted you every night.",
+   "de": "Jadi kamu tanya dia kata-kata yang dulu ibumu kirim tiap malam."
+  },
+  {
+   "a": 129.93,
+   "b": 131.34,
+   "en": "“Have you eaten yet?”",
+   "de": "“Sudah makan belum?”",
+   "who": "YOU"
+  },
+  {
+   "a": 131.36,
+   "b": 133.28,
+   "en": "“Yeah, I ate!”",
+   "de": "“Sudah, aku sudah makan!”",
+   "who": "GRANDSON"
+  },
+  {
+   "a": 133.42,
+   "b": 135.16,
+   "en": "That was your life in Jakarta.",
+   "de": "Itulah hidupmu di Jakarta."
+  },
+  {
+   "a": 135.18,
+   "b": 136.26,
+   "en": "Which country next?",
+   "de": "Negara mana selanjutnya?"
+  },
+  {
+   "a": 136.28,
+   "b": 138.76,
+   "en": "Tell us in the comments.",
+   "de": "Tulis di kolom komentar."
+  }
+ ],
+ "shots": [
+  {
+   "a": 0.0,
+   "k": "G0"
+  },
+  {
+   "a": 5.9,
+   "k": "I01"
+  },
+  {
+   "a": 8.35,
+   "k": "I02"
+  },
+  {
+   "a": 10.2,
+   "k": "I03"
+  },
+  {
+   "a": 12.2,
+   "k": "I04"
+  },
+  {
+   "a": 14.1,
+   "k": "I05"
+  },
+  {
+   "a": 16.9,
+   "k": "I06"
+  },
+  {
+   "a": 17.95,
+   "k": "I07"
+  },
+  {
+   "a": 22.15,
+   "k": "I08"
+  },
+  {
+   "a": 24.5,
+   "k": "I09"
+  },
+  {
+   "a": 25.95,
+   "k": "I10"
+  },
+  {
+   "a": 29.35,
+   "k": "I11"
+  },
+  {
+   "a": 32.39,
+   "k": "I12"
+  },
+  {
+   "a": 34.28,
+   "k": "I13"
+  },
+  {
+   "a": 36.18,
+   "k": "I14"
+  },
+  {
+   "a": 39.08,
+   "k": "I15"
+  },
+  {
+   "a": 41.73,
+   "k": "I16"
+  },
+  {
+   "a": 44.08,
+   "k": "I17"
+  },
+  {
+   "a": 45.58,
+   "k": "I18"
+  },
+  {
+   "a": 47.08,
+   "k": "I19"
+  },
+  {
+   "a": 48.73,
+   "k": "I20"
+  },
+  {
+   "a": 51.48,
+   "k": "I21"
+  },
+  {
+   "a": 53.58,
+   "k": "I22"
+  },
+  {
+   "a": 54.88,
+   "k": "I23"
+  },
+  {
+   "a": 56.28,
+   "k": "I24"
+  },
+  {
+   "a": 58.38,
+   "k": "I25"
+  },
+  {
+   "a": 60.83,
+   "k": "I26"
+  },
+  {
+   "a": 61.98,
+   "k": "I27"
+  },
+  {
+   "a": 64.83,
+   "k": "I28"
+  },
+  {
+   "a": 66.33,
+   "k": "I29"
+  },
+  {
+   "a": 69.08,
+   "k": "I30"
+  },
+  {
+   "a": 72.33,
+   "k": "I31"
+  },
+  {
+   "a": 73.48,
+   "k": "I32"
+  },
+  {
+   "a": 76.48,
+   "k": "I33"
+  },
+  {
+   "a": 79.88,
+   "k": "I34"
+  },
+  {
+   "a": 80.98,
+   "k": "I35"
+  },
+  {
+   "a": 84.18,
+   "k": "I36"
+  },
+  {
+   "a": 86.63,
+   "k": "I37"
+  },
+  {
+   "a": 88.38,
+   "k": "I38"
+  },
+  {
+   "a": 90.58,
+   "k": "I39"
+  },
+  {
+   "a": 91.78,
+   "k": "MAP"
+  },
+  {
+   "a": 95.23,
+   "k": "I40"
+  },
+  {
+   "a": 97.98,
+   "k": "I41"
+  },
+  {
+   "a": 99.53,
+   "k": "I42"
+  },
+  {
+   "a": 101.18,
+   "k": "I43"
+  },
+  {
+   "a": 104.13,
+   "k": "I44"
+  },
+  {
+   "a": 105.38,
+   "k": "I45"
+  },
+  {
+   "a": 109.03,
+   "k": "I46"
+  },
+  {
+   "a": 110.73,
+   "k": "I47"
+  },
+  {
+   "a": 113.18,
+   "k": "I48"
+  },
+  {
+   "a": 114.48,
+   "k": "I49"
+  },
+  {
+   "a": 115.88,
+   "k": "I50"
+  },
+  {
+   "a": 118.33,
+   "k": "I51"
+  },
+  {
+   "a": 122.38,
+   "k": "I52"
+  },
+  {
+   "a": 124.88,
+   "k": "I53"
+  },
+  {
+   "a": 126.13,
+   "k": "I54"
+  },
+  {
+   "a": 129.73,
+   "k": "I55"
+  },
+  {
+   "a": 131.16,
+   "k": "I56"
+  },
+  {
+   "a": 133.33,
+   "k": "I57"
+  }
+ ]
+}
