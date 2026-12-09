@@ -54,6 +54,15 @@ cue('phone_vibrate_text', 105.0, -22)
 cue('glass_tap', 109.6, -24)
 cue('pop', 112.35, -18)
 for t in (10.6, 31.04, 64.08, 85.72, 97.3): cue('whoosh', t - .05, -26); cue('pop', t + .1, -24)
+# ---- owner BGM "Streets Of Cairo" (2:00): ducked under the voice, louder in pauses, in after the wheel stops
+bg = ld('bgm.mp3'); bg = np.pad(bg, ((0, max(0, N - len(bg))), (0, 0)))[:N] / rms(bg) * vr
+mono = np.abs(nar.mean(1)); hop = 480
+env = np.array([mono[i:i + hop].max() for i in range(0, N, hop)])
+sp = np.clip(np.convolve((env > vr * .08).astype(np.float32), np.ones(50) / 50, 'same') * 1.6, 0, 1)
+g = np.repeat(10 ** ((-13 - 7 * sp) / 20), hop)[:N]
+tt = np.arange(N) / SR
+g *= np.clip((tt - 1.8) / 1.5, .25, 1) * np.minimum(1, (END - tt) / 1.5)
+out += bg * g[:, None]
 mix = nar + out
 mix *= np.minimum(1, (END - np.arange(N) / SR) / .8)[:, None]
 m = (mix / max(1, np.abs(mix).max() / .9) * 32767).astype('<i2')
