@@ -23,7 +23,9 @@ export const ORDER = [
 const PAL = ["#9B6BFF", "#FF6FB5", "#3FD0C9", "#FFB547", "#5FA8FF", "#A6E35A"];
 // when each name is sung in Fifty_States_Song.mp3 (ElevenLabs forced alignment against the lyrics; the vocal starts at 9.46 s)
 const SUNG = [9.46, 10.8, 11.72, 12.58, 13.42, 14.1, 15.44, 16.36, 17.02, 17.64, 18.66, 19.92, 20.32, 21.24, 21.6, 22.22, 22.86, 23.52, 29.14, 30.84, 31.68, 33.14, 34.26, 35.66, 36.86, 37.88, 38.56, 39.58, 40.48, 41.78, 42.36, 43.42, 44.54, 45.36, 46.62, 47.8, 51.16, 52.52, 53.82, 54.48, 56.12, 57.1, 57.62, 58.7, 59.7, 61.32, 61.98, 62.98, 63.5, 64.08];
-export const USA_END = 70.03;
+// the video starts 6.45 s into the song, on the beat just before the band comes in
+const CUT = 6.45;
+export const USA_END = 70.03 - CUT;
 const LEAD = .1;                                   // the pop starts just before the syllable
 const POP = SUNG.map((s) => s - LEAD);
 const END_T = SUNG[SUNG.length - 1] + 1.5;        // finale card
@@ -42,7 +44,7 @@ const label = (txt: string, size: number, fill: string, sw = 10) => <div style={
   paintOrder: "stroke fill", lineHeight: 1.05, textShadow: "0 6px 18px rgba(0,0,0,.65)" }}>{txt}</div>;
 
 export const UsaTour: React.FC = () => {
-  const t = useCurrentFrame() / FPS;
+  const t = useCurrentFrame() / FPS + CUT;   // song time
   const [h] = useState(() => delayRender("assets"));
   React.useEffect(() => {
     Promise.all([new FontFace("LG", `url(${staticFile("usa/LuckiestGuy.woff2")})`).load().then((f) => document.fonts.add(f)),
@@ -59,7 +61,7 @@ export const UsaTour: React.FC = () => {
   // country from Maine on (Alaska and Hawaii are sung 0.5 s apart, so one move covers both)
   const drift = (k: number) => k < 0 ? 0 : (S[ORDER[Math.min(k, 47)]].anchor[0] - L48.x) * .06;
   let dx = drift(cur); if (cur >= 1 && cur <= 47) dx = lerp(drift(cur - 1), drift(cur), ease(cl01((t - POP[cur]) / .8)));
-  let cam: Cam = { x: L48.x + dx, y: L48.y, z: L48.z * (t < SUNG[0] ? lerp(.9, 1, ease(cl01(t / SUNG[0]))) : 1 + .012 * Math.sin(t * .5)) };
+  let cam: Cam = { x: L48.x + dx, y: L48.y, z: L48.z * (t < SUNG[0] ? lerp(.94, 1, ease(cl01((t - CUT) / (SUNG[0] - CUT)))) : 1 + .012 * Math.sin(t * .5)) };
   const out = ease(cl01((t - (SUNG[47] - .2)) / .75));
   if (out > 0) cam = { x: lerp(cam.x, ALL.x, out), y: lerp(cam.y, ALL.y, out), z: Math.exp(lerp(Math.log(cam.z), Math.log(ALL.z), out)) * (1 + .015 * Math.max(0, t - END_T)) };
   const inv = 1 / cam.z;
@@ -86,7 +88,20 @@ export const UsaTour: React.FC = () => {
   const pops = [cur - 1, cur].filter((k) => k >= 0).map(popOf);
   const done = (k: number) => k < cur || (k === cur && t - POP[k] > .28);
   const nameIn = id ? (cur === 0 ? back(cl01((t - POP[0]) / .22)) : .65 + .35 * back(cl01((t - POP[cur]) / .2))) : 0;
-  const intro = cl01((t - .3) / .5) * (1 - cl01((t - (SUNG[0] - .5)) / .35));
+  const intro = cl01((t - CUT - .1) / .35) * (1 - cl01((t - (SUNG[0] - .4)) / .3));
+  // opening: the country painted as its flag, fitted to the map, dissolving as Washington comes up
+  const flagA = cl01((t - CUT) / .25) * (1 - ease(cl01((t - (SUNG[0] - .45)) / .4)));
+  const F = union(ORDER.filter((x) => x !== "AK" && x !== "HI")), fw = F[2] - F[0], fh = F[3] - F[1], cw = fw * .4, ch = fh * 7 / 13;
+  const star = (cx: number, cy: number, r: number) => Array.from({ length: 10 }, (_, k) => { const a = -Math.PI / 2 + k * Math.PI / 5, rr = k % 2 ? r * .4 : r; return `${cx + rr * Math.cos(a)},${cy + rr * Math.sin(a)}`; }).join(" ");
+  const flag = flagA > 0 && <g opacity={.9 * flagA}>
+    <clipPath id="usland"><path d={M.usaLand} /></clipPath>
+    <g clipPath="url(#usland)">
+      {Array.from({ length: 13 }, (_, k) => <rect key={k} x={F[0] - 20} y={F[1] + k * fh / 13} width={fw + 40} height={fh / 13 + .5} fill={k % 2 ? "#F4F1EA" : "#B22234"} />)}
+      <rect x={F[0] - 20} y={F[1] - 20} width={cw + 20} height={ch + 20} fill="#3C3B6E" />
+      {Array.from({ length: 9 }, (_, j) => Array.from({ length: j % 2 ? 5 : 6 }, (_, k) =>
+        <polygon key={`${j}-${k}`} points={star(F[0] + (j % 2 ? 2 * k + 2 : 2 * k + 1) * cw / 12, F[1] + (j + 1) * ch / 10, ch / 10 * .42)} fill="#F4F1EA" />))}
+    </g>
+  </g>;
 
   return <AbsoluteFill style={{ background: "#02051A" }}>
     <svg width={W} height={H} style={{ position: "absolute" }}>
@@ -96,6 +111,7 @@ export const UsaTour: React.FC = () => {
       </defs>
       <g transform={tf}>
         <image href={staticFile("usa/plate.jpg")} x={PLATE.x} y={PLATE.y} width={PLATE.w} height={PLATE.h} preserveAspectRatio="none" />
+        {flag}
         {/* painted states keep their tint after they settle */}
         {ORDER.map((sid, k) => done(k) && <path key={sid} d={S[sid].d} fill={pal(sid)} opacity={.42} />)}
         {/* borders: soft white glow under a crisp line, heavier on coasts and national borders */}
@@ -117,7 +133,7 @@ export const UsaTour: React.FC = () => {
     {/* legibility band behind the text */}
     <div style={{ position: "absolute", left: 0, right: 0, top: 1180, height: 740, background: "linear-gradient(rgba(4,10,24,0), rgba(4,10,24,.55) 35%, rgba(4,10,24,.7))" }} />
     {intro > 0 && <div style={{ position: "absolute", left: 0, right: 0, top: 1330, textAlign: "center", transform: `scale(${back(intro)})`, opacity: intro }}>
-      {label("50 STATES,", 120, "#fff")}{label("ONE SONG", 140, "#FFB547")}</div>}
+      {label("THE UNITED STATES", 108, "#fff")}<div style={{ fontFamily: "PH", fontSize: 62, color: "#fff", marginTop: 8, textShadow: "0 3px 10px rgba(0,0,0,.8)" }}>50 states, one song</div></div>}
     {id && t < END_T && <div style={{ position: "absolute", left: 0, right: 0, top: 1350, textAlign: "center", transform: `scale(${nameIn})` }}>
       {label(S[id].name.toUpperCase(), Math.min(140, 1500 / Math.max(6, S[id].name.length)), pal(id))}
       <div style={{ fontFamily: "PH", fontSize: 58, color: "#fff", marginTop: 6, textShadow: "0 3px 10px rgba(0,0,0,.8)" }}>Capital: {S[id].capital}</div>
