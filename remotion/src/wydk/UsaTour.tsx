@@ -34,14 +34,19 @@ const NAMES: Record<string, [string, string]> = {
   VT: ["Vermont", "Montpelier"], NH: ["New Hampshire", "Concord"], ME: ["Maine", "Augusta"], AK: ["Alaska", "Juneau"], HI: ["Hawaii", "Honolulu"],
 };
 const PAL = ["#E6A84C", "#CF6E52", "#6FA392", "#7DB0C8", "#AE8AB2", "#B4BE69"];
-const HOOK = 2, TOUR = 64, ENDLEN = 2.5;
+// when each name is sung in Fifty_States_Song.mp3 (ElevenLabs forced alignment against the lyrics; the vocal starts at 9.46 s)
+const SUNG = [9.46, 10.8, 11.72, 12.58, 13.42, 14.1, 15.44, 16.36, 17.02, 17.64, 18.66, 19.92, 20.32, 21.24, 21.6, 22.22, 22.86, 23.52, 29.14, 30.84, 31.68, 33.14, 34.26, 35.66, 36.86, 37.88, 38.56, 39.58, 40.48, 41.78, 42.36, 43.42, 44.54, 45.36, 46.62, 47.8, 51.16, 52.52, 53.82, 54.48, 56.12, 57.1, 57.62, 58.7, 59.7, 61.32, 61.98, 62.98, 63.5, 64.08];
+export const SONG_LEN = 70.03;
+// each slot starts a short flight before its name so the brush lands on the sung syllable
 const BEATS = (() => {
-  const w = ORDER.map((id) => 0.7 + 0.055 * NAMES[id][0].length), k = TOUR / w.reduce((a, b) => a + b, 0);
-  let t = HOOK; return ORDER.map((id, i) => { const d = Math.max(1.1, Math.min(1.7, w[i] * k)), b = { id, st: t, d }; t += d; return b; });
+  const fl = SUNG.map((s, k) => Math.min(.5, (k ? s - SUNG[k - 1] : 1) * .45)), st = SUNG.map((s, k) => s - fl[k]);
+  return ORDER.map((id, k) => ({ id, st: st[k], d: (k < ORDER.length - 1 ? st[k + 1] : SUNG[k] + 1.4) - st[k], fl: fl[k] }));
 })();
+const HOOK = BEATS[0].st;
 const tourEnd = BEATS[BEATS.length - 1].st + BEATS[BEATS.length - 1].d;
-export const USA_END = tourEnd + ENDLEN;
-const flight = (d: number) => Math.min(.55, d * .4);
+export const USA_END = SONG_LEN;
+// a slot longer than this (an instrumental gap) pulls back to the whole map to show progress, then flies on from there
+const LONG = 2.6;
 
 // the state sits in the band between the top safe area and the name card
 const PAD = { top: 330, bottom: 700, left: 70, right: 70 };
@@ -62,7 +67,7 @@ const timeline = (t: number) => {
   let i = BEATS.findIndex((b) => t >= b.st && t < b.st + b.d);
   if (t >= tourEnd) i = ORDER.length; else if (t < HOOK) i = -1;
   const b = i >= 0 && i < ORDER.length ? BEATS[i] : null;
-  return { i, b, lt: b ? t - b.st : 0, fl: b ? flight(b.d) : 0 };
+  return { i, b, lt: b ? t - b.st : 0, fl: b ? b.fl : 0 };
 };
 
 export const UsaTour: React.FC = () => {
@@ -97,7 +102,7 @@ export const UsaTour: React.FC = () => {
         map.addLayer({ id: "nb", type: "fill", source: "nb", paint: { "fill-color": "#D9D3BA" } });
         map.addLayer({ id: "dc", type: "fill", source: "dc", paint: { "fill-color": "#EADFC2" } });
         map.addLayer({ id: "states", type: "fill", source: "states", paint: { "fill-color": ["case", ["boolean", ["feature-state", "done"], false],
-          ["match", ["get", "color"], ...PAL.flatMap((c, k) => [k, c]), "#F1E7CC"], "#F1E7CC"] } });
+          ["match", ["get", "color"], ...PAL.flatMap((c, k) => [k, c]), "#F1E7CC"] as unknown as maplibregl.ExpressionSpecification, "#F1E7CC"] } });
         map.addLayer({ id: "wipe", type: "fill", source: "wipe", paint: { "fill-color": ["get", "fill"] } });
         // paper tooth over all land, watercolour darkening along every border
         map.addLayer({ id: "paper", type: "fill", source: "land", paint: { "fill-pattern": "paper" } });
@@ -138,7 +143,12 @@ export const UsaTour: React.FC = () => {
     };
     let cam: Cam;
     if (i === -1) cam = { ...L48, z: L48.z + .05 * t };
-    else if (b) { const c = between(i === 0 ? L48 : cams[i - 1], cams[i], cl01(lt / fl), i === 0 ? 0 : 1); cam = { ...c, z: c.z + .07 * cl01((lt - fl) / (b.d - fl)) }; }
+    else if (b) {
+      const from = i === 0 ? L48 : BEATS[i - 1].d > LONG ? L48 : cams[i - 1];
+      const c = between(from, cams[i], cl01(lt / fl), i === 0 || from === L48 ? 0 : 1);
+      cam = { ...c, z: c.z + .07 * cl01((lt - fl) / Math.min(1.6, b.d - fl)) };
+      if (b.d > LONG) { const u = cl01((lt - fl - 1.1) / 1.0); if (u > 0) { const o = between(cam, L48, u, 0); cam = { ...o, z: o.z + .04 * cl01((lt - fl - 2.1) / 2) }; } }
+    }
     else { const c = between(cams[ORDER.length - 1], ALL, cl01((t - tourEnd) / 1.0), 0); cam = { ...c, z: c.z + .03 * (t - tourEnd) }; }
     map.jumpTo({ center: new maplibregl.MercatorCoordinate(cam.x, cam.y).toLngLat(), zoom: cam.z });
 
