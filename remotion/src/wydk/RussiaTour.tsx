@@ -38,7 +38,7 @@ const GROUPS = [0, 29, 54, 75, 83];                // first index of each region
 const REG = GROUPS.slice(0, -1).map((g, i) => fit(box(ORDER.slice(g, GROUPS[i + 1])), 860, 1000));
 const regOf = (k: number) => GROUPS.findIndex((g, i) => k >= g && k < GROUPS[i + 1]);
 const FOCUS: Pt = [540, 690];
-const PLATE = { x: -2100, y: -2200, w: 3700, h: 3800 };
+const PLATE = { x: -2100, y: -2200, w: 3700, h: 5500 };
 const PL = "russia/plate.jpg";
 // camera keys: [start of the move, its length, target]
 const MOVES: [number, number, Cam][] = [

@@ -1,11 +1,11 @@
 # Satellite plate for RussiaTour: NASA Blue Marble shaded relief + bathymetry (GIBS WMS, public domain), lon 0..210 (east of 180 wraps),
-# lat 15..90 at 60 px/deg (ru_sat.jpg, 7x3 WMS tiles), resampled onto the map projection with the grid from
+# lat -35..90 at 60 px/deg (ru_sat.jpg, 7x5 WMS tiles), resampled onto the map projection with the grid from
 # plate_grid.mjs; no-data areas and the plate border fade into the deep-ocean colour.
 # usage: python3 make_plate.py ru_sat.jpg grid.f32 plate.jpg
 import sys, numpy as np
 from PIL import Image, ImageFilter
 Image.MAX_IMAGE_PIXELS = None
-SRC, GRID, OUT = sys.argv[1:4]; w, h = 4440, 4560; LON0, LAT0, PPD = 0, 90, 60
+SRC, GRID, OUT = sys.argv[1:4]; w, h = 4440, 6600; LON0, LAT0, PPD = 0, 90, 60
 g = np.fromfile(GRID, np.float32).reshape(h, w, 2); lon, lat = g[..., 0], g[..., 1]
 src = np.asarray(Image.open(SRC).convert("RGB"), np.float32); SH, SW = src.shape[:2]
 x = (np.mod(lon, 360) - LON0) * PPD - .5; y = (LAT0 - lat) * PPD - .5
