@@ -3,7 +3,7 @@
 // from the sung names (BEATS can be replaced by a list of start times).
 // Map: Natural Earth 10m admin-1 (public domain), real positions, no insets; see /home/user/wydk/usa/map/make_usa_map.mjs.
 import React from "react";
-import { AbsoluteFill, staticFile, useCurrentFrame, delayRender, continueRender } from "remotion";
+import { AbsoluteFill, Img, staticFile, useCurrentFrame, delayRender, continueRender } from "remotion";
 import M from "./usa_map.json";
 import { INK, CREAM, AMBER, SEA, ease, back } from "./rolongGraphics";
 
@@ -19,7 +19,7 @@ export const ORDER = [
   "MS", "AL", "TN", "KY", "IN", "IL", "WI", "MI", "OH", "WV", "VA", "NC", "SC", "GA", "FL",
   "MD", "DE", "PA", "NJ", "NY", "CT", "RI", "MA", "VT", "NH", "ME", "AK", "HI",
 ];
-const PAL = ["#E8A94A", "#C9654B", "#5E9A88", "#6FA8C7", "#A67BA8", "#A9B65E"];
+const PAL = ["#E6A84C", "#CF6E52", "#6FA392", "#7DB0C8", "#AE8AB2", "#B4BE69"];
 const HOOK = 2, TOUR = 64, ENDLEN = 2.5;
 
 // slot lengths from name length, scaled to TOUR and kept inside 1.1-1.7 s
@@ -33,7 +33,7 @@ export const USA_END = tourEnd + ENDLEN;
 // camera boxes; Alaska and Hawaii framed on their main body (the Aleutians and the NW Hawaiian chain would shrink them)
 const box = (id: string): number[] => {
   const s = S[id];
-  if (id === "HI") return [s.anchor[0] - 190, s.anchor[1] - 120, s.anchor[0] + 120, s.anchor[1] + 70];
+  if (id === "HI") return [-2205, -90, -2065, 112];   // Kauai to the Big Island
   if (id === "AK") return [s.anchor[0] - 420, s.anchor[1] - 330, s.anchor[0] + 470, s.anchor[1] + 330];
   return s.bbox;
 };
@@ -44,6 +44,9 @@ const L48 = fit(union(ORDER.filter((s) => s !== "AK" && s !== "HI")), 1000, 900)
 const ALL = fit(union(ORDER), 1020, 1100);
 const CAMS = ORDER.map((id) => fit(box(id), 700, 560, 6.5));
 const FOCUS: Pt = [540, 860];
+// on states smaller than the hero he lands beside them (to the left) and points across instead of hiding them
+const SPOT = ORDER.map((id, k): Pt => { const s = S[id], z = CAMS[k].z, bw = (s.bbox[2] - s.bbox[0]) * z, bh = (s.bbox[3] - s.bbox[1]) * z;
+  return id !== "HI" && (Math.max(bw, bh) < 260 || Math.min(bw, bh) < 240) ? [s.bbox[0] - 70 / z, s.anchor[1] + 60 / z] : s.anchor; });
 const flight = (b: typeof BEATS[0]) => Math.min(.5, b.d * .38);
 
 // zoom out a little on long flights so the move reads as travel
@@ -92,35 +95,60 @@ export const UsaMap: React.FC<{ t: number }> = ({ t }) => {
   let hero: Pt, air = 0, squash = 0, point = 0, look = 0;
   if (i === -1) { const u = cl01((t - .35) / .55), land = scr([L48.x, L48.y + 60]); hero = [land[0], lerp(-200, land[1], ease(u))]; air = 1 - u; squash = Math.max(0, 1 - Math.abs(t - .95) / .12); }
   else if (b) {
-    const from = i === 0 ? [L48.x, L48.y + 60] as Pt : S[ORDER[i - 1]].anchor, to = S[b.id].anchor, u = cl01(lt / fl), e = ease(u);
+    const from = i === 0 ? [L48.x, L48.y + 60] as Pt : SPOT[i - 1], to = SPOT[i], u = cl01(lt / fl), e = ease(u);
     const p = scr([lerp(from[0], to[0], e), lerp(from[1], to[1], e)]);
     hero = [p[0], p[1] - Math.sin(Math.PI * u) * 170]; air = Math.sin(Math.PI * u); squash = Math.max(0, 1 - Math.abs(lt - fl) / .1);
     point = ease(cl01((lt - fl - .05) / .18)); look = Math.sign(to[0] - from[0]) * air;
-  } else { const u = cl01((t - tourEnd) / .9); const p = scr(S.HI.anchor); hero = [lerp(p[0], 540, ease(u)), lerp(p[1], 1428, ease(u)) - Math.sin(Math.PI * u) * 220]; air = Math.sin(Math.PI * u) + (u >= 1 ? .9 : 0); }
+  } else { const u = cl01((t - tourEnd) / .9); const p = scr(SPOT[ORDER.length - 1]); hero = [lerp(p[0], 540, ease(u)), lerp(p[1], 1428, ease(u)) - Math.sin(Math.PI * u) * 220]; air = Math.sin(Math.PI * u) + (u >= 1 ? .9 : 0); }
 
   const done = i === ORDER.length ? ORDER.length : Math.max(0, i);
   const wipe = b ? ease(cl01((lt - fl + .04) / .32)) : 0;
   const waves = Array.from({ length: 30 }, (_, k) => [((k * 211 + t * 14) % 1160) - 40, 120 + ((k * 397) % 1720)] as Pt);
   const cardPop = b ? cl01((lt - fl * .7) / .22) : 0;
 
+  const PAPER = staticFile("usa/paper_a.png"), cur = b ? S[b.id] : null;
   return <AbsoluteFill style={{ background: SEA }}>
+    <Img src={staticFile("usa/sea.jpg")} style={{ position: "absolute", inset: 0, width: W, height: 1920 }} />
     <svg width={W} height={1920} style={{ position: "absolute" }}>
-      {waves.map(([x, y], k) => <path key={k} d={`M${x},${y} q14,-12 28,0 q14,12 28,0`} fill="none" stroke="#7F9994" strokeWidth={5} strokeLinecap="round" opacity={.5} />)}
-      <defs>{b && <clipPath id="cur"><path d={S[b.id].d} /></clipPath>}</defs>
+      <defs>
+        {cur && <clipPath id="cur"><path d={cur.d} /></clipPath>}
+        <clipPath id="land"><path d={M.allLand} /></clipPath>
+        <pattern id="paper" patternUnits="userSpaceOnUse" width={420} height={420}><image href={PAPER} width={420} height={420} /></pattern>
+      </defs>
+      {waves.map(([x, y], k) => <path key={k} d={`M${x},${y} q14,-10 28,0 q14,10 28,0`} fill="none" stroke="#5F807C" strokeWidth={4} strokeLinecap="round" opacity={.35} />)}
       <g transform={tf}>
-        {M.land.map((d, k) => <path key={k} d={d} fill="#C9CDB4" stroke="#6E7A72" strokeWidth={2.5 * inv} strokeLinejoin="round" />)}
-        <path d={M.dc} fill={CREAM} />
-        {ORDER.map((id, k) => <path key={id} d={S[id].d} fill={k < done ? PAL[S[id].color] : CREAM} stroke={INK} strokeWidth={3.2 * inv} strokeLinejoin="round" />)}
-        {b && <g clipPath="url(#cur)">
-          <circle cx={S[b.id].anchor[0]} cy={S[b.id].anchor[1]} r={wipe * Math.hypot(S[b.id].bbox[2] - S[b.id].bbox[0], S[b.id].bbox[3] - S[b.id].bbox[1]) * (b.id === "AK" || b.id === "HI" ? .6 : 1.05)} fill={PAL[S[b.id].color]} />
+        {/* coast ripples like an old printed map, then a soft drop shadow lifting the land off the sea */}
+        <path d={M.allLand} fill="none" stroke="#B9CEC8" strokeWidth={58 * inv} strokeLinejoin="round" opacity={.55} />
+        <path d={M.allLand} fill="none" stroke="#9DB7B2" strokeWidth={40 * inv} strokeLinejoin="round" />
+        <path d={M.allLand} fill="none" stroke="#C3D5D0" strokeWidth={22 * inv} strokeLinejoin="round" opacity={.8} />
+        <path d={M.allLand} fill="none" stroke="#97B2AD" strokeWidth={12 * inv} strokeLinejoin="round" />
+        <path d={M.allLand} transform={`translate(${5 * inv},${8 * inv})`} fill="rgba(19,27,26,.28)" />
+        {M.land.map((d, k) => <path key={k} d={d} fill="#D9D3BA" />)}
+        <path d={M.dc} fill="#EADFC2" />
+        {ORDER.map((id, k) => <path key={id} d={S[id].d} fill={k < done ? PAL[S[id].color] : "#F1E7CC"} />)}
+        {cur && <g clipPath="url(#cur)">
+          <circle cx={cur.anchor[0]} cy={cur.anchor[1]} r={wipe * Math.hypot(cur.bbox[2] - cur.bbox[0], cur.bbox[3] - cur.bbox[1]) * (b!.id === "AK" || b!.id === "HI" ? .6 : 1.05)} fill={PAL[cur.color]} />
         </g>}
-        {b && <path d={S[b.id].d} fill="none" stroke={INK} strokeWidth={7.5 * inv} strokeLinejoin="round" />}
-        {b && cardPop > 0 && (() => { const [cx, cy] = S[b.id].cap, r = 15 * inv * back(cardPop);
+        {/* paper tooth over all land, and a watercolour darkening along every border */}
+        <g clipPath="url(#land)">
+          <rect x={-3400} y={-2800} width={5400} height={4600} fill="url(#paper)" />
+          <path d={M.stateLines} fill="none" stroke="rgba(60,40,20,.10)" strokeWidth={13 * inv} strokeLinejoin="round" />
+          <path d={M.stateLines} fill="none" stroke="rgba(60,40,20,.10)" strokeWidth={6 * inv} strokeLinejoin="round" />
+          <path d={M.coast} fill="none" stroke="rgba(60,40,20,.12)" strokeWidth={16 * inv} strokeLinejoin="round" />
+        </g>
+        <path d={M.provLines} fill="none" stroke="#9A9A85" strokeWidth={1.6 * inv} strokeLinejoin="round" />
+        <path d={M.stateLines} fill="none" stroke={INK} strokeWidth={2.4 * inv} strokeLinejoin="round" strokeLinecap="round" opacity={.82} />
+        <path d={M.national} fill="none" stroke={INK} strokeWidth={3.6 * inv} strokeLinejoin="round" strokeLinecap="round" />
+        <path d={M.coast} fill="none" stroke={INK} strokeWidth={4.2 * inv} strokeLinejoin="round" strokeLinecap="round" />
+        {cur && <path d={cur.d} fill="none" stroke={INK} strokeWidth={8 * inv} strokeLinejoin="round" />}
+        {cur && cardPop > 0 && (() => { const [cx, cy] = cur.cap, r = 15 * inv * back(cardPop);
           const star = Array.from({ length: 10 }, (_, k) => { const a = -Math.PI / 2 + k * Math.PI / 5, rr = k % 2 ? r * .45 : r; return `${cx + rr * Math.cos(a)},${cy + rr * Math.sin(a)}`; }).join(" ");
           return <polygon points={star} fill={CREAM} stroke={INK} strokeWidth={4 * inv} strokeLinejoin="round" />; })()}
       </g>
       <Hero x={hero[0]} y={hero[1]} air={air} point={point} squash={squash} look={look} s={i === ORDER.length ? 1.5 : 1} />
     </svg>
+    <Img src={staticFile("usa/grain.png")} style={{ position: "absolute", inset: 0, width: W, height: 1920, mixBlendMode: "multiply", opacity: .55 }} />
+    <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(19,27,26,.28) 100%)" }} />
     {i === -1 && <Card y={1300} pop={cl01((t - .15) / .3)}>{big("50 STATES,", 118, CREAM)}{big("ONE SONG", 132)}</Card>}
     {b && <Card y={1330} pop={cardPop}>{big(S[b.id].name.toUpperCase(), 122)}{hand(`Capital: ${S[b.id].capital}`, 60)}</Card>}
     {i === ORDER.length && <Card y={1430} pop={cl01((t - tourEnd - .5) / .3)}>{hand("Which state", 70)}{big("ARE YOU FROM?", 110)}</Card>}
@@ -132,7 +160,7 @@ export const UsaMap: React.FC<{ t: number }> = ({ t }) => {
 
 export const UsaTour: React.FC = () => {
   const [h] = React.useState(() => delayRender("fonts"));
-  React.useEffect(() => { Promise.all([new FontFace("LG", `url(${staticFile("usa/LuckiestGuy.woff2")})`).load(), new FontFace("PH", `url(${staticFile("usa/PatrickHand.woff2")})`).load()])
-    .then((fs) => { fs.forEach((f) => document.fonts.add(f)); continueRender(h); }).catch(() => continueRender(h)); }, [h]);
+  React.useEffect(() => { Promise.all([new Promise((ok) => { const im = new Image(); im.onload = im.onerror = ok; im.src = staticFile("usa/paper_a.png"); }),new FontFace("LG", `url(${staticFile("usa/LuckiestGuy.woff2")})`).load(), new FontFace("PH", `url(${staticFile("usa/PatrickHand.woff2")})`).load()])
+    .then((fs) => { fs.slice(1).forEach((f) => document.fonts.add(f as FontFace)); continueRender(h); }).catch(() => continueRender(h)); }, [h]);
   return <UsaMap t={useCurrentFrame() / FPS} />;
 };
