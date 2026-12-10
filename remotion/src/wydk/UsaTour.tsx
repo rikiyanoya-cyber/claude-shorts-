@@ -1,4 +1,4 @@
-// The Life Atlas, middle row "states x song": all 50 US states, one per bar, west to east in a serpentine, Alaska and Hawaii last.
+// The Life Atlas, middle row "states x song": all 50 US states, one per bar, west to east in a serpentine, Alaska and Hawaii last; each state is brushed in its colour as its name comes up.
 // Silent timing test: each state's slot follows its name length (1.1-1.7 s, 64 s in all). Once the song exists the slots come
 // from the sung names (BEATS can be replaced by a list of start times).
 // Map: Natural Earth 10m admin-1 (public domain), real positions, no insets; see /home/user/wydk/usa/map/make_usa_map.mjs.
@@ -44,31 +44,12 @@ const L48 = fit(union(ORDER.filter((s) => s !== "AK" && s !== "HI")), 1000, 900)
 const ALL = fit(union(ORDER), 1020, 1100);
 const CAMS = ORDER.map((id) => fit(box(id), 700, 560, 6.5));
 const FOCUS: Pt = [540, 860];
-// on states smaller than the hero he lands beside them (to the left) and points across instead of hiding them
-const SPOT = ORDER.map((id, k): Pt => { const s = S[id], z = CAMS[k].z, bw = (s.bbox[2] - s.bbox[0]) * z, bh = (s.bbox[3] - s.bbox[1]) * z;
-  return id !== "HI" && (Math.max(bw, bh) < 260 || Math.min(bw, bh) < 240) ? [s.bbox[0] - 70 / z, s.anchor[1] + 60 / z] : s.anchor; });
 const flight = (b: typeof BEATS[0]) => Math.min(.5, b.d * .38);
 
 // zoom out a little on long flights so the move reads as travel
 const camBetween = (a: Cam, b: Cam, u: number): Cam => {
   const e = ease(u), dist = Math.hypot(b.x - a.x, b.y - a.y), bump = Math.sin(Math.PI * e) * dist / 1400;
   return { z: 1 / ((1 - e) / a.z + e / b.z + bump), x: lerp(a.x, b.x, e), y: lerp(a.y, b.y, e) };
-};
-
-const Hero: React.FC<{ x: number; y: number; air: number; point: number; squash: number; s?: number; look?: number }> = ({ x, y, air, point, squash, s = 1, look = 0 }) => {
-  // feet at (x, y); air 0..1 lifts both arms; point 0..1 swings the right arm out toward the name card
-  const armL: Pt = [-34 - 6 * air, -40 - 46 * air], armR: Pt = [lerp(34 + 6 * air, 60, point), lerp(-40 - 46 * air, -20, point)];
-  return <g transform={`translate(${x},${y}) scale(${s * (1 + .08 * squash)},${s * (1 - .14 * squash)})`}>
-    <ellipse cx={0} cy={4} rx={30} ry={7} fill="rgba(19,27,26,.3)" opacity={1 - air * .6} />
-    <path d={`M-11,-22 L-12,${-2 + 6 * air} M11,-22 L12,${-2 + 6 * air}`} stroke={INK} strokeWidth={8} strokeLinecap="round" />
-    <path d={`M-18,-56 L${armL[0]},${armL[1]} M18,-56 L${armR[0]},${armR[1]}`} stroke={INK} strokeWidth={8} strokeLinecap="round" />
-    {[armL, armR].map(([hx, hy], i) => <circle key={i} cx={hx} cy={hy} r={8} fill="#F7F4EC" stroke={INK} strokeWidth={4} />)}
-    <rect x={-24} y={-66} width={48} height={46} rx={16} fill="#3E6E63" stroke={INK} strokeWidth={5.5} />
-    <circle cx={0} cy={-108} r={42} fill="#F7F4EC" stroke={INK} strokeWidth={6} />
-    <path d="M-2,-149 q-4,-16 9,-18 q10,0 7,10" fill="none" stroke={INK} strokeWidth={5} strokeLinecap="round" />
-    {[-15, 15].map((ex) => <g key={ex}><circle cx={ex} cy={-112} r={12.5} fill="#fff" stroke={INK} strokeWidth={3.5} /><circle cx={ex + 4 * look} cy={-110 + 2 * point} r={6.5} fill={INK} /></g>)}
-    <path d="M-10,-88 q10,8 20,0" fill="none" stroke={INK} strokeWidth={4} strokeLinecap="round" />
-  </g>;
 };
 
 const Card: React.FC<{ y: number; pop: number; children: React.ReactNode; w?: number }> = ({ y, pop, children, w = 900 }) => pop <= 0 ? null :
@@ -88,18 +69,7 @@ export const UsaMap: React.FC<{ t: number }> = ({ t }) => {
   if (i === -1) cam = { ...L48, z: L48.z * (1 + .03 * t / HOOK) };
   else if (b) { const prev = i === 0 ? L48 : CAMS[i - 1], c = camBetween(prev, CAMS[i], cl01(lt / fl)); cam = { ...c, z: c.z * (1 + .045 * cl01((lt - fl) / (b.d - fl))) }; }
   else { const c = camBetween(CAMS[ORDER.length - 1], ALL, cl01((t - tourEnd) / .9)); cam = { ...c, z: c.z * (1 + .02 * (t - tourEnd)) }; }
-  const scr = (p: Pt): Pt => [FOCUS[0] + (p[0] - cam.x) * cam.z, FOCUS[1] + (p[1] - cam.y) * cam.z];
   const tf = `translate(${FOCUS[0]},${FOCUS[1]}) scale(${cam.z}) translate(${-cam.x},${-cam.y})`, inv = 1 / cam.z;
-
-  // hero: hops anchor to anchor during the camera flight, lands, then points at the card
-  let hero: Pt, air = 0, squash = 0, point = 0, look = 0;
-  if (i === -1) { const u = cl01((t - .35) / .55), land = scr([L48.x, L48.y + 60]); hero = [land[0], lerp(-200, land[1], ease(u))]; air = 1 - u; squash = Math.max(0, 1 - Math.abs(t - .95) / .12); }
-  else if (b) {
-    const from = i === 0 ? [L48.x, L48.y + 60] as Pt : SPOT[i - 1], to = SPOT[i], u = cl01(lt / fl), e = ease(u);
-    const p = scr([lerp(from[0], to[0], e), lerp(from[1], to[1], e)]);
-    hero = [p[0], p[1] - Math.sin(Math.PI * u) * 170]; air = Math.sin(Math.PI * u); squash = Math.max(0, 1 - Math.abs(lt - fl) / .1);
-    point = ease(cl01((lt - fl - .05) / .18)); look = Math.sign(to[0] - from[0]) * air;
-  } else { const u = cl01((t - tourEnd) / .9); const p = scr(SPOT[ORDER.length - 1]); hero = [lerp(p[0], 540, ease(u)), lerp(p[1], 1428, ease(u)) - Math.sin(Math.PI * u) * 220]; air = Math.sin(Math.PI * u) + (u >= 1 ? .9 : 0); }
 
   const done = i === ORDER.length ? ORDER.length : Math.max(0, i);
   const wipe = b ? ease(cl01((lt - fl + .04) / .32)) : 0;
@@ -126,9 +96,10 @@ export const UsaMap: React.FC<{ t: number }> = ({ t }) => {
         {M.land.map((d, k) => <path key={k} d={d} fill="#D9D3BA" />)}
         <path d={M.dc} fill="#EADFC2" />
         {ORDER.map((id, k) => <path key={id} d={S[id].d} fill={k < done ? PAL[S[id].color] : "#F1E7CC"} />)}
-        {cur && <g clipPath="url(#cur)">
-          <circle cx={cur.anchor[0]} cy={cur.anchor[1]} r={wipe * Math.hypot(cur.bbox[2] - cur.bbox[0], cur.bbox[3] - cur.bbox[1]) * (b!.id === "AK" || b!.id === "HI" ? .6 : 1.05)} fill={PAL[cur.color]} />
-        </g>}
+        {cur && wipe > 0 && <g clipPath="url(#cur)">{(() => {
+          const [x0, y0, x1, y1] = cur.bbox, pad = (x1 - x0) * .25 + 20 * inv, X = x0 - pad + wipe * (x1 - x0 + 2 * pad), amp = 14 * inv, n = 24;
+          const edge = Array.from({ length: n + 1 }, (_, k) => { const yy = y0 - 10 + (y1 - y0 + 20) * k / n; return `${X + amp * Math.sin(k * 1.9) + amp * .6 * Math.sin(k * .7 + 1)},${yy}`; });
+          return <polygon points={[`${x0 - pad * 2},${y0 - 10}`, ...edge, `${x0 - pad * 2},${y1 + 10}`].join(" ")} fill={PAL[cur.color]} />; })()}</g>}
         {/* paper tooth over all land, and a watercolour darkening along every border */}
         <g clipPath="url(#land)">
           <rect x={-3400} y={-2800} width={5400} height={4600} fill="url(#paper)" />
@@ -145,12 +116,11 @@ export const UsaMap: React.FC<{ t: number }> = ({ t }) => {
           const star = Array.from({ length: 10 }, (_, k) => { const a = -Math.PI / 2 + k * Math.PI / 5, rr = k % 2 ? r * .45 : r; return `${cx + rr * Math.cos(a)},${cy + rr * Math.sin(a)}`; }).join(" ");
           return <polygon points={star} fill={CREAM} stroke={INK} strokeWidth={4 * inv} strokeLinejoin="round" />; })()}
       </g>
-      <Hero x={hero[0]} y={hero[1]} air={air} point={point} squash={squash} look={look} s={i === ORDER.length ? 1.5 : 1} />
     </svg>
     <Img src={staticFile("usa/grain.png")} style={{ position: "absolute", inset: 0, width: W, height: 1920, mixBlendMode: "multiply", opacity: .55 }} />
     <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(19,27,26,.28) 100%)" }} />
     {i === -1 && <Card y={1300} pop={cl01((t - .15) / .3)}>{big("50 STATES,", 118, CREAM)}{big("ONE SONG", 132)}</Card>}
-    {b && <Card y={1330} pop={cardPop}>{big(S[b.id].name.toUpperCase(), 122)}{hand(`Capital: ${S[b.id].capital}`, 60)}</Card>}
+    {b && <Card y={1330} pop={cardPop}>{big(S[b.id].name.toUpperCase(), 122, PAL[S[b.id].color])}{hand(`Capital: ${S[b.id].capital}`, 60)}</Card>}
     {i === ORDER.length && <Card y={1430} pop={cl01((t - tourEnd - .5) / .3)}>{hand("Which state", 70)}{big("ARE YOU FROM?", 110)}</Card>}
     {i >= 0 && i < ORDER.length && <div style={{ position: "absolute", left: 0, right: 0, top: 1610, textAlign: "center" }}>
       <span style={{ fontFamily: "LG", fontSize: 54, color: CREAM, background: "rgba(19,27,26,.72)", padding: "8px 30px 2px", borderRadius: 40, letterSpacing: 2 }}>{Math.min(ORDER.length, i + 1)} / {ORDER.length}</span>
