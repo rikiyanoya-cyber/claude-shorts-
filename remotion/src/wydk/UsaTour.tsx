@@ -37,7 +37,7 @@ const fit = (b: number[], fw: number, fh: number, cy = 0): Cam => ({ z: Math.min
 const L48 = fit(union(ORDER.filter((s) => s !== "AK" && s !== "HI")), 1040, 1000);
 const ALL = fit([-2265, -1560, 1090, 520], 1060, 1200);
 const FOCUS: Pt = [540, 830];
-const PLATE = { x: -2700, y: -2000, w: 4200, h: 3000 };
+const PLATE = { x: -2700, y: -2000, w: 4200, h: 4000 };
 
 const pal = (id: string) => PAL[S[id].color];
 const label = (txt: string, size: number, fill: string, sw = 10) => <div style={{ fontFamily: "LG", fontSize: size, color: fill, WebkitTextStroke: `${sw}px ${INK}`,
