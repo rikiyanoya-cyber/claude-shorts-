@@ -3,7 +3,7 @@
 import React from "react";
 import { AbsoluteFill, Img, staticFile, useCurrentFrame, interpolate, Easing, delayRender, continueRender } from "remotion";
 import TL from "./italy_timeline.json";
-import { INK, CREAM, AMBER, BRICK, back, ease, Lab, Big, Roll } from "./rolongGraphics";
+import { INK, CREAM, AMBER, BRICK, SAGE, back, ease, Lab, Big, Roll } from "./rolongGraphics";
 
 const W = 1080, H = 1920, FPS = 30;
 const GLOBE_LAST = 171;
@@ -12,6 +12,9 @@ type Cap = { a: number; b: number; en: string; de: string };
 const CAPS = TL.caps as Cap[];
 const SHOTS = (TL.shots as { a: number; b: number; k: string }[]).map((s, i, arr) => ({ ...s, b: i + 1 < arr.length ? arr[i + 1].a : IT_END }));
 const BOTTOM_KEYS: string[] = ["N09", "N13", "N15", "N16", "N17", "N24", "N34", "N41", "N45", "N47", "N48"];
+// cards drop to the lower third on pictures whose faces reach the top (owner: nothing on faces)
+const LOW = new Set(["N46", "N15", "N16", "N17", "N29", "N41", "N47", "N48"]);
+const shotAt = (t: number) => (SHOTS.find((s) => s.a <= t && t < s.b) ?? SHOTS[0]).k;
 const cl = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
 
 // the big reactions get a quick punch-in, the rest one slow push or pull
@@ -47,6 +50,14 @@ const CARDS: CardDef[] = [
   { a: TL.c128, b: TL.c128_end, h: 360, body: (k) => <><Roll k={k} to={128} d={1.0} s={170} c={BRICK} /><Big s={100} c={CREAM}>PEOPLE</Big><Lab s={52}>for every seat</Lab></> },
   { a: TL.c30, b: TL.c30_end, h: 360, body: (k) => <><Roll k={k} to={30} d={.8} s={170} c={BRICK} /><Lab s={52}>average age Italians leave home</Lab></> },
   { a: TL.c568, b: TL.c568_end, h: 360, body: (k) => <><Roll k={k} to={568} d={1.0} s={170} c={BRICK} /><Big s={100} c={CREAM}>EUROS</Big><Lab s={52}>train home for Christmas</Lab></> },
+  ...(TL.cards as { a: number; b: number; kind: string; title: string; l1: string; l2: string; c: string; s: number; l2at: number }[]).map((c): CardDef => {
+    const col = ({ AMBER, BRICK, SAGE } as Record<string, string>)[c.c] ?? AMBER;
+    return { a: c.a, b: c.b, h: 0, body: (k) => <>
+      <Lab s={58}>{c.title}</Lab>
+      {c.kind === "roll" ? <Roll k={k} to={Number(c.l1)} d={.9} s={c.s} c={col} suf={c.l2} /> : <Big s={c.s} c={col}>{c.l1}</Big>}
+      {c.kind === "b2" && c.l2 && <div style={{ opacity: Math.min(1, (k - c.l2at) / .1), transform: `scale(${k < c.l2at ? 0 : back((k - c.l2at) / .3)})` }}><Big s={c.s} c={col}>{c.l2}</Big></div>}
+    </> };
+  }),
   { a: TL.endcard, b: 1e9, h: 360, body: () => <><Big s={100} c={CREAM}>WHICH COUNTRY</Big><Big s={150}>NEXT?</Big><Lab s={56}>Tell us in the comments</Lab></> },
 ];
 
@@ -104,7 +115,7 @@ export const ItalyReel: React.FC = () => {
     {body}
     {!graphic && <AbsoluteFill style={{ background: "linear-gradient(rgba(19,27,26,.35), rgba(19,27,26,0) 32%)" }} />}
     {!graphic && (card || BOTTOM.has(s.k)) && <AbsoluteFill style={{ background: "linear-gradient(rgba(19,27,26,0) 72%, rgba(19,27,26,.4))" }} />}
-    {CARDS.map((c, j) => <Card key={j} k={t - c.a} d={c.b - c.a} y={c.y ?? cy}>{c.body(t - c.a)}</Card>)}
+    {CARDS.map((c, j) => <Card key={j} k={t - c.a} d={c.b - c.a} y={c.y ?? (LOW.has(shotAt(c.a + .02)) ? 1250 : cy)}>{c.body(t - c.a)}</Card>)}
     <AgeBadge t={t} />
     {t < TL.endcard - .05 && !noCap && <Caption t={t} y={capY} />}
   </AbsoluteFill>;
