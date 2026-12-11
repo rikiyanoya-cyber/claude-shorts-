@@ -13,7 +13,7 @@ const CAPS = TL.caps as Cap[];
 const SHOTS = (TL.shots as { a: number; b: number; k: string }[]).map((s, i, arr) => ({ ...s, b: i + 1 < arr.length ? arr[i + 1].a : IT_END }));
 const BOTTOM_KEYS: string[] = ["N09", "N13", "N15", "N16", "N17", "N24", "N34", "N41", "N45", "N47", "N48"];
 // cards drop to the lower third on pictures whose faces reach the top (owner: nothing on faces)
-const LOW = new Set(["N46", "N15", "N16", "N17", "N29", "N41", "N47", "N48"]);
+const LOW = new Set(["N18", "N52", "N46", "N15", "N16", "N17", "N29", "N41", "N47", "N48"]);
 const shotAt = (t: number) => (SHOTS.find((s) => s.a <= t && t < s.b) ?? SHOTS[0]).k;
 const cl = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
 
@@ -47,9 +47,6 @@ const Card: React.FC<{ k: number; d: number; children: React.ReactNode; y: numbe
 };
 type CardDef = { a: number; b: number; h: number; y?: number; body: (k: number) => React.ReactNode };
 const CARDS: CardDef[] = [
-  { a: TL.c128, b: TL.c128_end, h: 360, body: (k) => <><Roll k={k} to={128} d={1.0} s={170} c={BRICK} /><Big s={100} c={CREAM}>PEOPLE</Big><Lab s={52}>for every seat</Lab></> },
-  { a: TL.c30, b: TL.c30_end, h: 360, body: (k) => <><Roll k={k} to={30} d={.8} s={170} c={BRICK} /><Lab s={52}>average age Italians leave home</Lab></> },
-  { a: TL.c568, b: TL.c568_end, h: 360, body: (k) => <><Roll k={k} to={568} d={1.0} s={170} c={BRICK} /><Big s={100} c={CREAM}>EUROS</Big><Lab s={52}>train home for Christmas</Lab></> },
   ...(TL.cards as { a: number; b: number; kind: string; title: string; l1: string; l2: string; c: string; s: number; l2at: number }[]).map((c): CardDef => {
     const col = ({ AMBER, BRICK, SAGE } as Record<string, string>)[c.c] ?? AMBER;
     return { a: c.a, b: c.b, h: 0, body: (k) => <>
