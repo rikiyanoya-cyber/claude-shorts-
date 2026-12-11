@@ -11,7 +11,7 @@ export const IT_END = TL.end + .9;
 type Cap = { a: number; b: number; en: string; de: string };
 const CAPS = TL.caps as Cap[];
 const SHOTS = (TL.shots as { a: number; b: number; k: string }[]).map((s, i, arr) => ({ ...s, b: i + 1 < arr.length ? arr[i + 1].a : IT_END }));
-const BOTTOM_KEYS: string[] = ["N09", "N13", "N15", "N16", "N17", "N24", "N34", "N41", "N45", "N47", "N48"];
+const BOTTOM_KEYS: string[] = ["N28", "N29", "N37", "N39", "N46", "N52", "N56", "N09", "N13", "N15", "N16", "N17", "N24", "N34", "N41", "N45", "N47", "N48"];
 // cards drop to the lower third on pictures whose faces reach the top (owner: nothing on faces)
 const LOW = new Set(["N18", "N52", "N46", "N15", "N16", "N17", "N29", "N41", "N47", "N48"]);
 const shotAt = (t: number) => (SHOTS.find((s) => s.a <= t && t < s.b) ?? SHOTS[0]).k;
