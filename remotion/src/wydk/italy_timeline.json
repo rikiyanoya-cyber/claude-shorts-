@@ -1,0 +1,725 @@
+{
+ "end": 161.47,
+ "ages": [
+  [
+   5.84,
+   0
+  ],
+  [
+   31.47,
+   6
+  ],
+  [
+   50.31,
+   14
+  ],
+  [
+   56.81,
+   27
+  ],
+  [
+   94.55,
+   30
+  ],
+  [
+   115.69,
+   35
+  ],
+  [
+   135.01,
+   63
+  ]
+ ],
+ "age_end": 155.57,
+ "endcard": 157.65,
+ "c128": 85.37,
+ "c128_end": 89.07,
+ "c30": 104.33,
+ "c30_end": 105.83,
+ "c568": 140.83,
+ "c568_end": 143.49,
+ "caps": [
+  {
+   "a": 0.14,
+   "b": 1.84,
+   "en": "Where will you be born today?",
+   "de": "Dove nascerai oggi?"
+  },
+  {
+   "a": 1.86,
+   "b": 3.58,
+   "en": "Let's spin the wheel...",
+   "de": "Giriamo la ruota..."
+  },
+  {
+   "a": 3.78,
+   "b": 4.66,
+   "en": "Italy.",
+   "de": "Italia."
+  },
+  {
+   "a": 4.68,
+   "b": 5.82,
+   "en": "Naples.",
+   "de": "Napoli."
+  },
+  {
+   "a": 5.84,
+   "b": 10.0,
+   "en": "You're born in Fuorigrotta, the biggest neighborhood in Naples.",
+   "de": "Nasci a Fuorigrotta, il quartiere più grande di Napoli."
+  },
+  {
+   "a": 10.02,
+   "b": 11.58,
+   "en": "No postcards here.",
+   "de": "Niente cartoline qui."
+  },
+  {
+   "a": 11.62,
+   "b": 16.06,
+   "en": "Laundry on every balcony, and a football stadium at the end of your street.",
+   "de": "Panni stesi su ogni balcone, e uno stadio in fondo alla strada."
+  },
+  {
+   "a": 16.08,
+   "b": 17.78,
+   "en": "Your grandma lives upstairs.",
+   "de": "Tua nonna abita al piano di sopra."
+  },
+  {
+   "a": 17.8,
+   "b": 19.82,
+   "en": "Your aunt lives downstairs.",
+   "de": "Tua zia abita al piano di sotto."
+  },
+  {
+   "a": 19.88,
+   "b": 24.63,
+   "en": "Every morning when you leave, Nonna leans over the balcony and shouts the same thing.",
+   "de": "Ogni mattina, quando esci, la nonna si affaccia al balcone e grida sempre la stessa cosa."
+  },
+  {
+   "a": 24.65,
+   "b": 27.09,
+   "en": "“'A Maronn t'accumpagn!”",
+   "de": "“Che la Madonna ti accompagni!”",
+   "who": "NONNA"
+  },
+  {
+   "a": 27.11,
+   "b": 29.99,
+   "en": "It means \"may the Madonna walk with you.\"",
+   "de": "Vuol dire \"che la Madonna ti accompagni.\""
+  },
+  {
+   "a": 30.01,
+   "b": 31.17,
+   "en": "Remember it.",
+   "de": "Ricordatelo."
+  },
+  {
+   "a": 31.47,
+   "b": 32.47,
+   "en": "You're six.",
+   "de": "Hai sei anni."
+  },
+  {
+   "a": 32.49,
+   "b": 35.87,
+   "en": "You go to school in a little smock, like a tiny doctor.",
+   "de": "Vai a scuola con il grembiulino, come un piccolo dottore."
+  },
+  {
+   "a": 35.89,
+   "b": 38.61,
+   "en": "The teacher asks what you want to be when you grow up.",
+   "de": "La maestra ti chiede cosa vuoi fare da grande."
+  },
+  {
+   "a": 38.63,
+   "b": 41.31,
+   "en": "You say, \"A permanent contract.\"",
+   "de": "Tu dici: \"Il posto fisso.\""
+  },
+  {
+   "a": 41.39,
+   "b": 42.67,
+   "en": "Nobody laughs.",
+   "de": "Nessuno ride."
+  },
+  {
+   "a": 42.69,
+   "b": 44.21,
+   "en": "Everyone nods.",
+   "de": "Tutti annuiscono."
+  },
+  {
+   "a": 44.59,
+   "b": 45.57,
+   "en": "Sunday.",
+   "de": "Domenica."
+  },
+  {
+   "a": 45.59,
+   "b": 48.29,
+   "en": "Nonna starts the ragù at seven in the morning.",
+   "de": "La nonna mette su il ragù alle sette del mattino."
+  },
+  {
+   "a": 48.31,
+   "b": 50.09,
+   "en": "Lunch ends at five.",
+   "de": "Il pranzo finisce alle cinque."
+  },
+  {
+   "a": 50.31,
+   "b": 51.31,
+   "en": "Fourteen.",
+   "de": "Quattordici anni."
+  },
+  {
+   "a": 51.33,
+   "b": 52.99,
+   "en": "Your first scooter.",
+   "de": "Il tuo primo motorino."
+  },
+  {
+   "a": 53.07,
+   "b": 55.03,
+   "en": "In Naples, honking isn't rude.",
+   "de": "A Napoli, suonare il clacson non è maleducato."
+  },
+  {
+   "a": 55.05,
+   "b": 56.75,
+   "en": "It means \"I'm here.\"",
+   "de": "Vuol dire \"ci sono.\""
+  },
+  {
+   "a": 56.81,
+   "b": 57.91,
+   "en": "Twenty-seven.",
+   "de": "Ventisette anni."
+  },
+  {
+   "a": 57.93,
+   "b": 59.07,
+   "en": "Two degrees.",
+   "de": "Due lauree."
+  },
+  {
+   "a": 59.09,
+   "b": 60.01,
+   "en": "No job.",
+   "de": "Nessun lavoro."
+  },
+  {
+   "a": 60.03,
+   "b": 63.89,
+   "en": "And your mom asks the question every Neapolitan mom asks...",
+   "de": "E tua madre fa la domanda che fanno tutte le mamme napoletane..."
+  },
+  {
+   "a": 63.91,
+   "b": 66.44,
+   "en": "“Why don't you take the post office exam?”",
+   "de": "“Perché non fai il concorso alle Poste?”",
+   "who": "MOM"
+  },
+  {
+   "a": 66.49,
+   "b": 69.45,
+   "en": "In the south, a government job is the dream.",
+   "de": "Al Sud, il posto pubblico è il sogno."
+  },
+  {
+   "a": 69.47,
+   "b": 70.43,
+   "en": "One desk.",
+   "de": "Una scrivania."
+  },
+  {
+   "a": 70.45,
+   "b": 71.49,
+   "en": "Forever.",
+   "de": "Per sempre."
+  },
+  {
+   "a": 71.51,
+   "b": 74.27,
+   "en": "So your twenties become a waiting room.",
+   "de": "Così i tuoi vent'anni diventano una sala d'attesa."
+  },
+  {
+   "a": 74.29,
+   "b": 77.09,
+   "en": "You work part-time in a shop and study at night.",
+   "de": "Lavori part-time in un negozio e studi di notte."
+  },
+  {
+   "a": 77.11,
+   "b": 80.17,
+   "en": "At the end of the salary, there's too much month left.",
+   "de": "Alla fine dello stipendio, avanza troppo mese."
+  },
+  {
+   "a": 80.19,
+   "b": 83.17,
+   "en": "The big exam is ten minutes from your house.",
+   "de": "Il grande concorso è a dieci minuti da casa."
+  },
+  {
+   "a": 83.19,
+   "b": 89.05,
+   "en": "For a job at the national pension office, 128 people in Naples fight for every seat.",
+   "de": "Per un posto all'INPS, a Napoli 128 persone si contendono ogni posto."
+  },
+  {
+   "a": 89.07,
+   "b": 90.35,
+   "en": "Exam morning.",
+   "de": "La mattina del concorso."
+  },
+  {
+   "a": 90.37,
+   "b": 91.97,
+   "en": "Nonna, from the balcony...",
+   "de": "La nonna, dal balcone..."
+  },
+  {
+   "a": 91.99,
+   "b": 94.5,
+   "en": "“'A Maronn t'accumpagn!”",
+   "de": "“Che la Madonna ti accompagni!”",
+   "who": "NONNA"
+  },
+  {
+   "a": 94.55,
+   "b": 95.37,
+   "en": "Thirty.",
+   "de": "Trent'anni."
+  },
+  {
+   "a": 95.39,
+   "b": 96.61,
+   "en": "You pass.",
+   "de": "Vinci il concorso."
+  },
+  {
+   "a": 96.63,
+   "b": 100.27,
+   "en": "Nonna tells the whole building before you finish reading the list.",
+   "de": "La nonna lo dice a tutto il palazzo prima che tu finisca di leggere la graduatoria."
+  },
+  {
+   "a": 100.29,
+   "b": 103.13,
+   "en": "You finally move out, right on time.",
+   "de": "Finalmente esci di casa, puntuale."
+  },
+  {
+   "a": 103.15,
+   "b": 105.81,
+   "en": "Italians leave home at thirty, on average.",
+   "de": "Gli italiani lasciano casa a trent'anni, in media."
+  },
+  {
+   "a": 105.83,
+   "b": 106.77,
+   "en": "You move...",
+   "de": "Ti trasferisci..."
+  },
+  {
+   "a": 106.79,
+   "b": 108.05,
+   "en": "one floor up.",
+   "de": "un piano più su."
+  },
+  {
+   "a": 108.07,
+   "b": 111.47,
+   "en": "Out there, rent eats more than half of one salary.",
+   "de": "Là fuori, l'affitto si mangia più di metà di uno stipendio."
+  },
+  {
+   "a": 111.49,
+   "b": 115.47,
+   "en": "Your friends are thirty, and their parents still have to sign the lease.",
+   "de": "I tuoi amici hanno trent'anni, e i genitori devono ancora firmare il contratto d'affitto."
+  },
+  {
+   "a": 115.69,
+   "b": 116.79,
+   "en": "Thirty-five.",
+   "de": "Trentacinque anni."
+  },
+  {
+   "a": 116.81,
+   "b": 117.95,
+   "en": "You get married.",
+   "de": "Ti sposi."
+  },
+  {
+   "a": 117.97,
+   "b": 120.47,
+   "en": "The guests give envelopes of cash.",
+   "de": "Gli invitati regalano buste con i soldi."
+  },
+  {
+   "a": 120.49,
+   "b": 124.39,
+   "en": "Your mom has a notebook of every envelope your family ever gave.",
+   "de": "Tua madre ha un quaderno con ogni busta che la famiglia ha mai dato."
+  },
+  {
+   "a": 124.41,
+   "b": 125.55,
+   "en": "It's not a gift.",
+   "de": "Non è un regalo."
+  },
+  {
+   "a": 125.57,
+   "b": 126.85,
+   "en": "It's a loan.",
+   "de": "È un prestito."
+  },
+  {
+   "a": 127.03,
+   "b": 128.23,
+   "en": "Christmas Eve.",
+   "de": "La vigilia di Natale."
+  },
+  {
+   "a": 128.25,
+   "b": 130.13,
+   "en": "After dinner, tombola.",
+   "de": "Dopo cena, la tombola."
+  },
+  {
+   "a": 130.15,
+   "b": 131.59,
+   "en": "Nobody calls the numbers.",
+   "de": "Nessuno dice i numeri."
+  },
+  {
+   "a": 131.61,
+   "b": 132.95,
+   "en": "They describe them.",
+   "de": "Li descrivono."
+  },
+  {
+   "a": 132.97,
+   "b": 133.95,
+   "en": "Forty-two...",
+   "de": "Quarantadue..."
+  },
+  {
+   "a": 133.97,
+   "b": 134.99,
+   "en": "coffee!",
+   "de": "'o cafè!"
+  },
+  {
+   "a": 135.01,
+   "b": 136.43,
+   "en": "You're sixty-three.",
+   "de": "Hai sessantatré anni."
+  },
+  {
+   "a": 136.45,
+   "b": 138.57,
+   "en": "Your daughter works in Turin now.",
+   "de": "Tua figlia ora lavora a Torino."
+  },
+  {
+   "a": 138.59,
+   "b": 143.47,
+   "en": "Coming home for Christmas costs her up to 568 euros by train.",
+   "de": "Tornare a casa per Natale in treno le costa fino a 568 euro."
+  },
+  {
+   "a": 143.49,
+   "b": 145.91,
+   "en": "So the food goes to her instead.",
+   "de": "Allora è il cibo ad andare da lei."
+  },
+  {
+   "a": 145.93,
+   "b": 147.99,
+   "en": "She asks for two oranges.",
+   "de": "Ti chiede due arance."
+  },
+  {
+   "a": 148.01,
+   "b": 150.23,
+   "en": "You send fifteen kilos.",
+   "de": "Tu le mandi quindici chili."
+  },
+  {
+   "a": 150.25,
+   "b": 153.18,
+   "en": "And when she leaves, you lean over the balcony...",
+   "de": "E quando riparte, ti affacci al balcone..."
+  },
+  {
+   "a": 153.2,
+   "b": 155.31,
+   "en": "“'A Maronn t'accumpagn!”",
+   "de": "“Che la Madonna ti accompagni!”",
+   "who": "YOU"
+  },
+  {
+   "a": 155.57,
+   "b": 157.63,
+   "en": "That was your life in Naples.",
+   "de": "Questa era la tua vita a Napoli."
+  },
+  {
+   "a": 157.65,
+   "b": 158.83,
+   "en": "Which country next?",
+   "de": "Quale paese dopo?"
+  },
+  {
+   "a": 158.85,
+   "b": 161.47,
+   "en": "Tell us in the comments.",
+   "de": "Diccelo nei commenti."
+  }
+ ],
+ "shots": [
+  {
+   "a": 0.0,
+   "k": "G0"
+  },
+  {
+   "a": 5.84,
+   "k": "N01"
+  },
+  {
+   "a": 10.02,
+   "k": "N02"
+  },
+  {
+   "a": 11.62,
+   "k": "N03"
+  },
+  {
+   "a": 13.35,
+   "k": "N04"
+  },
+  {
+   "a": 16.08,
+   "k": "N05"
+  },
+  {
+   "a": 17.8,
+   "k": "N06"
+  },
+  {
+   "a": 19.88,
+   "k": "N07"
+  },
+  {
+   "a": 21.2,
+   "k": "N08"
+  },
+  {
+   "a": 24.5,
+   "k": "N09"
+  },
+  {
+   "a": 27.11,
+   "k": "N10"
+  },
+  {
+   "a": 30.01,
+   "k": "N11"
+  },
+  {
+   "a": 31.47,
+   "k": "N12"
+  },
+  {
+   "a": 34.17,
+   "k": "N13"
+  },
+  {
+   "a": 35.89,
+   "k": "N14"
+  },
+  {
+   "a": 38.63,
+   "k": "N15"
+  },
+  {
+   "a": 41.39,
+   "k": "N16"
+  },
+  {
+   "a": 42.69,
+   "k": "N17"
+  },
+  {
+   "a": 44.59,
+   "k": "N18"
+  },
+  {
+   "a": 48.31,
+   "k": "N19"
+  },
+  {
+   "a": 50.31,
+   "k": "N20"
+  },
+  {
+   "a": 53.07,
+   "k": "N21"
+  },
+  {
+   "a": 56.81,
+   "k": "N22"
+  },
+  {
+   "a": 59.09,
+   "k": "N23"
+  },
+  {
+   "a": 63.76,
+   "k": "N24"
+  },
+  {
+   "a": 66.49,
+   "k": "N25"
+  },
+  {
+   "a": 69.47,
+   "k": "N26"
+  },
+  {
+   "a": 71.51,
+   "k": "N27"
+  },
+  {
+   "a": 74.29,
+   "k": "N28"
+  },
+  {
+   "a": 77.11,
+   "k": "N29"
+  },
+  {
+   "a": 80.19,
+   "k": "N30"
+  },
+  {
+   "a": 83.19,
+   "k": "N31"
+  },
+  {
+   "a": 85.27,
+   "k": "N32"
+  },
+  {
+   "a": 89.07,
+   "k": "N33"
+  },
+  {
+   "a": 91.84,
+   "k": "N34"
+  },
+  {
+   "a": 94.55,
+   "k": "N35"
+  },
+  {
+   "a": 96.63,
+   "k": "N36"
+  },
+  {
+   "a": 100.29,
+   "k": "N37"
+  },
+  {
+   "a": 103.15,
+   "k": "N38"
+  },
+  {
+   "a": 105.83,
+   "k": "N39"
+  },
+  {
+   "a": 108.07,
+   "k": "N40"
+  },
+  {
+   "a": 111.49,
+   "k": "N41"
+  },
+  {
+   "a": 115.69,
+   "k": "N42"
+  },
+  {
+   "a": 117.97,
+   "k": "N43"
+  },
+  {
+   "a": 120.49,
+   "k": "N44"
+  },
+  {
+   "a": 124.41,
+   "k": "N45"
+  },
+  {
+   "a": 127.03,
+   "k": "N46"
+  },
+  {
+   "a": 130.15,
+   "k": "N47"
+  },
+  {
+   "a": 132.97,
+   "k": "N48"
+  },
+  {
+   "a": 135.01,
+   "k": "N49"
+  },
+  {
+   "a": 136.45,
+   "k": "N50"
+  },
+  {
+   "a": 138.59,
+   "k": "N51"
+  },
+  {
+   "a": 143.49,
+   "k": "N52"
+  },
+  {
+   "a": 145.93,
+   "k": "N53"
+  },
+  {
+   "a": 148.01,
+   "k": "N54"
+  },
+  {
+   "a": 150.25,
+   "k": "N55"
+  },
+  {
+   "a": 153.0,
+   "k": "N56"
+  },
+  {
+   "a": 155.57,
+   "k": "N57"
+  }
+ ]
+}
