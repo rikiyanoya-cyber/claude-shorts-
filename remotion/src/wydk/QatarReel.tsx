@@ -11,13 +11,13 @@ export const QA_END = TL.end + .9;
 type Cap = { a: number; b: number; en: string; de: string };
 const CAPS = TL.caps as Cap[];
 const SHOTS = (TL.shots as { a: number; b: number; k: string }[]).map((s, i, arr) => ({ ...s, b: i + 1 < arr.length ? arr[i + 1].a : QA_END }));
-const BOTTOM_KEYS: string[] = ["Q01", "Q02", "Q07", "Q10", "Q13", "Q15", "Q21", "Q25", "Q26", "Q27", "Q28", "Q30", "Q31", "Q36", "Q37", "Q39", "Q40", "Q49", "Q50", "Q51", "Q52", "Q55"];
+const BOTTOM_KEYS: string[] = ["Q01", "Q02", "Q07", "Q11", "Q38", "Q10", "Q13", "Q15", "Q21", "Q25", "Q26", "Q27", "Q28", "Q30", "Q31", "Q36", "Q37", "Q39", "Q40", "Q49", "Q50", "Q51", "Q52", "Q55"];
 // Q06: the poster face sits where the top caption goes and the waiting room fills the bottom: caption above it, no AGE badge there
 // Q29: grandma on her balcony at the top, tiny people in the street below: caption on the building front
 const MID: Record<string, number> = { Q06: 40, Q29: 1130 };
 const NO_BADGE = new Set(["Q06"]);
 // cards drop to the lower third on pictures whose faces reach the top (owner: nothing on faces)
-const LOW = new Set<string>(["Q39", "Q55"]);
+const LOW = new Set<string>(["Q38", "Q55"]);
 const shotAt = (t: number) => (SHOTS.find((s) => s.a <= t && t < s.b) ?? SHOTS[0]).k;
 const cl = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
 
