@@ -48,7 +48,7 @@ def rings(path, key, keep):
     return out
 COUNTRIES = rings(os.path.join(KIT, "ne_50m_admin_0_countries.geojson"), "ADM0_A3", lambda p: p.get("ADM0_A3"))
 # optional crisp vector land for close zooms on small countries (Qatar): the 4096 texture is ~11 px per degree,
-# so past R~3000 it smears; fade to flat land/sea with the 10m coast drawn in ink
+# so past R~3000 it smears; keep its colours but cut the 10m coast in sharp (see sharpen)
 VEC = cfg.get("vector_land")
 if VEC:
     LAND10 = rings(os.path.join(KIT, "ne_10m_admin_1_states_provinces.geojson"), "adm0_a3", lambda p: p.get("adm0_a3") if p.get("adm0_a3") in VEC else None)
