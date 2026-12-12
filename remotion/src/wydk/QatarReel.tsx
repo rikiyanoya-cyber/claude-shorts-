@@ -17,7 +17,7 @@ const BOTTOM_KEYS: string[] = ["Q01", "Q02", "Q07", "Q11", "Q38", "Q10", "Q13", 
 const MID: Record<string, number> = { Q06: 40, Q29: 1130 };
 const NO_BADGE = new Set(["Q06", "Q50"]);
 // cards drop to the lower third on pictures whose faces reach the top (owner: nothing on faces)
-const DROP: Record<string, number> = { Q04: 120, Q06: 300, Q10: 150, Q21: 330, Q36: 200, Q37: 240, Q40: 230, Q44: 160, Q45: 160, Q49: 80, Q50: 330, Q51: 160, Q52: 160 };
+const DROP: Record<string, number> = { Q04: 120, Q06: 300, Q10: 150, Q21: 330, Q36: 200, Q37: 240, Q40: 230, Q44: 160, Q45: 160, Q47: 160, Q49: 80, Q50: 330, Q51: 160, Q52: 160 };
 const LOW = new Set<string>(["Q36", "Q38", "Q40", "Q55"]);
 const shotAt = (t: number) => (SHOTS.find((s) => s.a <= t && t < s.b) ?? SHOTS[0]).k;
 const cl = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
