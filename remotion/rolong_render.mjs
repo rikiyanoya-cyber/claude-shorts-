@@ -13,3 +13,5 @@ if (args[0] === "--stills") { fs.mkdirSync(args[1], { recursive: true });
   for (const f of args.slice(2).map(Number)) await renderStill({ serveUrl, composition, frame: f, output: path.join(args[1], `${f}.jpg`), imageFormat: "jpeg", jpegQuality: 85, browserExecutable, chromiumOptions });
 } else await renderMedia({ serveUrl, composition, codec: "h264", crf: 18, outputLocation: args[0], browserExecutable, chromiumOptions, concurrency, muted: true });
 console.log("done");
+// each bundle is a ~1.7 GB copy of public/ in /tmp; leftovers filled the disk
+fs.rmSync(serveUrl, { recursive: true, force: true });

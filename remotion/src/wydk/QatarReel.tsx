@@ -40,13 +40,11 @@ const Pic: React.FC<{ k: string; u: number; d: number; i: number }> = ({ k, u, d
   else { const e = ease(Math.min(1, u / d)), a = Math.min(.09, .03 + .014 * d); z = i % 2 ? 1.02 + a * (1 - e) : 1.02 + a * e; }
   const dy = DROP[k] ?? 0;
   const src = VIDS[k] ? staticFile(`qatar/v${k}/f${String(Math.min(Math.round(VIDS[k] * FPS), Math.floor(u * FPS) + 1)).padStart(4, "0")}.jpg`) : staticFile(`qatar/${k}.jpg`);
-  const tf = VIDS[k] ? "none" : `scale(${z})`;
-  // DROP: pictures whose faces reach the top are lowered so the fixed top caption stays off faces; a blurred copy fills the gap
+  // DROP: pictures whose faces reach the fixed top caption are zoomed from the top edge, which pushes the faces down with no gap
+  const zd = Math.min(1.45, 1 + dy / 520), zz = (VIDS[k] ? 1 : z) * zd;
+  const tf = zz === 1 ? "none" : `scale(${zz})`;
   return <AbsoluteFill style={{ overflow: "hidden" }}>
-    {dy > 0 && <Img src={src} style={{ position: "absolute", width: W, height: H, objectFit: "cover", transform: "scale(1.15)", filter: "blur(28px) brightness(.8)" }} />}
-    <div style={{ position: "absolute", left: 0, top: dy, width: W, height: H, overflow: "hidden", boxShadow: dy > 0 ? "0 -18px 40px rgba(19,27,26,.45)" : undefined }}>
-      <Img src={src} style={{ width: W, height: H, objectFit: "cover", transform: tf, transformOrigin: `${fx * 100}% ${fy * 100}%` }} />
-    </div>
+    <Img src={src} style={{ width: W, height: H, objectFit: "cover", transform: tf, transformOrigin: dy > 0 ? `${fx * 100}% 0%` : `${fx * 100}% ${fy * 100}%` }} />
   </AbsoluteFill>;
 };
 
