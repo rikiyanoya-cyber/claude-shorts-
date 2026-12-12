@@ -15,9 +15,9 @@ const BOTTOM_KEYS: string[] = ["Q01", "Q02", "Q07", "Q11", "Q38", "Q10", "Q13", 
 // Q06: the poster face sits where the top caption goes and the waiting room fills the bottom: caption above it, no AGE badge there
 // Q29: grandma on her balcony at the top, tiny people in the street below: caption on the building front
 const MID: Record<string, number> = { Q06: 40, Q29: 1130 };
-const NO_BADGE = new Set(["Q06"]);
+const NO_BADGE = new Set(["Q06", "Q50"]);
 // cards drop to the lower third on pictures whose faces reach the top (owner: nothing on faces)
-const LOW = new Set<string>(["Q38", "Q55"]);
+const LOW = new Set<string>(["Q36", "Q38", "Q40", "Q55"]);
 const shotAt = (t: number) => (SHOTS.find((s) => s.a <= t && t < s.b) ?? SHOTS[0]).k;
 const cl = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
 
@@ -55,9 +55,9 @@ const Card: React.FC<{ k: number; d: number; children: React.ReactNode; y: numbe
 };
 type CardDef = { a: number; b: number; h: number; y?: number; body: (k: number) => React.ReactNode };
 const CARDS: CardDef[] = [
-  ...(TL.cards as { a: number; b: number; kind: string; title: string; l1: string; l2: string; c: string; s: number; l2at: number }[]).map((c): CardDef => {
+  ...(TL.cards as { a: number; b: number; kind: string; title: string; l1: string; l2: string; c: string; s: number; l2at: number; y?: number }[]).map((c): CardDef => {
     const col = ({ AMBER, BRICK, SAGE } as Record<string, string>)[c.c] ?? AMBER;
-    return { a: c.a, b: c.b, h: 0, body: (k) => <>
+    return { a: c.a, b: c.b, h: 0, y: c.y, body: (k) => <>
       <Lab s={58}>{c.title}</Lab>
       {c.kind === "roll" ? <Roll k={k} to={Number(c.l1)} d={.9} s={c.s} c={col} suf={c.l2} /> : <Big s={c.s} c={col}>{c.l1}</Big>}
       {c.kind === "b2" && c.l2 && <div style={{ opacity: Math.min(1, (k - c.l2at) / .1), transform: `scale(${k < c.l2at ? 0 : back((k - c.l2at) / .3)})` }}><Big s={c.s} c={col}>{c.l2}</Big></div>}
@@ -114,12 +114,13 @@ export const QatarReel: React.FC = () => {
   // owner: captions never on a face. Every Greece picture keeps faces in the middle band, so the caption sits at the top under the
   // AGE badge; when a card is up (the army pay) it drops to the bottom; BOTTOM lists pictures whose faces reach up high.
   const BOTTOM = new Set<string>(BOTTOM_KEYS);
-  const capY = graphic ? 1330 : MID[s.k] ?? (card || BOTTOM.has(s.k) ? 1660 : cy + 20);
+  // a card with its own spot (under the top caption) leaves the caption at the top
+  const capY = graphic ? 1330 : MID[s.k] ?? ((card && card.y === undefined) || BOTTOM.has(s.k) ? 1660 : cy + 20);
   const noCap = false;
   return <AbsoluteFill style={{ background: INK }}>
     {body}
     {!graphic && <AbsoluteFill style={{ background: "linear-gradient(rgba(19,27,26,.35), rgba(19,27,26,0) 32%)" }} />}
-    {!graphic && (card || BOTTOM.has(s.k)) && <AbsoluteFill style={{ background: "linear-gradient(rgba(19,27,26,0) 72%, rgba(19,27,26,.4))" }} />}
+    {!graphic && ((card && card.y === undefined) || BOTTOM.has(s.k)) && <AbsoluteFill style={{ background: "linear-gradient(rgba(19,27,26,0) 72%, rgba(19,27,26,.4))" }} />}
     {CARDS.map((c, j) => <Card key={j} k={t - c.a} d={c.b - c.a} y={c.y ?? (LOW.has(shotAt(c.a + .02)) ? 1250 : cy)}>{c.body(t - c.a)}</Card>)}
     {!NO_BADGE.has(s.k) && <AgeBadge t={t} />}
     {t < TL.endcard - .05 && !noCap && <Caption t={t} y={capY} />}
