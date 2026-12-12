@@ -115,12 +115,12 @@ export const QatarReel: React.FC = () => {
   // AGE badge; when a card is up (the army pay) it drops to the bottom; BOTTOM lists pictures whose faces reach up high.
   const BOTTOM = new Set<string>(BOTTOM_KEYS);
   // a card with its own spot (under the top caption) leaves the caption at the top
-  const capY = graphic ? 1330 : MID[s.k] ?? ((card && card.y === undefined) || BOTTOM.has(s.k) ? 1660 : cy + 20);
+  const capY = 1660;   // one fixed spot for every caption: jumping between top and bottom was hard to read
   const noCap = false;
   return <AbsoluteFill style={{ background: INK }}>
     {body}
     {!graphic && <AbsoluteFill style={{ background: "linear-gradient(rgba(19,27,26,.35), rgba(19,27,26,0) 32%)" }} />}
-    {!graphic && ((card && card.y === undefined) || BOTTOM.has(s.k)) && <AbsoluteFill style={{ background: "linear-gradient(rgba(19,27,26,0) 72%, rgba(19,27,26,.4))" }} />}
+    {<AbsoluteFill style={{ background: "linear-gradient(rgba(19,27,26,0) 72%, rgba(19,27,26,.4))" }} />}
     {CARDS.map((c, j) => <Card key={j} k={t - c.a} d={c.b - c.a} y={c.y ?? (LOW.has(shotAt(c.a + .02)) ? 1250 : cy)}>{c.body(t - c.a)}</Card>)}
     {!NO_BADGE.has(s.k) && <AgeBadge t={t} />}
     {t < TL.endcard - .05 && !noCap && <Caption t={t} y={capY} />}
