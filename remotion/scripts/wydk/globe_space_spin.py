@@ -47,6 +47,16 @@ def rings(path, key, keep):
             out.append((k, np.radians(np.array(poly[0], np.float64))))
     return out
 COUNTRIES = rings(os.path.join(KIT, "ne_50m_admin_0_countries.geojson"), "ADM0_A3", lambda p: p.get("ADM0_A3"))
+# optional crisp vector land for close zooms on small countries (Qatar): the 4096 texture is ~11 px per degree,
+# so past R~3000 it smears; fade to flat land/sea with the 10m coast drawn in ink
+VEC = cfg.get("vector_land")
+if VEC:
+    LAND10 = rings(os.path.join(KIT, "ne_10m_admin_1_states_provinces.geojson"), "adm0_a3", lambda p: p.get("adm0_a3") if p.get("adm0_a3") in VEC else None)
+    def _mean(lo0, lo1, la0, la1):
+        u0, u1 = int((lo0 + 180) / 360 * TW), int((lo1 + 180) / 360 * TW); v0, v1 = int((90 - la1) / 180 * TH), int((90 - la0) / 180 * TH)
+        return tuple(int(c) for c in TEX[v0:v1, u0:u1].reshape(-1, 3).mean(0))
+    LANDC = tuple(cfg.get("land_rgb") or _mean(*cfg["land_box"])); SEAC = tuple(cfg.get("sea_rgb") or _mean(*cfg["sea_box"]))
+    print("vector land", len(LAND10), LANDC, SEAC)
 REG = cfg["regions"]; state2reg = {s: r for r, ss in REG.items() for s in ss}
 STATES_R = rings(STATES, "postal", lambda p: state2reg.get(p.get("postal")) if p.get("adm0_a3") == cfg["iso"] else None)
 
@@ -75,13 +85,26 @@ def frame(lon0, lat0, R, CX, CY, hi_country, regions, region_alpha):
         lo, la = ring[:, 0], ring[:, 1]; vis = sp * np.sin(la) + cp * np.cos(la) * np.cos(lo - l0)
         px = CX + R * np.cos(la) * np.sin(lo - l0); py = CY - R * (cp * np.sin(la) - sp * np.cos(la) * np.cos(lo - l0))
         return list(zip(px.tolist(), py.tolist())), (vis > 0).mean()
+    vb = min(1, max(0, (R - 2500) / 6500)) if VEC else 0
+    if vb > 0:
+        SS = 2; mk = Image.new("L", (W * SS, H * SS), 0); dm = ImageDraw.Draw(mk)
+        for code, ring in LAND10:
+            xy, ok = proj(ring)
+            if ok < .9: continue
+            px = np.array(xy) * SS
+            if px[:, 0].max() < -50 or px[:, 0].min() > W * SS + 50 or px[:, 1].max() < -50 or px[:, 1].min() > H * SS + 50: continue
+            dm.polygon([tuple(q) for q in px.tolist()], fill=255)
+        edge = Image.fromarray(np.asarray(mk.filter(ImageFilter.MaxFilter(7))).astype(np.int16) - np.asarray(mk.filter(ImageFilter.MinFilter(3))) > 0)
+        vec = Image.new("RGB", (W * SS, H * SS), SEAC); vec.paste(Image.new("RGB", vec.size, LANDC), (0, 0), mk)
+        vec.paste(Image.new("RGB", vec.size, INK), (0, 0), edge.convert("L"))
+        vec = vec.resize((W, H), Image.LANCZOS).convert("RGBA"); vec.putalpha(int(255 * vb)); img.alpha_composite(vec)
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
     for code, ring in COUNTRIES:
         xy, ok = proj(ring)
         if ok < .9: continue
         if code == cfg["iso"] and hi_country > 0 and region_alpha < 1:
             dl.polygon(xy, fill=(214, 72, 52, int(175 * hi_country * (1 - region_alpha))), outline=INK + (int(255 * hi_country),), width=4)
-        else: dl.line(xy + [xy[0]], fill=CREAM + (60,), width=1)
+        elif vb < .5: dl.line(xy + [xy[0]], fill=CREAM + (60,), width=1)
     if regions and region_alpha > 0:
         for name, ring in STATES_R:
             xy, ok = proj(ring)
