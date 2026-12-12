@@ -31,7 +31,7 @@ import { IndiaTour, INDIA_END } from "./wydk/IndiaTour";
 import { HungaryTour, HUNGARY_END } from "./wydk/HungaryTour";
 import { RomaniaTour, ROMANIA_END } from "./wydk/RomaniaTour";
 import { RussiaTour, RUSSIA_END } from "./wydk/RussiaTour";
-import { BrazilTour, BRAZIL_END } from "./wydk/BrazilTour";
+import { BrazilTour, BrazilTourCover, BRAZIL_END } from "./wydk/BrazilTour";
 import { Roudoku1, RD1_END } from "./wydk/Roudoku1";
 import { Fam1Episode, FAM1_SAMPLE_END, FAM1_FRAMES } from "./companies/Fam1Episode";
 
@@ -103,6 +103,7 @@ export const Root: React.FC = () => {
       <Composition id="RomaniaTour" component={RomaniaTour} width={1080} height={1920} fps={30} durationInFrames={Math.round(ROMANIA_END * 30)} />
       <Composition id="RussiaTour" component={RussiaTour} width={1080} height={1920} fps={30} durationInFrames={Math.round(RUSSIA_END * 30)} />
       <Composition id="BrazilTour" component={BrazilTour} width={1080} height={1920} fps={30} durationInFrames={Math.round(BRAZIL_END * 30)} />
+      <Composition id="BrazilTourCover" component={BrazilTourCover} width={1080} height={1920} fps={30} durationInFrames={1} />
       <Composition id="GreeceReel" component={GreeceReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(GR_END * 30)} />
       <Composition id="SwissReel" component={SwissReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(SW_END * 30)} />
       <Composition id="TokyoReel" component={TokyoReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(TK_END * 30)} />

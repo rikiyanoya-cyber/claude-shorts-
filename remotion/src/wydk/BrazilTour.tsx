@@ -48,8 +48,9 @@ const hu = (txt: string, ink = false) => txt.split(/([Őő])/).map((p, k) => {
   return <span key={k} style={{ position: "relative", display: "inline-block" }}>{up ? "O" : "o"}{acc(-.17)}{acc(.06)}</span>;
 });
 
-export const BrazilTour: React.FC = () => {
-  const t = useCurrentFrame() / FPS + CUT;   // song time
+// cover: the flag-painted country, closer in, no text (the series' song-cover background)
+export const BrazilTour: React.FC<{ cover?: boolean }> = ({ cover = false }) => {
+  const t = cover ? SUNG[0] - 1.2 : useCurrentFrame() / FPS + CUT;   // song time
   const [h] = useState(() => delayRender("assets"));
   React.useEffect(() => {
     Promise.all([new FontFace("LG", `url(${staticFile("usa/LuckiestGuy.woff2")})`).load().then((f) => document.fonts.add(f)),
@@ -66,9 +67,9 @@ export const BrazilTour: React.FC = () => {
   const drift = (k: number) => k < 0 ? 0 : (S[ORDER[k]].anchor[0] - VIEW.x) * .05;
   let dx = drift(cur); if (cur >= 1) dx = lerp(drift(cur - 1), drift(cur), ease(cl01((t - POP[cur]) / .8)));
   const dxEnd = ease(cl01((t - END_T) / .8));
-  const cam: Cam = { x: VIEW.x + dx * (1 - dxEnd), y: VIEW.y, z: VIEW.z * (t < SUNG[0] ? lerp(.94, 1, ease(cl01((t - CUT) / (SUNG[0] - CUT)))) : 1 + .012 * Math.sin(t * .5)) };
+  const cam: Cam = { x: VIEW.x + dx * (1 - dxEnd), y: VIEW.y, z: (cover ? 1.12 : 1) * VIEW.z * (t < SUNG[0] ? lerp(.94, 1, ease(cl01((t - CUT) / (SUNG[0] - CUT)))) : 1 + .012 * Math.sin(t * .5)) };
   const inv = 1 / cam.z;
-  const tf = `translate(${FOCUS[0]},${FOCUS[1]}) scale(${cam.z}) translate(${-cam.x},${-cam.y})`;
+  const tf = `translate(${FOCUS[0]},${cover ? 930 : FOCUS[1]}) scale(${cam.z}) translate(${-cam.x},${-cam.y})`;
 
   // a popped state: lifted, enlarged around its centre (small states more), satellite inside, tint, glowing rim
   const popOf = (k: number) => {
@@ -134,8 +135,8 @@ export const BrazilTour: React.FC = () => {
     </svg>
     <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 420, background: "linear-gradient(rgba(2,5,26,.85), rgba(2,5,26,0))" }} />
     {/* legibility band behind the text */}
-    <div style={{ position: "absolute", left: 0, right: 0, top: 1180, height: 740, background: "linear-gradient(rgba(4,10,24,0), rgba(4,10,24,.55) 35%, rgba(4,10,24,.7))" }} />
-    {intro > 0 && <div style={{ position: "absolute", left: 0, right: 0, top: 1330, textAlign: "center", transform: `scale(${back(intro)})`, opacity: intro }}>
+    {!cover && <div style={{ position: "absolute", left: 0, right: 0, top: 1180, height: 740, background: "linear-gradient(rgba(4,10,24,0), rgba(4,10,24,.55) 35%, rgba(4,10,24,.7))" }} />}
+    {!cover && intro > 0 && <div style={{ position: "absolute", left: 0, right: 0, top: 1330, textAlign: "center", transform: `scale(${back(intro)})`, opacity: intro }}>
       {label("BRAZIL", 150, "#fff")}<div style={{ fontFamily: "PH", fontSize: 62, color: "#fff", marginTop: 8, textShadow: "0 3px 10px rgba(0,0,0,.8)" }}>26 states + the Federal District, one song</div></div>}
     {id && t < END_T && <div style={{ position: "absolute", left: 0, right: 0, top: 1350, textAlign: "center", transform: `scale(${nameIn})` }}>
       {label(hu(S[id].name.toUpperCase(), true), Math.min(140, 1450 / Math.max(6, S[id].name.length)), pal(id))}
@@ -148,3 +149,5 @@ export const BrazilTour: React.FC = () => {
     </div>}
   </AbsoluteFill>;
 };
+
+export const BrazilTourCover: React.FC = () => <BrazilTour cover />;
