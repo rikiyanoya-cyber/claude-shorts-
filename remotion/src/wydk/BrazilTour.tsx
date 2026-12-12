@@ -69,7 +69,7 @@ export const BrazilTour: React.FC<{ cover?: boolean }> = ({ cover = false }) => 
   const dxEnd = ease(cl01((t - END_T) / .8));
   const cam: Cam = { x: VIEW.x + dx * (1 - dxEnd), y: VIEW.y, z: (cover ? 1.12 : 1) * VIEW.z * (t < SUNG[0] ? lerp(.94, 1, ease(cl01((t - CUT) / (SUNG[0] - CUT)))) : 1 + .012 * Math.sin(t * .5)) };
   const inv = 1 / cam.z;
-  const tf = `translate(${FOCUS[0]},${cover ? 930 : FOCUS[1]}) scale(${cam.z}) translate(${-cam.x},${-cam.y})`;
+  const tf = `translate(${cover ? 500 : FOCUS[0]},${cover ? 720 : FOCUS[1]}) scale(${cam.z}) translate(${-cam.x},${-cam.y})`;
 
   // a popped state: lifted, enlarged around its centre (small states more), satellite inside, tint, glowing rim
   const popOf = (k: number) => {
