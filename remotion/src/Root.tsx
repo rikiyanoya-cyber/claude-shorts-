@@ -25,11 +25,13 @@ import { GreeceReel, GR_END } from "./wydk/GreeceReel";
 import { IndonesiaMapTest, MAP_LEN } from "./wydk/IndonesiaMap";
 import { IndonesiaReel, ID_END } from "./wydk/IndonesiaReel";
 import { ItalyReel, IT_END } from "./wydk/ItalyReel";
+import { KoreaReel, KR_END } from "./wydk/KoreaReel";
 import { UsaTour, USA_END } from "./wydk/UsaTour";
 import { IndiaTour, INDIA_END } from "./wydk/IndiaTour";
 import { HungaryTour, HUNGARY_END } from "./wydk/HungaryTour";
 import { RomaniaTour, ROMANIA_END } from "./wydk/RomaniaTour";
 import { RussiaTour, RUSSIA_END } from "./wydk/RussiaTour";
+import { BrazilTour, BRAZIL_END } from "./wydk/BrazilTour";
 import { Roudoku1, RD1_END } from "./wydk/Roudoku1";
 import { Fam1Episode, FAM1_SAMPLE_END, FAM1_FRAMES } from "./companies/Fam1Episode";
 
@@ -93,12 +95,14 @@ export const Root: React.FC = () => {
       <Composition id="EgyptReel" component={EgyptReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(EG_END * 30)} />
       <Composition id="IndonesiaReel" component={IndonesiaReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(ID_END * 30)} />
       <Composition id="ItalyReel" component={ItalyReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(IT_END * 30)} />
+      <Composition id="KoreaReel" component={KoreaReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(KR_END * 30)} />
       <Composition id="IndonesiaMapTest" component={IndonesiaMapTest} width={1080} height={1920} fps={30} durationInFrames={Math.round(MAP_LEN * 30)} />
       <Composition id="UsaTour" component={UsaTour} width={1080} height={1920} fps={30} durationInFrames={Math.round(USA_END * 30)} />
       <Composition id="IndiaTour" component={IndiaTour} width={1080} height={1920} fps={30} durationInFrames={Math.round(INDIA_END * 30)} />
       <Composition id="HungaryTour" component={HungaryTour} width={1080} height={1920} fps={30} durationInFrames={Math.round(HUNGARY_END * 30)} />
       <Composition id="RomaniaTour" component={RomaniaTour} width={1080} height={1920} fps={30} durationInFrames={Math.round(ROMANIA_END * 30)} />
       <Composition id="RussiaTour" component={RussiaTour} width={1080} height={1920} fps={30} durationInFrames={Math.round(RUSSIA_END * 30)} />
+      <Composition id="BrazilTour" component={BrazilTour} width={1080} height={1920} fps={30} durationInFrames={Math.round(BRAZIL_END * 30)} />
       <Composition id="GreeceReel" component={GreeceReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(GR_END * 30)} />
       <Composition id="SwissReel" component={SwissReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(SW_END * 30)} />
       <Composition id="TokyoReel" component={TokyoReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(TK_END * 30)} />

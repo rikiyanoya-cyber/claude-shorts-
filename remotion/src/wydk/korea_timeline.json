@@ -1,0 +1,729 @@
+{
+ "end": 135.93,
+ "ages": [
+  [
+   5.75,
+   0
+  ],
+  [
+   23.62,
+   7
+  ],
+  [
+   41.82,
+   17
+  ],
+  [
+   53.7,
+   18
+  ],
+  [
+   94.3,
+   34
+  ],
+  [
+   108.94,
+   35
+  ],
+  [
+   118.54,
+   53
+  ]
+ ],
+ "age_end": 130.49,
+ "endcard": 132.23,
+ "vids": {
+  "K01": 3.5,
+  "K16": 2.4,
+  "K18": 2.1,
+  "K35": 3.3,
+  "K53": 5.0
+ },
+ "money": [
+  30.7,
+  81.36,
+  100.62
+ ],
+ "cards": [
+  {
+   "a": 18.92,
+   "b": 23.52,
+   "kind": "c2",
+   "title": "\"BAP\" LITERALLY MEANS",
+   "l1": "COOKED RICE",
+   "l2": "",
+   "c": "AMBER",
+   "s": 110,
+   "l2at": 0
+  },
+  {
+   "a": 34.16,
+   "b": 37.17,
+   "kind": "c2",
+   "title": "THE NEW YEAR SOUP IS",
+   "l1": "TTEOKGUK",
+   "l2": "",
+   "c": "BRICK",
+   "s": 130,
+   "l2at": 0
+  },
+  {
+   "a": 37.24,
+   "b": 39.92,
+   "kind": "c2",
+   "title": "THE NEW AGE LAW",
+   "l1": "JUNE 2023",
+   "l2": "",
+   "c": "SAGE",
+   "s": 130,
+   "l2at": 0
+  },
+  {
+   "a": 55.86,
+   "b": 58.02,
+   "kind": "c2",
+   "title": "THE EXAM IS CALLED",
+   "l1": "SUNEUNG",
+   "l2": "",
+   "c": "AMBER",
+   "s": 140,
+   "l2at": 0
+  },
+  {
+   "a": 100.3,
+   "b": 102.84,
+   "kind": "c2",
+   "title": "THIS DEPOSIT IS CALLED",
+   "l1": "JEONSE",
+   "l2": "",
+   "c": "BRICK",
+   "s": 150,
+   "l2at": 0
+  }
+ ],
+ "caps": [
+  {
+   "a": 0.14,
+   "b": 1.78,
+   "en": "Where will you be born today?",
+   "de": "오늘 당신은 어디서 태어날까요?"
+  },
+  {
+   "a": 1.8,
+   "b": 3.58,
+   "en": "Let's spin the wheel...",
+   "de": "룰렛을 돌려 볼까요..."
+  },
+  {
+   "a": 3.72,
+   "b": 4.94,
+   "en": "South Korea.",
+   "de": "대한민국."
+  },
+  {
+   "a": 4.96,
+   "b": 5.78,
+   "en": "Seoul.",
+   "de": "서울."
+  },
+  {
+   "a": 5.8,
+   "b": 9.28,
+   "en": "You're born in Nowon, in a giant apartment complex.",
+   "de": "당신은 노원의 거대한 아파트 단지에서 태어납니다."
+  },
+  {
+   "a": 9.3,
+   "b": 13.46,
+   "en": "Dozens of identical towers, each with a huge number on the side.",
+   "de": "똑같은 동이 수십 개, 벽마다 커다란 동 번호."
+  },
+  {
+   "a": 13.48,
+   "b": 16.78,
+   "en": "Your mom says the same thing to you every single day.",
+   "de": "엄마는 매일 똑같은 말을 해요."
+  },
+  {
+   "a": 16.8,
+   "b": 18.08,
+   "en": "“Bap meogeosseo?”",
+   "de": "“밥 먹었어?”",
+   "who": "MOM"
+  },
+  {
+   "a": 18.1,
+   "b": 19.68,
+   "en": "It means \"Did you eat?\"",
+   "de": "뜻은 \"밥 먹었어?\""
+  },
+  {
+   "a": 19.7,
+   "b": 23.5,
+   "en": "It also means \"hello,\" \"I love you,\" and \"are you okay?\"",
+   "de": "\"안녕\", \"사랑해\", \"괜찮아?\"라는 뜻이기도 해요."
+  },
+  {
+   "a": 23.62,
+   "b": 24.5,
+   "en": "Seven.",
+   "de": "일곱 살."
+  },
+  {
+   "a": 24.52,
+   "b": 28.56,
+   "en": "After school, a yellow bus picks you up and takes you to your second school:",
+   "de": "방과 후, 노란 버스가 당신을 두 번째 학교로 데려가요:"
+  },
+  {
+   "a": 28.58,
+   "b": 29.44,
+   "en": "hagwon.",
+   "de": "학원."
+  },
+  {
+   "a": 29.46,
+   "b": 33.22,
+   "en": "In Seoul, that's about eight hundred thousand won a month.",
+   "de": "서울에서는 한 달에 약 80만 원."
+  },
+  {
+   "a": 33.24,
+   "b": 34.14,
+   "en": "New Year.",
+   "de": "설날."
+  },
+  {
+   "a": 34.16,
+   "b": 37.22,
+   "en": "You eat rice cake soup, and you're one year older.",
+   "de": "떡국을 먹으면 한 살 더 먹어요."
+  },
+  {
+   "a": 37.24,
+   "b": 39.96,
+   "en": "Then the law makes everyone a year or two younger.",
+   "de": "그런데 법이 모두를 한두 살 어리게 만들어요."
+  },
+  {
+   "a": 39.98,
+   "b": 41.8,
+   "en": "Best gift ever.",
+   "de": "최고의 선물."
+  },
+  {
+   "a": 41.82,
+   "b": 42.92,
+   "en": "Seventeen.",
+   "de": "열일곱 살."
+  },
+  {
+   "a": 42.94,
+   "b": 44.7,
+   "en": "You come home at ten at night.",
+   "de": "밤 10시에 집에 와요."
+  },
+  {
+   "a": 44.72,
+   "b": 45.82,
+   "en": "Not because you're done.",
+   "de": "다 끝나서가 아니라,"
+  },
+  {
+   "a": 45.84,
+   "b": 48.16,
+   "en": "Because the city makes the hagwons close.",
+   "de": "시가 학원 문을 닫게 하니까요."
+  },
+  {
+   "a": 48.18,
+   "b": 49.6,
+   "en": "Koreans have a saying:",
+   "de": "한국에는 이런 말이 있어요:"
+  },
+  {
+   "a": 49.62,
+   "b": 51.56,
+   "en": "sleep four hours, you pass.",
+   "de": "4시간 자면 합격,"
+  },
+  {
+   "a": 51.58,
+   "b": 53.68,
+   "en": "Sleep five, you fail.",
+   "de": "5시간 자면 불합격."
+  },
+  {
+   "a": 53.7,
+   "b": 54.68,
+   "en": "Eighteen.",
+   "de": "열여덟 살."
+  },
+  {
+   "a": 54.7,
+   "b": 55.84,
+   "en": "Exam day.",
+   "de": "수능 날."
+  },
+  {
+   "a": 55.86,
+   "b": 58.08,
+   "en": "Police drive late students to the gate.",
+   "de": "경찰이 늦은 수험생을 교문까지 태워 줘요."
+  },
+  {
+   "a": 58.1,
+   "b": 61.66,
+   "en": "And during the English listening test, planes stop flying.",
+   "de": "영어 듣기 평가 동안에는 비행기가 멈춰요."
+  },
+  {
+   "a": 61.68,
+   "b": 65.2,
+   "en": "For thirty-five minutes, the whole sky waits for you.",
+   "de": "35분 동안 온 하늘이 당신을 기다려요."
+  },
+  {
+   "a": 65.22,
+   "b": 66.24,
+   "en": "No pressure.",
+   "de": "부담 없이."
+  },
+  {
+   "a": 66.26,
+   "b": 67.26,
+   "en": "You walk out.",
+   "de": "시험장을 나와요."
+  },
+  {
+   "a": 67.28,
+   "b": 70.95,
+   "en": "Your mom hugs you and asks the only question that matters.",
+   "de": "엄마가 안아 주며 제일 중요한 걸 물어요."
+  },
+  {
+   "a": 70.97,
+   "b": 72.29,
+   "en": "“Bap meogeosseo?”",
+   "de": "“밥 먹었어?”",
+   "who": "MOM"
+  },
+  {
+   "a": 72.38,
+   "b": 73.58,
+   "en": "University.",
+   "de": "대학교."
+  },
+  {
+   "a": 73.6,
+   "b": 75.74,
+   "en": "Everyone asks what year you were born.",
+   "de": "다들 몇 년생인지 물어요."
+  },
+  {
+   "a": 75.76,
+   "b": 77.7,
+   "en": "It decides who pours the drinks.",
+   "de": "그걸로 누가 술을 따를지 정해져요."
+  },
+  {
+   "a": 77.72,
+   "b": 79.2,
+   "en": "Then the army.",
+   "de": "그리고 군대."
+  },
+  {
+   "a": 79.22,
+   "b": 80.44,
+   "en": "Eighteen months.",
+   "de": "18개월."
+  },
+  {
+   "a": 80.46,
+   "b": 83.62,
+   "en": "A sergeant makes one and a half million won a month.",
+   "de": "병장 월급은 약 150만 원."
+  },
+  {
+   "a": 83.64,
+   "b": 84.9,
+   "en": "You shovel snow.",
+   "de": "눈을 치워요."
+  },
+  {
+   "a": 84.92,
+   "b": 88.16,
+   "en": "Soldiers call it white trash falling from the sky.",
+   "de": "군인들은 그걸 하늘에서 내리는 하얀 쓰레기라고 불러요."
+  },
+  {
+   "a": 88.18,
+   "b": 89.14,
+   "en": "You get out.",
+   "de": "전역!"
+  },
+  {
+   "a": 89.16,
+   "b": 90.58,
+   "en": "The army doesn't.",
+   "de": "하지만 군대는 끝나지 않아요."
+  },
+  {
+   "a": 90.6,
+   "b": 94.28,
+   "en": "Reserve training, every year, for eight more years.",
+   "de": "예비군 훈련, 매년, 8년 더."
+  },
+  {
+   "a": 94.3,
+   "b": 95.4,
+   "en": "Thirty-four.",
+   "de": "서른네 살."
+  },
+  {
+   "a": 95.42,
+   "b": 96.52,
+   "en": "You get married.",
+   "de": "결혼해요."
+  },
+  {
+   "a": 96.54,
+   "b": 98.34,
+   "en": "In Seoul, you don't pay rent.",
+   "de": "서울에서는 월세를 안 내요."
+  },
+  {
+   "a": 98.36,
+   "b": 100.28,
+   "en": "You hand the landlord a deposit.",
+   "de": "집주인에게 보증금을 맡겨요."
+  },
+  {
+   "a": 100.3,
+   "b": 102.86,
+   "en": "About six hundred fifty million won.",
+   "de": "약 6억 5천만 원."
+  },
+  {
+   "a": 102.88,
+   "b": 105.46,
+   "en": "Eleven years of a typical family's income.",
+   "de": "평범한 가정 소득의 11년치."
+  },
+  {
+   "a": 105.48,
+   "b": 106.84,
+   "en": "Rent: free.",
+   "de": "월세: 공짜."
+  },
+  {
+   "a": 106.86,
+   "b": 108.92,
+   "en": "Everything else: forever.",
+   "de": "나머지는: 평생."
+  },
+  {
+   "a": 108.94,
+   "b": 110.06,
+   "en": "Thirty-five.",
+   "de": "서른다섯 살."
+  },
+  {
+   "a": 110.08,
+   "b": 111.08,
+   "en": "A son.",
+   "de": "아들."
+  },
+  {
+   "a": 111.1,
+   "b": 115.04,
+   "en": "In Seoul, the average is zero point six three kids per woman.",
+   "de": "서울의 출산율은 여성 1명당 0.63명."
+  },
+  {
+   "a": 115.06,
+   "b": 117.3,
+   "en": "You have one whole baby.",
+   "de": "당신은 아기를 무려 한 명이나 낳아요."
+  },
+  {
+   "a": 117.32,
+   "b": 118.52,
+   "en": "Overachiever.",
+   "de": "우등생."
+  },
+  {
+   "a": 118.54,
+   "b": 119.7,
+   "en": "Fifty-three.",
+   "de": "쉰세 살."
+  },
+  {
+   "a": 119.72,
+   "b": 121.18,
+   "en": "His exam day.",
+   "de": "아들의 수능 날."
+  },
+  {
+   "a": 121.2,
+   "b": 122.78,
+   "en": "The planes stop again.",
+   "de": "비행기가 또 멈춰요."
+  },
+  {
+   "a": 122.8,
+   "b": 125.8,
+   "en": "You wait outside the gate in the cold all day.",
+   "de": "추위 속에서 하루 종일 교문 밖에서 기다려요."
+  },
+  {
+   "a": 125.82,
+   "b": 128.78,
+   "en": "When he walks out, you hear yourself say it.",
+   "de": "아들이 나오자, 당신도 모르게 그 말이 나와요."
+  },
+  {
+   "a": 128.84,
+   "b": 130.19,
+   "en": "“Bap meogeosseo?”",
+   "de": "“밥 먹었어?”",
+   "who": "YOU"
+  },
+  {
+   "a": 130.49,
+   "b": 132.21,
+   "en": "That was your life in Seoul.",
+   "de": "이것이 서울에서의 당신의 인생이었습니다."
+  },
+  {
+   "a": 132.23,
+   "b": 133.35,
+   "en": "Which country next?",
+   "de": "다음은 어느 나라?"
+  },
+  {
+   "a": 133.37,
+   "b": 135.93,
+   "en": "Tell us in the comments.",
+   "de": "댓글로 알려 주세요."
+  }
+ ],
+ "shots": [
+  {
+   "a": 0.0,
+   "k": "G0"
+  },
+  {
+   "a": 5.75,
+   "k": "K01"
+  },
+  {
+   "a": 9.3,
+   "k": "K02"
+  },
+  {
+   "a": 13.48,
+   "k": "K03"
+  },
+  {
+   "a": 16.65,
+   "k": "K04"
+  },
+  {
+   "a": 18.1,
+   "k": "K05"
+  },
+  {
+   "a": 23.62,
+   "k": "K06"
+  },
+  {
+   "a": 25.34,
+   "k": "K07"
+  },
+  {
+   "a": 28.58,
+   "k": "K08"
+  },
+  {
+   "a": 29.46,
+   "k": "K09"
+  },
+  {
+   "a": 33.24,
+   "k": "K10"
+  },
+  {
+   "a": 35.52,
+   "k": "K11"
+  },
+  {
+   "a": 37.24,
+   "k": "K12"
+  },
+  {
+   "a": 39.98,
+   "k": "K13"
+  },
+  {
+   "a": 41.82,
+   "k": "K14"
+  },
+  {
+   "a": 44.72,
+   "k": "K15"
+  },
+  {
+   "a": 45.84,
+   "k": "K16"
+  },
+  {
+   "a": 48.18,
+   "k": "K17"
+  },
+  {
+   "a": 51.58,
+   "k": "K18"
+  },
+  {
+   "a": 53.7,
+   "k": "K19"
+  },
+  {
+   "a": 55.86,
+   "k": "K20"
+  },
+  {
+   "a": 58.1,
+   "k": "K21"
+  },
+  {
+   "a": 59.9,
+   "k": "K22"
+  },
+  {
+   "a": 61.68,
+   "k": "K23"
+  },
+  {
+   "a": 65.22,
+   "k": "K24"
+  },
+  {
+   "a": 66.26,
+   "k": "K25"
+  },
+  {
+   "a": 67.28,
+   "k": "K26"
+  },
+  {
+   "a": 70.82,
+   "k": "K27"
+  },
+  {
+   "a": 72.38,
+   "k": "K28"
+  },
+  {
+   "a": 73.6,
+   "k": "K29"
+  },
+  {
+   "a": 75.76,
+   "k": "K30"
+  },
+  {
+   "a": 77.72,
+   "k": "K31"
+  },
+  {
+   "a": 79.22,
+   "k": "K32"
+  },
+  {
+   "a": 80.46,
+   "k": "K33"
+  },
+  {
+   "a": 83.64,
+   "k": "K34"
+  },
+  {
+   "a": 84.92,
+   "k": "K35"
+  },
+  {
+   "a": 88.18,
+   "k": "K36"
+  },
+  {
+   "a": 89.16,
+   "k": "K37"
+  },
+  {
+   "a": 94.3,
+   "k": "K38"
+  },
+  {
+   "a": 96.54,
+   "k": "K39"
+  },
+  {
+   "a": 98.36,
+   "k": "K40"
+  },
+  {
+   "a": 100.3,
+   "k": "K41"
+  },
+  {
+   "a": 102.88,
+   "k": "K42"
+  },
+  {
+   "a": 105.48,
+   "k": "K43"
+  },
+  {
+   "a": 108.94,
+   "k": "K44"
+  },
+  {
+   "a": 111.1,
+   "k": "K45"
+  },
+  {
+   "a": 115.06,
+   "k": "K46"
+  },
+  {
+   "a": 117.32,
+   "k": "K47"
+  },
+  {
+   "a": 118.54,
+   "k": "K48"
+  },
+  {
+   "a": 121.2,
+   "k": "K49"
+  },
+  {
+   "a": 122.8,
+   "k": "K50"
+  },
+  {
+   "a": 125.82,
+   "k": "K51"
+  },
+  {
+   "a": 128.64,
+   "k": "K52"
+  },
+  {
+   "a": 130.49,
+   "k": "K53"
+  }
+ ]
+}
