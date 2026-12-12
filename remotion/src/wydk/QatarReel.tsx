@@ -17,6 +17,7 @@ const BOTTOM_KEYS: string[] = ["Q01", "Q02", "Q07", "Q11", "Q38", "Q10", "Q13", 
 const MID: Record<string, number> = { Q06: 40, Q29: 1130 };
 const NO_BADGE = new Set(["Q06", "Q50"]);
 // cards drop to the lower third on pictures whose faces reach the top (owner: nothing on faces)
+const DROP: Record<string, number> = { Q04: 120, Q06: 300, Q10: 150, Q21: 330, Q36: 200, Q37: 240, Q40: 230, Q44: 160, Q45: 160, Q49: 80, Q50: 330, Q51: 160, Q52: 160 };
 const LOW = new Set<string>(["Q36", "Q38", "Q40", "Q55"]);
 const shotAt = (t: number) => (SHOTS.find((s) => s.a <= t && t < s.b) ?? SHOTS[0]).k;
 const cl = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
@@ -37,10 +38,15 @@ const Pic: React.FC<{ k: string; u: number; d: number; i: number }> = ({ k, u, d
   let z: number;
   if (STAR.has(k)) z = 1.02 + .08 * ease(Math.min(1, u / .25)) + .015 * u / d;
   else { const e = ease(Math.min(1, u / d)), a = Math.min(.09, .03 + .014 * d); z = i % 2 ? 1.02 + a * (1 - e) : 1.02 + a * e; }
-  if (VIDS[k]) { const n = Math.min(Math.round(VIDS[k] * FPS), Math.floor(u * FPS) + 1);
-    return <Img src={staticFile(`qatar/v${k}/f${String(n).padStart(4, "0")}.jpg`)} style={{ width: W, height: H, objectFit: "cover" }} />; }
+  const dy = DROP[k] ?? 0;
+  const src = VIDS[k] ? staticFile(`qatar/v${k}/f${String(Math.min(Math.round(VIDS[k] * FPS), Math.floor(u * FPS) + 1)).padStart(4, "0")}.jpg`) : staticFile(`qatar/${k}.jpg`);
+  const tf = VIDS[k] ? "none" : `scale(${z})`;
+  // DROP: pictures whose faces reach the top are lowered so the fixed top caption stays off faces; a blurred copy fills the gap
   return <AbsoluteFill style={{ overflow: "hidden" }}>
-    <Img src={staticFile(`qatar/${k}.jpg`)} style={{ width: W, height: H, objectFit: "cover", transform: `scale(${z})`, transformOrigin: `${fx * 100}% ${fy * 100}%` }} />
+    {dy > 0 && <Img src={src} style={{ position: "absolute", width: W, height: H, objectFit: "cover", transform: "scale(1.15)", filter: "blur(28px) brightness(.8)" }} />}
+    <div style={{ position: "absolute", left: 0, top: dy, width: W, height: H, overflow: "hidden", boxShadow: dy > 0 ? "0 -18px 40px rgba(19,27,26,.45)" : undefined }}>
+      <Img src={src} style={{ width: W, height: H, objectFit: "cover", transform: tf, transformOrigin: `${fx * 100}% ${fy * 100}%` }} />
+    </div>
   </AbsoluteFill>;
 };
 
@@ -115,13 +121,12 @@ export const QatarReel: React.FC = () => {
   // AGE badge; when a card is up (the army pay) it drops to the bottom; BOTTOM lists pictures whose faces reach up high.
   const BOTTOM = new Set<string>(BOTTOM_KEYS);
   // a card with its own spot (under the top caption) leaves the caption at the top
-  const capY = 1660;   // one fixed spot for every caption: jumping between top and bottom was hard to read
+  const capY = 420;   // one fixed spot for every caption, under the AGE badge: jumping around was hard to read, and Instagram covers the bottom
   const noCap = false;
   return <AbsoluteFill style={{ background: INK }}>
     {body}
-    {!graphic && <AbsoluteFill style={{ background: "linear-gradient(rgba(19,27,26,.35), rgba(19,27,26,0) 32%)" }} />}
-    {<AbsoluteFill style={{ background: "linear-gradient(rgba(19,27,26,0) 72%, rgba(19,27,26,.4))" }} />}
-    {CARDS.map((c, j) => <Card key={j} k={t - c.a} d={c.b - c.a} y={c.y ?? (LOW.has(shotAt(c.a + .02)) ? 1250 : cy)}>{c.body(t - c.a)}</Card>)}
+    {!graphic && <AbsoluteFill style={{ background: "linear-gradient(rgba(19,27,26,.45), rgba(19,27,26,0) 40%)" }} />}
+    {CARDS.map((c, j) => <Card key={j} k={t - c.a} d={c.b - c.a} y={c.y ?? (LOW.has(shotAt(c.a + .02)) ? 1250 : 700)}>{c.body(t - c.a)}</Card>)}
     {!NO_BADGE.has(s.k) && <AgeBadge t={t} />}
     {t < TL.endcard - .05 && !noCap && <Caption t={t} y={capY} />}
   </AbsoluteFill>;
