@@ -5,7 +5,7 @@
 # usage: python3 globe_space_spin.py <kit dir> <states.geojson> <out dir> <config.json>
 import json, sys, math, os
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, ImageChops
 KIT, STATES, OUT, CFG = sys.argv[1:5]
 sys.path.insert(0, KIT)
 from tiw_style import W, H, INK, TEAL, TEAL_D, CREAM, AMBER, grain
@@ -92,6 +92,9 @@ if VEC:
             r = _ndi.map_coordinates(SHADE, [(DB[3] - la) * DPD, (lo - DB[0]) * DPD], order=1, mode="nearest")
             landc = landc * (1 + .13 * det * r[..., None])
         return m * landc + (1 - m) * seac
+# optional: light up one part of a country at the first stop (England inside the UK), from the admin-1 "geonunit"
+HI_UNIT = cfg.get("hi_unit")
+if HI_UNIT: HIR = rings(os.path.join(KIT, "ne_10m_admin_1_states_provinces.geojson"), "", lambda p: 1 if p.get("adm0_a3") == cfg["iso"] and p.get("geonunit") == HI_UNIT else None)
 REG = cfg["regions"]; state2reg = {s: r for r, ss in REG.items() for s in ss}
 STATES_R = rings(STATES, "postal", lambda p: state2reg.get(p.get("postal")) if p.get("adm0_a3") == cfg["iso"] else None)
 
@@ -126,14 +129,31 @@ def frame(lon0, lat0, R, CX, CY, hi_country, regions, region_alpha):
     for code, ring in COUNTRIES:
         xy, ok = proj(ring)
         if ok < .9: continue
+        if code == cfg["iso"] and HI_UNIT: continue
         if code == cfg["iso"] and hi_country > 0 and region_alpha < 1:
             dl.polygon(xy, fill=(214, 72, 52, int(175 * hi_country * (1 - region_alpha))), outline=INK + (int(255 * hi_country),), width=4)
         elif vs < .5: dl.line(xy + [xy[0]], fill=CREAM + (60,), width=1)
+    if HI_UNIT and hi_country > 0 and region_alpha < 1:   # dissolved: fill every part, then ink only the outer edge
+        mk = Image.new("L", (W, H), 0); dm = ImageDraw.Draw(mk)
+        for _, ring in HIR:
+            xy, ok = proj(ring)
+            if ok >= .9: dm.polygon(xy, fill=255)
+        ed = ImageChops.subtract(mk.filter(ImageFilter.MaxFilter(7)), mk)
+        a1 = hi_country * (1 - region_alpha)
+        lay.paste(Image.new("RGBA", (W, H), (214, 72, 52, 255)), (0, 0), mk.point(lambda v: int(v * .686 * a1)))
+        lay.paste(Image.new("RGBA", (W, H), INK + (255,)), (0, 0), ed.point(lambda v: int(v * hi_country)))
     if regions and region_alpha > 0:
+        if cfg.get("region_dissolve"):   # many small parts per region (England): ink only between regions and on the coast
+            idm = Image.new("L", (W, H), 0); di = ImageDraw.Draw(idm); rid = {n: j + 1 for j, n in enumerate(regions)}
         for name, ring in STATES_R:
             xy, ok = proj(ring)
             if ok < .9: continue
-            rgb, a = regions[name]; dl.polygon(xy, fill=rgb + (int(a * region_alpha),), outline=INK + (int(160 * region_alpha),), width=2)
+            rgb, a = regions[name]
+            if cfg.get("region_dissolve"): dl.polygon(xy, fill=rgb + (int(a * region_alpha),)); di.polygon(xy, fill=rid[name])
+            else: dl.polygon(xy, fill=rgb + (int(a * region_alpha),), outline=INK + (int(160 * region_alpha),), width=2)
+        if cfg.get("region_dissolve"):
+            ed = np.asarray(ImageChops.difference(idm.filter(ImageFilter.MaxFilter(5)), idm.filter(ImageFilter.MinFilter(5)))) > 0
+            lay.paste(Image.new("RGBA", (W, H), INK + (255,)), (0, 0), Image.fromarray((ed * int(200 * region_alpha)).astype(np.uint8)))
     img.alpha_composite(lay)
     if R < 3000: ImageDraw.Draw(img).ellipse([CX - R, CY - R, CX + R, CY + R], outline=INK + (255,), width=8)
     return img, proj

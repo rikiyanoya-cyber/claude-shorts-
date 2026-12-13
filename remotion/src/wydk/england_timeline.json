@@ -1,0 +1,535 @@
+{
+ "end": 100.98,
+ "ages": [
+  [
+   5.6,
+   0
+  ],
+  [
+   26.66,
+   12
+  ],
+  [
+   39.18,
+   22
+  ],
+  [
+   50.38,
+   25
+  ],
+  [
+   60.72,
+   30
+  ],
+  [
+   77.76,
+   50
+  ],
+  [
+   82.56,
+   60
+  ],
+  [
+   89.28,
+   75
+  ]
+ ],
+ "age_end": 95.42,
+ "endcard": 97.2,
+ "vids": {
+  "E02": 4.6,
+  "E05": 3.9,
+  "E06": 2.9,
+  "E07": 4.0,
+  "E08": 5.8,
+  "E09": 5.3,
+  "E12": 4.6,
+  "E16": 5.3,
+  "E18": 4.9,
+  "E20": 5.6,
+  "E21": 4.6,
+  "E25": 2.8,
+  "E26": 5.93
+ },
+ "cards": [
+  {
+   "a": 16.0,
+   "b": 19.3,
+   "kind": "c2",
+   "title": "ASDA",
+   "l1": "UK SUPERMARKET",
+   "l2": "",
+   "c": "SAGE",
+   "s": 96,
+   "l2at": 0,
+   "y": 1250
+  },
+  {
+   "a": 20.0,
+   "b": 22.5,
+   "kind": "club",
+   "title": "SAME CITY · RIVAL CLUBS",
+   "l1": "RED = LIVERPOOL FC",
+   "l2": "BLUE = EVERTON FC",
+   "c": "BRICK",
+   "s": 74,
+   "l2at": 0,
+   "y": 1250
+  },
+  {
+   "a": 24.2,
+   "b": 26.5,
+   "kind": "c2",
+   "title": "EVERTON LEFT GOODISON PARK",
+   "l1": "AFTER 133 YEARS",
+   "l2": "",
+   "c": "AMBER",
+   "s": 104,
+   "l2at": 0,
+   "y": 660
+  },
+  {
+   "a": 28.3,
+   "b": 31.2,
+   "kind": "c2",
+   "title": "THE BEATLES FORMED HERE",
+   "l1": "1960",
+   "l2": "",
+   "c": "AMBER",
+   "s": 150,
+   "l2at": 0,
+   "y": 1300
+  },
+  {
+   "a": 44.0,
+   "b": 46.3,
+   "kind": "c2",
+   "title": "LIVERPOOL ACCENT",
+   "l1": "\"CHIKHEN\"",
+   "l2": "",
+   "c": "AMBER",
+   "s": 130,
+   "l2at": 0,
+   "y": 1300
+  },
+  {
+   "a": 52.7,
+   "b": 54.25,
+   "kind": "c2",
+   "title": "LIME STREET STATION",
+   "l1": "SINCE 1836",
+   "l2": "",
+   "c": "SAGE",
+   "s": 130,
+   "l2at": 0,
+   "y": 1300
+  },
+  {
+   "a": 73.3,
+   "b": 75.9,
+   "kind": "c2",
+   "title": "NHS",
+   "l1": "UK PUBLIC HEALTHCARE",
+   "l2": "",
+   "c": "SAGE",
+   "s": 84,
+   "l2at": 0,
+   "y": 1250
+  },
+  {
+   "a": 80.4,
+   "b": 82.5,
+   "kind": "club",
+   "title": "THE MERSEYSIDE DERBY",
+   "l1": "LIVERPOOL FC",
+   "l2": "vs EVERTON FC",
+   "c": "BRICK",
+   "s": 84,
+   "l2at": 0,
+   "y": 1480
+  },
+  {
+   "a": 83.4,
+   "b": 86.3,
+   "kind": "c2",
+   "title": "MERSEYSIDE: FREE TRAVEL",
+   "l1": "FROM AGE 60",
+   "l2": "",
+   "c": "AMBER",
+   "s": 120,
+   "l2at": 0,
+   "y": 1250
+  }
+ ],
+ "caps": [
+  {
+   "a": 0.14,
+   "b": 1.86,
+   "en": "Where will you be born today?"
+  },
+  {
+   "a": 1.88,
+   "b": 3.5,
+   "en": "Let's spin the wheel..."
+  },
+  {
+   "a": 3.6,
+   "b": 4.62,
+   "en": "England."
+  },
+  {
+   "a": 4.64,
+   "b": 5.58,
+   "en": "Liverpool."
+  },
+  {
+   "a": 5.6,
+   "b": 7.42,
+   "en": "You're born in Liverpool."
+  },
+  {
+   "a": 7.44,
+   "b": 12.02,
+   "en": "A stranger at the bus stop leans into your pram and calls you gorgeous."
+  },
+  {
+   "a": 12.04,
+   "b": 13.98,
+   "en": "Your nan lives two doors down."
+  },
+  {
+   "a": 14.0,
+   "b": 15.74,
+   "en": "She also lives in your kitchen."
+  },
+  {
+   "a": 15.76,
+   "b": 17.42,
+   "en": "You don't go to Asda."
+  },
+  {
+   "a": 17.44,
+   "b": 19.68,
+   "en": "You go to \"the\" Asda."
+  },
+  {
+   "a": 19.7,
+   "b": 21.1,
+   "en": "Your dad is red."
+  },
+  {
+   "a": 21.12,
+   "b": 22.62,
+   "en": "Your mum is blue."
+  },
+  {
+   "a": 22.64,
+   "b": 26.64,
+   "en": "Every time she goes to the new stadium, she cries about the old one."
+  },
+  {
+   "a": 26.66,
+   "b": 27.58,
+   "en": "Twelve."
+  },
+  {
+   "a": 27.6,
+   "b": 30.08,
+   "en": "Tourists ask you where the Beatles lived."
+  },
+  {
+   "a": 30.1,
+   "b": 31.32,
+   "en": "You point somewhere."
+  },
+  {
+   "a": 31.34,
+   "b": 32.4,
+   "en": "You've never been."
+  },
+  {
+   "a": 32.42,
+   "b": 34.04,
+   "en": "England reach a final."
+  },
+  {
+   "a": 34.06,
+   "b": 37.66,
+   "en": "Half your street says they're Liverpool first, England second."
+  },
+  {
+   "a": 37.68,
+   "b": 39.16,
+   "en": "They all watch anyway."
+  },
+  {
+   "a": 39.18,
+   "b": 40.26,
+   "en": "Twenty-two."
+  },
+  {
+   "a": 40.28,
+   "b": 41.82,
+   "en": "A job in London."
+  },
+  {
+   "a": 41.84,
+   "b": 43.8,
+   "en": "Your boss loves your accent."
+  },
+  {
+   "a": 43.82,
+   "b": 46.46,
+   "en": "He makes you say \"chicken\" in every meeting."
+  },
+  {
+   "a": 46.48,
+   "b": 48.82,
+   "en": "Your ideas never leave the meeting room."
+  },
+  {
+   "a": 48.84,
+   "b": 50.36,
+   "en": "Your accent does."
+  },
+  {
+   "a": 50.38,
+   "b": 51.52,
+   "en": "Twenty-five."
+  },
+  {
+   "a": 51.54,
+   "b": 52.7,
+   "en": "You come home."
+  },
+  {
+   "a": 52.72,
+   "b": 56.3,
+   "en": "On the train into Lime Street, a stranger sits down next to you."
+  },
+  {
+   "a": 56.32,
+   "b": 59.56,
+   "en": "By the next stop, you know all about his divorce."
+  },
+  {
+   "a": 59.58,
+   "b": 60.7,
+   "en": "You're back."
+  },
+  {
+   "a": 60.72,
+   "b": 61.62,
+   "en": "Thirty."
+  },
+  {
+   "a": 61.64,
+   "b": 62.62,
+   "en": "Your wedding."
+  },
+  {
+   "a": 62.64,
+   "b": 65.56,
+   "en": "The best man's speech is a forty-minute roast."
+  },
+  {
+   "a": 65.58,
+   "b": 67.5,
+   "en": "Your mum laughs the loudest."
+  },
+  {
+   "a": 67.52,
+   "b": 68.6,
+   "en": "A baby."
+  },
+  {
+   "a": 68.62,
+   "b": 70.24,
+   "en": "Your mum holds him first."
+  },
+  {
+   "a": 70.26,
+   "b": 73.14,
+   "en": "She says his cry is pure Liverpool."
+  },
+  {
+   "a": 73.16,
+   "b": 75.98,
+   "en": "You join the waiting list for an NHS dentist."
+  },
+  {
+   "a": 76.0,
+   "b": 77.74,
+   "en": "Your teeth leave first."
+  },
+  {
+   "a": 77.76,
+   "b": 78.6,
+   "en": "Fifty."
+  },
+  {
+   "a": 78.62,
+   "b": 80.3,
+   "en": "Your kid moves to London."
+  },
+  {
+   "a": 80.32,
+   "b": 82.54,
+   "en": "He comes home for every derby."
+  },
+  {
+   "a": 82.56,
+   "b": 83.34,
+   "en": "Sixty."
+  },
+  {
+   "a": 83.36,
+   "b": 86.44,
+   "en": "Buses, trains, even the ferry are free now."
+  },
+  {
+   "a": 86.46,
+   "b": 89.26,
+   "en": "You ride the ferry just to complain about the wind."
+  },
+  {
+   "a": 89.28,
+   "b": 90.42,
+   "en": "Seventy-five."
+  },
+  {
+   "a": 90.44,
+   "b": 95.4,
+   "en": "At the bus stop, you lean into a stranger's pram and call the baby gorgeous."
+  },
+  {
+   "a": 95.42,
+   "b": 97.2,
+   "en": "That was your life in Liverpool."
+  },
+  {
+   "a": 97.22,
+   "b": 98.42,
+   "en": "Which country next?"
+  },
+  {
+   "a": 98.44,
+   "b": 100.98,
+   "en": "Tell us in the comments."
+  }
+ ],
+ "shots": [
+  {
+   "a": 0,
+   "k": "G0"
+  },
+  {
+   "a": 5.6,
+   "k": "E01"
+  },
+  {
+   "a": 7.44,
+   "k": "E02"
+  },
+  {
+   "a": 12.04,
+   "k": "E03"
+  },
+  {
+   "a": 13.98,
+   "k": "E04"
+  },
+  {
+   "a": 15.76,
+   "k": "E05"
+  },
+  {
+   "a": 19.7,
+   "k": "E06"
+  },
+  {
+   "a": 22.64,
+   "k": "E07"
+  },
+  {
+   "a": 26.66,
+   "k": "E08"
+  },
+  {
+   "a": 32.42,
+   "k": "E09"
+  },
+  {
+   "a": 37.68,
+   "k": "E10"
+  },
+  {
+   "a": 39.18,
+   "k": "E11"
+  },
+  {
+   "a": 41.84,
+   "k": "E12"
+  },
+  {
+   "a": 46.48,
+   "k": "E13"
+  },
+  {
+   "a": 48.84,
+   "k": "E14"
+  },
+  {
+   "a": 50.38,
+   "k": "E15"
+  },
+  {
+   "a": 54.32,
+   "k": "E16"
+  },
+  {
+   "a": 59.58,
+   "k": "E17"
+  },
+  {
+   "a": 60.72,
+   "k": "E18"
+  },
+  {
+   "a": 65.58,
+   "k": "E19"
+  },
+  {
+   "a": 67.52,
+   "k": "E20"
+  },
+  {
+   "a": 73.16,
+   "k": "E21"
+  },
+  {
+   "a": 77.76,
+   "k": "E22"
+  },
+  {
+   "a": 80.32,
+   "k": "E23"
+  },
+  {
+   "a": 82.56,
+   "k": "E24"
+  },
+  {
+   "a": 86.46,
+   "k": "E25"
+  },
+  {
+   "a": 89.28,
+   "k": "E26"
+  },
+  {
+   "a": 95.42,
+   "k": "E27"
+  }
+ ]
+}
