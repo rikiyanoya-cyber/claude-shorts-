@@ -15,7 +15,8 @@ const SHOTS = (TL.shots as { a: number; b: number; k: string }[]).map((s, i, arr
 const MID: Record<string, number> = {};
 const NO_BADGE = new Set<string>([]);
 // pictures whose faces reach the fixed top caption are zoomed from the top edge (owner: nothing on faces, no blurred fill)
-const DROP: Record<string, number> = {};
+// E15/E16: the pictures end in a flat blue band (bottom 16%); zooming from the top edge pushes it out
+const DROP: Record<string, number> = { E15: 104, E16: 104 };
 const LOW = new Set<string>([]);
 const shotAt = (t: number) => (SHOTS.find((s) => s.a <= t && t < s.b) ?? SHOTS[0]).k;
 const cl = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
