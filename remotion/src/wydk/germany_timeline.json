@@ -1,0 +1,782 @@
+{
+ "end": 122.92,
+ "ages": [
+  [
+   5.6,
+   0
+  ],
+  [
+   13.3,
+   6
+  ],
+  [
+   38.1,
+   12
+  ],
+  [
+   48.3,
+   16
+  ],
+  [
+   56.2,
+   20
+  ],
+  [
+   67.4,
+   24
+  ],
+  [
+   79.0,
+   31
+  ],
+  [
+   87.9,
+   40
+  ],
+  [
+   92.7,
+   50
+  ],
+  [
+   98.3,
+   60
+  ],
+  [
+   103.6,
+   67
+  ],
+  [
+   110.4,
+   75
+  ]
+ ],
+ "age_end": 117.4,
+ "endcard": 119.1,
+ "cards": [
+  {
+   "a": 11.0,
+   "b": 13.2,
+   "kind": "c2",
+   "title": "THE BERLIN WALL",
+   "l1": "1961 – 1989",
+   "c": "AMBER",
+   "s": 120,
+   "y": 1450
+  },
+  {
+   "a": 15.0,
+   "b": 18.3,
+   "kind": "c2",
+   "title": "9 NOVEMBER 1989",
+   "l1": "THE WALL OPENS",
+   "c": "AMBER",
+   "s": 104,
+   "y": 1330
+  },
+  {
+   "a": 22.3,
+   "b": 26.2,
+   "kind": "rcpt",
+   "title": "CHRISTMAS MARKET",
+   "rows": [
+    [
+     "MULLED WINE",
+     "€5.00",
+     0
+    ],
+    [
+     "MUG DEPOSIT",
+     "€5.00",
+     2.05
+    ]
+   ],
+   "tot": [
+    "TOTAL",
+    "€10.00",
+    2.6
+   ],
+   "y": 1240
+  },
+  {
+   "a": 26.5,
+   "b": 29.0,
+   "kind": "c2",
+   "title": "SUNDAY IN GERMANY",
+   "l1": "SHOPS CLOSED",
+   "l2": "BY LAW",
+   "c": "BRICK",
+   "s": 100,
+   "y": 1300
+  },
+  {
+   "a": 34.8,
+   "b": 38.0,
+   "kind": "num",
+   "title": "PFAND · BOTTLE DEPOSIT",
+   "fr": 0,
+   "to": 0.25,
+   "dec": 2,
+   "pre": "€",
+   "suf": "",
+   "c": "AMBER",
+   "s": 150,
+   "y": 1280
+  },
+  {
+   "a": 38.3,
+   "b": 41.3,
+   "kind": "c2",
+   "title": "BERLIN SCHOOLS",
+   "l1": "SPLIT AFTER",
+   "l2": "GRADE 6",
+   "c": "SAGE",
+   "s": 100,
+   "y": 1300
+  },
+  {
+   "a": 44.0,
+   "b": 47.0,
+   "kind": "num",
+   "title": "GRANDPA'S DÖNER",
+   "fr": 2.5,
+   "to": 2.5,
+   "dec": 2,
+   "pre": "€",
+   "suf": "",
+   "c": "AMBER",
+   "s": 150,
+   "y": 1300
+  },
+  {
+   "a": 57.6,
+   "b": 59.6,
+   "kind": "num",
+   "title": "NEW RENT, BERLIN",
+   "fr": 0,
+   "to": 15.8,
+   "dec": 1,
+   "pre": "€",
+   "suf": " /m²",
+   "c": "BRICK",
+   "s": 130,
+   "y": 1300
+  },
+  {
+   "a": 59.8,
+   "b": 62.9,
+   "kind": "bars",
+   "title": "SAME BUILDING, PER m²",
+   "rows": [
+    [
+     "NEW",
+     15.8,
+     "BRICK"
+    ],
+    [
+     "OLD LEASE",
+     7.7,
+     "SAGE"
+    ]
+   ],
+   "y": 1500
+  },
+  {
+   "a": 65.2,
+   "b": 67.3,
+   "kind": "cal",
+   "title": "BÜRGERAMT · AVG WAIT",
+   "to": 27,
+   "y": 1250
+  },
+  {
+   "a": 80.6,
+   "b": 83.6,
+   "kind": "c2",
+   "title": "MARRIED IN GERMANY",
+   "l1": "JOINT TAX",
+   "l2": "SPLITTING",
+   "c": "SAGE",
+   "s": 100,
+   "y": 1420
+  },
+  {
+   "a": 92.9,
+   "b": 97.0,
+   "kind": "num",
+   "title": "DÖNER: THEN → NOW",
+   "fr": 2.5,
+   "to": 7,
+   "dec": 2,
+   "pre": "€",
+   "suf": "",
+   "c": "BRICK",
+   "s": 150,
+   "y": 1330,
+   "d": 2.2
+  },
+  {
+   "a": 101.3,
+   "b": 103.6,
+   "kind": "c2",
+   "title": "LONG-DISTANCE TRAINS",
+   "l1": "ON TIME:",
+   "l2": "ABOUT 6 IN 10",
+   "c": "AMBER",
+   "s": 96,
+   "y": 1330
+  },
+  {
+   "a": 106.0,
+   "b": 108.0,
+   "kind": "num",
+   "title": "AVG NEW PENSION, BERLIN",
+   "fr": 0,
+   "to": 1200,
+   "dec": 0,
+   "pre": "≈ €",
+   "suf": " /mo",
+   "c": "AMBER",
+   "s": 130,
+   "y": 1300
+  }
+ ],
+ "caps": [
+  {
+   "a": 0.18,
+   "b": 1.86,
+   "en": "Where will you be born today?"
+  },
+  {
+   "a": 1.88,
+   "b": 3.64,
+   "en": "Let's spin the wheel..."
+  },
+  {
+   "a": 3.82,
+   "b": 4.76,
+   "en": "Germany."
+  },
+  {
+   "a": 4.78,
+   "b": 5.7,
+   "en": "Berlin."
+  },
+  {
+   "a": 5.72,
+   "b": 7.54,
+   "en": "You're born in Berlin."
+  },
+  {
+   "a": 7.58,
+   "b": 9.6,
+   "en": "Mum's parents grew up in the East."
+  },
+  {
+   "a": 9.62,
+   "b": 10.94,
+   "en": "Dad's in the West."
+  },
+  {
+   "a": 10.96,
+   "b": 11.9,
+   "en": "Same city."
+  },
+  {
+   "a": 11.92,
+   "b": 13.28,
+   "en": "Different countries."
+  },
+  {
+   "a": 13.36,
+   "b": 18.56,
+   "en": "Every Christmas, both grandpas tell the story of one night in 1989."
+  },
+  {
+   "a": 18.58,
+   "b": 19.64,
+   "en": "Differently."
+  },
+  {
+   "a": 19.66,
+   "b": 20.66,
+   "en": "December."
+  },
+  {
+   "a": 20.68,
+   "b": 22.2,
+   "en": "It's dark by four."
+  },
+  {
+   "a": 22.22,
+   "b": 24.34,
+   "en": "Mulled wine costs five euros."
+  },
+  {
+   "a": 24.36,
+   "b": 26.32,
+   "en": "The mug, another five."
+  },
+  {
+   "a": 26.4,
+   "b": 27.38,
+   "en": "Sunday."
+  },
+  {
+   "a": 27.4,
+   "b": 29.14,
+   "en": "Every shop is closed."
+  },
+  {
+   "a": 29.16,
+   "b": 30.92,
+   "en": "Your family goes for a walk."
+  },
+  {
+   "a": 30.94,
+   "b": 32.54,
+   "en": "So does every other family."
+  },
+  {
+   "a": 32.56,
+   "b": 34.74,
+   "en": "You collect empty bottles in the park."
+  },
+  {
+   "a": 34.76,
+   "b": 36.18,
+   "en": "Twenty-five cents each."
+  },
+  {
+   "a": 36.2,
+   "b": 38.2,
+   "en": "Best job you'll ever have."
+  },
+  {
+   "a": 38.22,
+   "b": 39.24,
+   "en": "Twelve."
+  },
+  {
+   "a": 39.26,
+   "b": 41.48,
+   "en": "One letter decides your next school."
+  },
+  {
+   "a": 41.5,
+   "b": 43.94,
+   "en": "Your parents read it like a court verdict."
+  },
+  {
+   "a": 43.96,
+   "b": 47.06,
+   "en": "Grandpa says a döner used to cost two fifty."
+  },
+  {
+   "a": 47.08,
+   "b": 48.38,
+   "en": "You don't believe him."
+  },
+  {
+   "a": 48.42,
+   "b": 49.4,
+   "en": "Sixteen."
+  },
+  {
+   "a": 49.42,
+   "b": 50.68,
+   "en": "Your first date."
+  },
+  {
+   "a": 50.7,
+   "b": 53.2,
+   "en": "The waiter asks, \"Together or separate?\""
+  },
+  {
+   "a": 53.22,
+   "b": 55.06,
+   "en": "You both say \"separate.\""
+  },
+  {
+   "a": 55.08,
+   "b": 56.28,
+   "en": "It's love."
+  },
+  {
+   "a": 56.3,
+   "b": 57.7,
+   "en": "Your first flat."
+  },
+  {
+   "a": 57.72,
+   "b": 59.74,
+   "en": "Fifteen euros a square metre."
+  },
+  {
+   "a": 59.76,
+   "b": 62.12,
+   "en": "The pensioner downstairs pays seven."
+  },
+  {
+   "a": 62.14,
+   "b": 63.12,
+   "en": "Same building."
+  },
+  {
+   "a": 63.14,
+   "b": 65.28,
+   "en": "You need an appointment to say you live there."
+  },
+  {
+   "a": 65.3,
+   "b": 67.48,
+   "en": "The next one is in four weeks."
+  },
+  {
+   "a": 67.5,
+   "b": 68.52,
+   "en": "Twenty-four."
+  },
+  {
+   "a": 68.54,
+   "b": 69.88,
+   "en": "Your first job."
+  },
+  {
+   "a": 69.9,
+   "b": 71.86,
+   "en": "Your boss says, \"Not bad.\""
+  },
+  {
+   "a": 71.88,
+   "b": 72.98,
+   "en": "You call your mum."
+  },
+  {
+   "a": 73.0,
+   "b": 75.34,
+   "en": "It's the best review of your life."
+  },
+  {
+   "a": 75.36,
+   "b": 77.08,
+   "en": "Germany is going digital."
+  },
+  {
+   "a": 77.1,
+   "b": 79.12,
+   "en": "The form arrives by post."
+  },
+  {
+   "a": 79.14,
+   "b": 80.16,
+   "en": "Thirty-one."
+  },
+  {
+   "a": 80.18,
+   "b": 81.28,
+   "en": "You get married."
+  },
+  {
+   "a": 81.3,
+   "b": 82.26,
+   "en": "For love."
+  },
+  {
+   "a": 82.28,
+   "b": 83.8,
+   "en": "And for the tax break."
+  },
+  {
+   "a": 83.82,
+   "b": 84.72,
+   "en": "A daughter."
+  },
+  {
+   "a": 84.74,
+   "b": 88.0,
+   "en": "Before she can talk, she knows which bin is which."
+  },
+  {
+   "a": 88.02,
+   "b": 89.86,
+   "en": "Every summer, Mallorca."
+  },
+  {
+   "a": 89.88,
+   "b": 92.78,
+   "en": "You get up at six to put a towel on a sunbed."
+  },
+  {
+   "a": 92.8,
+   "b": 93.68,
+   "en": "Fifty."
+  },
+  {
+   "a": 93.7,
+   "b": 97.06,
+   "en": "You tell your daughter a döner used to cost seven euros."
+  },
+  {
+   "a": 97.08,
+   "b": 98.34,
+   "en": "She laughs."
+  },
+  {
+   "a": 98.4,
+   "b": 99.26,
+   "en": "Sixty."
+  },
+  {
+   "a": 99.28,
+   "b": 101.28,
+   "en": "You take the train to visit your daughter."
+  },
+  {
+   "a": 101.3,
+   "b": 102.36,
+   "en": "It's on time."
+  },
+  {
+   "a": 102.38,
+   "b": 103.68,
+   "en": "You take a photo."
+  },
+  {
+   "a": 103.7,
+   "b": 104.84,
+   "en": "Sixty-seven."
+  },
+  {
+   "a": 104.86,
+   "b": 106.0,
+   "en": "You retire."
+  },
+  {
+   "a": 106.02,
+   "b": 108.08,
+   "en": "Twelve hundred euros a month."
+  },
+  {
+   "a": 108.1,
+   "b": 110.44,
+   "en": "Now you're the pensioner downstairs."
+  },
+  {
+   "a": 110.46,
+   "b": 111.74,
+   "en": "Seventy-five."
+  },
+  {
+   "a": 111.76,
+   "b": 114.98,
+   "en": "Now you tell the 1989 story at Christmas."
+  },
+  {
+   "a": 115.0,
+   "b": 116.18,
+   "en": "You weren't born yet."
+  },
+  {
+   "a": 116.2,
+   "b": 117.48,
+   "en": "You tell it anyway."
+  },
+  {
+   "a": 117.5,
+   "b": 119.16,
+   "en": "That was your life in Berlin."
+  },
+  {
+   "a": 119.18,
+   "b": 120.38,
+   "en": "Which country next?"
+  },
+  {
+   "a": 120.4,
+   "b": 122.92,
+   "en": "Tell us in the comments."
+  }
+ ],
+ "shots": [
+  {
+   "a": 0,
+   "k": "G0"
+  },
+  {
+   "a": 5.6,
+   "k": "G01"
+  },
+  {
+   "a": 7.5,
+   "k": "G02"
+  },
+  {
+   "a": 10.9,
+   "k": "G03"
+  },
+  {
+   "a": 13.3,
+   "k": "G04"
+  },
+  {
+   "a": 14.6,
+   "k": "G05"
+  },
+  {
+   "a": 18.4,
+   "k": "G06"
+  },
+  {
+   "a": 19.6,
+   "k": "G07"
+  },
+  {
+   "a": 22.1,
+   "k": "G08"
+  },
+  {
+   "a": 24.3,
+   "k": "G09"
+  },
+  {
+   "a": 26.3,
+   "k": "G10"
+  },
+  {
+   "a": 29.1,
+   "k": "G11"
+  },
+  {
+   "a": 32.5,
+   "k": "G12"
+  },
+  {
+   "a": 34.7,
+   "k": "G13"
+  },
+  {
+   "a": 38.1,
+   "k": "G14"
+  },
+  {
+   "a": 41.4,
+   "k": "G15"
+  },
+  {
+   "a": 43.9,
+   "k": "G16"
+  },
+  {
+   "a": 47.0,
+   "k": "G17"
+  },
+  {
+   "a": 48.3,
+   "k": "G18"
+  },
+  {
+   "a": 50.6,
+   "k": "G19"
+  },
+  {
+   "a": 53.1,
+   "k": "G20"
+  },
+  {
+   "a": 56.2,
+   "k": "G21"
+  },
+  {
+   "a": 59.7,
+   "k": "G22"
+  },
+  {
+   "a": 63.0,
+   "k": "G23"
+  },
+  {
+   "a": 65.2,
+   "k": "G24"
+  },
+  {
+   "a": 67.4,
+   "k": "G25"
+  },
+  {
+   "a": 69.8,
+   "k": "G26"
+  },
+  {
+   "a": 71.8,
+   "k": "G27"
+  },
+  {
+   "a": 75.3,
+   "k": "G28"
+  },
+  {
+   "a": 79.0,
+   "k": "G29"
+  },
+  {
+   "a": 82.2,
+   "k": "G30"
+  },
+  {
+   "a": 83.7,
+   "k": "G31"
+  },
+  {
+   "a": 85.7,
+   "k": "G32"
+  },
+  {
+   "a": 87.9,
+   "k": "G33"
+  },
+  {
+   "a": 89.8,
+   "k": "G34"
+  },
+  {
+   "a": 92.7,
+   "k": "G35"
+  },
+  {
+   "a": 95.1,
+   "k": "G36"
+  },
+  {
+   "a": 98.3,
+   "k": "G37"
+  },
+  {
+   "a": 101.2,
+   "k": "G38"
+  },
+  {
+   "a": 103.6,
+   "k": "G39"
+  },
+  {
+   "a": 105.9,
+   "k": "G40"
+  },
+  {
+   "a": 108.0,
+   "k": "G41"
+  },
+  {
+   "a": 110.4,
+   "k": "G42"
+  },
+  {
+   "a": 113.8,
+   "k": "G43"
+  },
+  {
+   "a": 117.4,
+   "k": "G44"
+  }
+ ]
+}
