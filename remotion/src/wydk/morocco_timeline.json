@@ -110,337 +110,404 @@
   {
    "a": 0.14,
    "b": 1.86,
-   "en": "Where will you be born today?"
+   "en": "Where will you be born today?",
+   "de": "أين ستولد اليوم؟"
   },
   {
    "a": 1.88,
    "b": 3.5,
-   "en": "Let's spin the wheel..."
+   "en": "Let's spin the wheel...",
+   "de": "لنُدِر العجلة..."
   },
   {
    "a": 3.66,
    "b": 4.76,
-   "en": "Morocco."
+   "en": "Morocco.",
+   "de": "المغرب."
   },
   {
    "a": 4.78,
    "b": 6.04,
-   "en": "Casablanca."
+   "en": "Casablanca.",
+   "de": "الدار البيضاء."
   },
   {
    "a": 6.06,
    "b": 8.3,
-   "en": "You're born in Casablanca."
+   "en": "You're born in Casablanca.",
+   "de": "وُلدتَ في الدار البيضاء."
   },
   {
    "a": 8.32,
    "b": 11.06,
-   "en": "For seven days, only family sees you."
+   "en": "For seven days, only family sees you.",
+   "de": "لسبعة أيام، لا يراك إلا أهلك."
   },
   {
    "a": 11.08,
    "b": 13.12,
-   "en": "On day seven, you get your name."
+   "en": "On day seven, you get your name.",
+   "de": "في اليوم السابع، تحصل على اسمك."
   },
   {
    "a": 13.14,
    "b": 15.3,
-   "en": "The whole street hears it."
+   "en": "The whole street hears it.",
+   "de": "الشارع كله يسمعه."
   },
   {
    "a": 15.42,
    "b": 16.36,
-   "en": "Five."
+   "en": "Five.",
+   "de": "خمس سنوات."
   },
   {
    "a": 16.38,
    "b": 17.9,
-   "en": "Mum sends you for bread."
+   "en": "Mum sends you for bread.",
+   "de": "أمك ترسلك لشراء الخبز."
   },
   {
    "a": 17.92,
    "b": 19.3,
-   "en": "One dirham twenty."
+   "en": "One dirham twenty.",
+   "de": "درهم وعشرون سنتيمًا."
   },
   {
    "a": 19.32,
    "b": 21.74,
-   "en": "Grandma calls it twenty-four ryal."
+   "en": "Grandma calls it twenty-four ryal.",
+   "de": "جدتك تقول: أربعة وعشرون ريالًا."
   },
   {
    "a": 21.76,
    "b": 26.44,
-   "en": "You come back with bread, no change, and your name in the shopkeeper's notebook."
+   "en": "You come back with bread, no change, and your name in the shopkeeper's notebook.",
+   "de": "تعود بالخبز، بلا باقٍ، واسمك في دفتر البقال."
   },
   {
    "a": 26.46,
    "b": 29.0,
-   "en": "Mum presses the family mark into the dough."
+   "en": "Mum presses the family mark into the dough.",
+   "de": "أمك تطبع علامة العائلة على العجين."
   },
   {
    "a": 29.02,
    "b": 30.92,
-   "en": "You carry it to the neighbourhood oven."
+   "en": "You carry it to the neighbourhood oven.",
+   "de": "تحمله إلى فرن الحي."
   },
   {
    "a": 30.94,
    "b": 31.84,
-   "en": "No tickets."
+   "en": "No tickets.",
+   "de": "بلا تذاكر."
   },
   {
    "a": 31.86,
    "b": 34.0,
-   "en": "The baker never mixes them up."
+   "en": "The baker never mixes them up.",
+   "de": "والفرّان لا يخلط بينها أبدًا."
   },
   {
    "a": 34.14,
    "b": 34.94,
-   "en": "Seven."
+   "en": "Seven.",
+   "de": "سبع سنوات."
   },
   {
    "a": 34.96,
    "b": 39.04,
-   "en": "At the women's hammam, a lady looks at you and says, \"Too big.\""
+   "en": "At the women's hammam, a lady looks at you and says, \"Too big.\"",
+   "de": "في حمّام النساء، تنظر إليك سيدة: «كبير جدًا»."
   },
   {
    "a": 39.06,
    "b": 40.88,
-   "en": "Next week, you go with Dad."
+   "en": "Next week, you go with Dad.",
+   "de": "في الأسبوع التالي، تذهب مع أبيك."
   },
   {
    "a": 40.9,
    "b": 44.54,
-   "en": "A man scrubs you until grey skin rolls off."
+   "en": "A man scrubs you until grey skin rolls off.",
+   "de": "رجل يفركك حتى يتساقط الجلد الرمادي."
   },
   {
    "a": 44.68,
    "b": 45.6,
-   "en": "Nine."
+   "en": "Nine.",
+   "de": "تسع سنوات."
   },
   {
    "a": 45.62,
    "b": 48.78,
-   "en": "One morning a year, kids soak each other with water."
+   "en": "One morning a year, kids soak each other with water.",
+   "de": "صباحًا واحدًا في السنة، يرشّ الأطفال بعضهم بالماء."
   },
   {
    "a": 48.8,
    "b": 50.26,
-   "en": "You soak the shopkeeper."
+   "en": "You soak the shopkeeper.",
+   "de": "ترشّ البقال."
   },
   {
    "a": 50.28,
    "b": 52.18,
-   "en": "He chases you down the street."
+   "en": "He chases you down the street.",
+   "de": "يطاردك في الشارع."
   },
   {
    "a": 52.2,
    "b": 54.56,
-   "en": "Mum hears about it before you get home."
+   "en": "Mum hears about it before you get home.",
+   "de": "أمك تعرف قبل أن تصل إلى البيت."
   },
   {
    "a": 54.6,
    "b": 56.7,
-   "en": "Summer at Grandma's old house."
+   "en": "Summer at Grandma's old house.",
+   "de": "الصيف في بيت جدتك القديم."
   },
   {
    "a": 56.72,
    "b": 58.38,
-   "en": "Everyone sleeps on the roof."
+   "en": "Everyone sleeps on the roof.",
+   "de": "الجميع ينامون على السطح."
   },
   {
    "a": 58.4,
    "b": 60.82,
-   "en": "The neighbours' cooking smell drifts over."
+   "en": "The neighbours' cooking smell drifts over.",
+   "de": "رائحة طبخ الجيران تصل إليكم."
   },
   {
    "a": 60.84,
    "b": 62.64,
-   "en": "Then a plate does."
+   "en": "Then a plate does.",
+   "de": "ثم يصل طبق."
   },
   {
    "a": 62.7,
    "b": 63.58,
-   "en": "Twelve."
+   "en": "Twelve.",
+   "de": "اثنتا عشرة سنة."
   },
   {
    "a": 63.6,
    "b": 66.42,
-   "en": "Grandpa teaches you to pour tea from up high."
+   "en": "Grandpa teaches you to pour tea from up high.",
+   "de": "جدك يعلّمك صبّ الشاي من الأعلى."
   },
   {
    "a": 66.44,
    "b": 67.3,
-   "en": "No foam?"
+   "en": "No foam?",
+   "de": "لا رغوة؟"
   },
   {
    "a": 67.32,
    "b": 68.5,
-   "en": "Pour it back."
+   "en": "Pour it back.",
+   "de": "أعِده إلى الإبريق."
   },
   {
    "a": 68.64,
    "b": 69.72,
-   "en": "Seventeen."
+   "en": "Seventeen.",
+   "de": "سبع عشرة سنة."
   },
   {
    "a": 69.74,
    "b": 71.88,
-   "en": "You talk to a girl for two minutes."
+   "en": "You talk to a girl for two minutes.",
+   "de": "تتحدث مع فتاة دقيقتين."
   },
   {
    "a": 71.9,
    "b": 74.74,
-   "en": "By dinner, your mum knows her whole family."
+   "en": "By dinner, your mum knows her whole family.",
+   "de": "وعند العشاء، تعرف أمك عائلتها كلها."
   },
   {
    "a": 74.76,
    "b": 75.86,
-   "en": "Years pass."
+   "en": "Years pass.",
+   "de": "تمرّ السنوات."
   },
   {
    "a": 75.88,
    "b": 77.4,
-   "en": "Girls come and go."
+   "en": "Girls come and go.",
+   "de": "فتيات يأتين ويذهبن."
   },
   {
    "a": 77.42,
    "b": 79.82,
-   "en": "Mum remembers every family."
+   "en": "Mum remembers every family.",
+   "de": "وأمك تتذكر كل عائلة."
   },
   {
    "a": 79.9,
    "b": 81.0,
-   "en": "Thirty-one."
+   "en": "Thirty-one.",
+   "de": "إحدى وثلاثون سنة."
   },
   {
    "a": 81.02,
    "b": 84.56,
-   "en": "Your family visits hers with sugar, milk and dates."
+   "en": "Your family visits hers with sugar, milk and dates.",
+   "de": "عائلتك تزور عائلتها بالسكر والحليب والتمر."
   },
   {
    "a": 84.58,
    "b": 86.44,
-   "en": "Over tea, she says yes."
+   "en": "Over tea, she says yes.",
+   "de": "على الشاي، تقول: نعم."
   },
   {
    "a": 86.46,
    "b": 88.42,
-   "en": "Her grandmother says it louder."
+   "en": "Her grandmother says it louder.",
+   "de": "وجدتها تقولها بصوت أعلى."
   },
   {
    "a": 88.44,
    "b": 90.5,
-   "en": "The wedding starts at ten at night."
+   "en": "The wedding starts at ten at night.",
+   "de": "يبدأ العرس في العاشرة ليلًا."
   },
   {
    "a": 90.52,
    "b": 92.4,
-   "en": "Dinner is at two in the morning."
+   "en": "Dinner is at two in the morning.",
+   "de": "والعشاء في الثانية صباحًا."
   },
   {
    "a": 92.42,
    "b": 94.66,
-   "en": "She changes dress five times."
+   "en": "She changes dress five times.",
+   "de": "تغيّر فستانها خمس مرات."
   },
   {
    "a": 94.68,
    "b": 96.1,
-   "en": "You change once."
+   "en": "You change once.",
+   "de": "وأنت تغيّر مرة واحدة."
   },
   {
    "a": 96.12,
    "b": 97.14,
-   "en": "A son."
+   "en": "A son.",
+   "de": "ابن."
   },
   {
    "a": 97.16,
    "b": 99.46,
-   "en": "On day seven, you say his name."
+   "en": "On day seven, you say his name.",
+   "de": "في اليوم السابع، تعلن اسمه."
   },
   {
    "a": 99.48,
    "b": 101.7,
-   "en": "The whole street hears it."
+   "en": "The whole street hears it.",
+   "de": "الشارع كله يسمعه."
   },
   {
    "a": 101.78,
    "b": 102.92,
-   "en": "Forty-five."
+   "en": "Forty-five.",
+   "de": "خمس وأربعون سنة."
   },
   {
    "a": 102.94,
    "b": 104.52,
-   "en": "The shopkeeper retires."
+   "en": "The shopkeeper retires.",
+   "de": "البقال يتقاعد."
   },
   {
    "a": 104.54,
    "b": 105.96,
-   "en": "His son takes over."
+   "en": "His son takes over.",
+   "de": "ابنه يتولى المحل."
   },
   {
    "a": 105.98,
    "b": 106.92,
-   "en": "Same notebook."
+   "en": "Same notebook.",
+   "de": "نفس الدفتر."
   },
   {
    "a": 106.94,
    "b": 108.68,
-   "en": "Your name's still in it."
+   "en": "Your name's still in it.",
+   "de": "واسمك ما زال فيه."
   },
   {
    "a": 108.76,
    "b": 109.86,
-   "en": "Sixty-two."
+   "en": "Sixty-two.",
+   "de": "اثنتان وستون سنة."
   },
   {
    "a": 109.88,
    "b": 111.8,
-   "en": "You don't go out for two days."
+   "en": "You don't go out for two days.",
+   "de": "لا تخرج يومين."
   },
   {
    "a": 111.82,
    "b": 113.66,
-   "en": "The shopkeeper's son notices."
+   "en": "The shopkeeper's son notices.",
+   "de": "ابن البقال يلاحظ."
   },
   {
    "a": 113.68,
    "b": 115.7,
-   "en": "He brings bread to your door."
+   "en": "He brings bread to your door.",
+   "de": "يحمل الخبز إلى بابك."
   },
   {
    "a": 115.8,
    "b": 117.04,
-   "en": "Seventy-five."
+   "en": "Seventy-five.",
+   "de": "خمس وسبعون سنة."
   },
   {
    "a": 117.06,
    "b": 120.22,
-   "en": "On the roof, you teach your grandson to pour tea."
+   "en": "On the roof, you teach your grandson to pour tea.",
+   "de": "على السطح، تعلّم حفيدك صبّ الشاي."
   },
   {
    "a": 120.24,
    "b": 121.14,
-   "en": "No foam?"
+   "en": "No foam?",
+   "de": "لا رغوة؟"
   },
   {
    "a": 121.16,
    "b": 122.38,
-   "en": "Pour it back."
+   "en": "Pour it back.",
+   "de": "أعِده إلى الإبريق."
   },
   {
    "a": 122.5,
    "b": 124.52,
-   "en": "That was your life in Casablanca."
+   "en": "That was your life in Casablanca.",
+   "de": "هذه كانت حياتك في الدار البيضاء."
   },
   {
    "a": 124.54,
    "b": 125.72,
-   "en": "Which country next?"
+   "en": "Which country next?",
+   "de": "أي بلد بعد ذلك؟"
   },
   {
    "a": 125.74,
    "b": 128.24,
-   "en": "Tell us in the comments."
+   "en": "Tell us in the comments.",
+   "de": "أخبرونا في التعليقات."
   }
  ],
  "shots": [

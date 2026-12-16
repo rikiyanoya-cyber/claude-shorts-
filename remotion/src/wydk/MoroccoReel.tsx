@@ -9,7 +9,7 @@ import { INK, CREAM, AMBER, BRICK, SAGE, back, ease, Lab, Big, Roll } from "./ro
 const W = 1080, H = 1920, FPS = 30;
 const GLOBE_LAST = 179;
 export const MA_END = TL.end + .9;
-type Cap = { a: number; b: number; en: string };
+type Cap = { a: number; b: number; en: string; de: string };
 const CAPS = TL.caps as Cap[];
 const SHOTS = (TL.shots as { a: number; b: number; k: string }[]).map((s, i, arr) => ({ ...s, b: i + 1 < arr.length ? arr[i + 1].a : MA_END }));
 const MID: Record<string, number> = {};
@@ -132,9 +132,10 @@ const AgeBadge: React.FC<{ t: number }> = ({ t }) => {
 const Caption: React.FC<{ t: number; y: number }> = ({ t, y }) => {
   const c = CAPS.find((x) => x.a <= t && t < x.b + .05); if (!c) return null;
   const k = t - c.a, al = Math.min(1, k / .08);
-  const es = c.en.length < 26 ? 76 : c.en.length < 48 ? 66 : 56;
+  const es = c.en.length < 26 ? 76 : c.en.length < 48 ? 66 : 56, js = c.de.length < 30 ? 54 : c.de.length < 55 ? 46 : 40;
   return <div style={{ position: "absolute", left: 50, right: 50, ...(y > 1500 ? { bottom: 110 } : { top: y }), textAlign: "center", opacity: al }}>
     <div style={{ fontFamily: "PH", fontSize: es, lineHeight: 1.08, color: CREAM, WebkitTextStroke: `9px ${INK}`, paintOrder: "stroke fill", textShadow: "4px 6px 0 rgba(19,27,26,.7)" }}>{c.en}</div>
+    <div dir="rtl" style={{ marginTop: 12, fontFamily: "AR", fontWeight: 700, fontSize: js, lineHeight: 1.2, color: AMBER, WebkitTextStroke: `8px ${INK}`, paintOrder: "stroke fill", textShadow: "3px 5px 0 rgba(19,27,26,.7)" }}>{c.de}</div>
   </div>;
 };
 
@@ -153,7 +154,7 @@ const ShotView: React.FC<{ i: number; t: number }> = ({ i, t }) => {
 
 const useFonts = () => {
   const [h] = React.useState(() => delayRender("gr-fonts"));
-  React.useEffect(() => { Promise.all([new FontFace("LG", `url(${staticFile("greece/LuckiestGuy.woff2")})`).load(), new FontFace("PH", `url(${staticFile("greece/PatrickHand.woff2")})`).load()]).then((fs) => { fs.forEach((f) => document.fonts.add(f)); continueRender(h); }).catch(() => continueRender(h)); }, [h]);
+  React.useEffect(() => { Promise.all([new FontFace("LG", `url(${staticFile("greece/LuckiestGuy.woff2")})`).load(), new FontFace("PH", `url(${staticFile("greece/PatrickHand.woff2")})`).load(), new FontFace("AR", `url(${staticFile("morocco/ar.woff2")})`, { weight: "700" }).load()]).then((fs) => { fs.forEach((f) => document.fonts.add(f)); continueRender(h); }).catch(() => continueRender(h)); }, [h]);
 };
 
 export const MoroccoReel: React.FC = () => {
