@@ -116,7 +116,7 @@ const Title: React.FC<{ t: number }> = ({ t }) => {
   const [a, b] = TL.title as [number, number]; if (t < a || t >= b) return null;
   const k = t - a, s = back(Math.min(1, k / .4)), al = Math.min(1, (b - t) / .2);
   return <div style={{ position: "absolute", left: 0, right: 0, top: 760, display: "flex", justifyContent: "center", alignItems: "center", gap: 30, opacity: al, transform: `scale(${s}) rotate(${(1 - Math.min(1, k / .4)) * -4}deg)` }}>
-    <Big s={170} c={CREAM} sw={12}>MOROCCO</Big>
+    <Big s={170} c={AMBER} sw={12}>MOROCCO</Big>
     <span style={{ fontFamily: "Noto Color Emoji", fontSize: 150, lineHeight: 1, filter: "drop-shadow(6px 8px 0 rgba(19,27,26,.7))" }}>🇲🇦</span></div>;
 };
 

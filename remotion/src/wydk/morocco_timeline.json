@@ -586,13 +586,141 @@
   }
  ],
  "vids": {
-  "M10": {
-   "src": "morocco/vid/M10.mp4",
+  "M01": {
+   "src": "morocco/vid/M01_h.mp4",
    "trim": [
     0,
-    3.4
+    5.06
+   ],
+   "dur": 5.0
+  },
+  "M02": {
+   "src": "morocco/vid/M02_h.mp4",
+   "trim": [
+    0,
+    5.03
+   ],
+   "dur": 4.3
+  },
+  "M05": {
+   "src": "morocco/vid/M05_h.mp4",
+   "trim": [
+    0,
+    5.03
+   ],
+   "dur": 4.7
+  },
+  "M07": {
+   "src": "morocco/vid/M07_h.mp4",
+   "trim": [
+    0,
+    4.2
+   ],
+   "dur": 5.0
+  },
+  "M08": {
+   "src": "morocco/vid/M08_h.mp4",
+   "trim": [
+    0,
+    5.03
+   ],
+   "dur": 5.0
+  },
+  "M10": {
+   "src": "morocco/vid/M10_h.mp4",
+   "trim": [
+    0,
+    4.0
    ],
    "dur": 4.0
+  },
+  "M11": {
+   "src": "morocco/vid/M11b_h.mp4",
+   "trim": [
+    0,
+    5.03
+   ],
+   "dur": 4.1
+  },
+  "M12": {
+   "src": "morocco/vid/M12_h.mp4",
+   "trim": [
+    0,
+    5.03
+   ],
+   "dur": 4.0
+  },
+  "M15": {
+   "src": "morocco/vid/M15_h.mp4",
+   "trim": [
+    0,
+    5.03
+   ],
+   "dur": 4.3
+  },
+  "M31": {
+   "src": "morocco/vid/M31_h.mp4",
+   "trim": [
+    0,
+    5.03
+   ],
+   "dur": 4.0
+  },
+  "M16": {
+   "src": "morocco/vid/M16_h.mp4",
+   "trim": [
+    0,
+    5.03
+   ],
+   "dur": 4.0
+  },
+  "M22": {
+   "src": "morocco/vid/M22_h.mp4",
+   "trim": [
+    0,
+    5.03
+   ],
+   "dur": 4.7
+  },
+  "M23": {
+   "src": "morocco/vid/M23_h.mp4",
+   "trim": [
+    0,
+    5.03
+   ],
+   "dur": 4.0
+  },
+  "M26": {
+   "src": "morocco/vid/M26_h.mp4",
+   "trim": [
+    0,
+    5.03
+   ],
+   "dur": 4.0
+  },
+  "M27": {
+   "src": "morocco/vid/M27_h.mp4",
+   "trim": [
+    0,
+    5.03
+   ],
+   "dur": 5.0
+  },
+  "M28": {
+   "src": "morocco/vid/M28_h.mp4",
+   "trim": [
+    0,
+    5.03
+   ],
+   "dur": 4.8
+  },
+  "M32": {
+   "src": "morocco/vid/M32_h.mp4",
+   "trim": [
+    0,
+    5.06
+   ],
+   "dur": 4.4
   }
  }
 }
