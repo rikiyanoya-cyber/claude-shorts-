@@ -1,0 +1,598 @@
+{
+ "end": 128.24,
+ "ages": [
+  [
+   6.0,
+   0
+  ],
+  [
+   15.3,
+   5
+  ],
+  [
+   33.9,
+   7
+  ],
+  [
+   44.6,
+   9
+  ],
+  [
+   62.6,
+   12
+  ],
+  [
+   68.5,
+   17
+  ],
+  [
+   79.7,
+   31
+  ],
+  [
+   101.0,
+   45
+  ],
+  [
+   108.6,
+   62
+  ],
+  [
+   115.6,
+   75
+  ]
+ ],
+ "age_end": 122.3,
+ "endcard": 124.3,
+ "title": [
+  3.9,
+  6.0
+ ],
+ "cards": [
+  {
+   "a": 12.2,
+   "b": 14.9,
+   "kind": "c2",
+   "title": "DAY 7 · \"SBOU3\"",
+   "l1": "NAMING DAY",
+   "c": "AMBER",
+   "s": 110,
+   "y": 1450
+  },
+  {
+   "a": 17.6,
+   "b": 19.1,
+   "kind": "num",
+   "title": "BREAD · REFERENCE PRICE",
+   "fr": 0,
+   "to": 1.2,
+   "dec": 2,
+   "pre": "",
+   "suf": " DH",
+   "c": "AMBER",
+   "s": 140,
+   "y": 1380
+  },
+  {
+   "a": 19.4,
+   "b": 21.6,
+   "kind": "c2",
+   "title": "GRANDMA'S MATH",
+   "l1": "1 DIRHAM",
+   "l2": "= 20 RYAL",
+   "c": "BRICK",
+   "s": 104,
+   "y": 1360
+  },
+  {
+   "a": 24.0,
+   "b": 26.3,
+   "kind": "c2",
+   "title": "CORNER-SHOP CREDIT",
+   "l1": "PAY AT",
+   "l2": "MONTH-END",
+   "c": "SAGE",
+   "s": 100,
+   "y": 1400
+  },
+  {
+   "a": 64.6,
+   "b": 66.5,
+   "kind": "c2",
+   "title": "THE FOAM HAS A NAME",
+   "l1": "\"RZA\"",
+   "c": "AMBER",
+   "s": 120,
+   "y": 1420
+  }
+ ],
+ "caps": [
+  {
+   "a": 0.14,
+   "b": 1.86,
+   "en": "Where will you be born today?"
+  },
+  {
+   "a": 1.88,
+   "b": 3.5,
+   "en": "Let's spin the wheel..."
+  },
+  {
+   "a": 3.66,
+   "b": 4.76,
+   "en": "Morocco."
+  },
+  {
+   "a": 4.78,
+   "b": 6.04,
+   "en": "Casablanca."
+  },
+  {
+   "a": 6.06,
+   "b": 8.3,
+   "en": "You're born in Casablanca."
+  },
+  {
+   "a": 8.32,
+   "b": 11.06,
+   "en": "For seven days, only family sees you."
+  },
+  {
+   "a": 11.08,
+   "b": 13.12,
+   "en": "On day seven, you get your name."
+  },
+  {
+   "a": 13.14,
+   "b": 15.3,
+   "en": "The whole street hears it."
+  },
+  {
+   "a": 15.42,
+   "b": 16.36,
+   "en": "Five."
+  },
+  {
+   "a": 16.38,
+   "b": 17.9,
+   "en": "Mum sends you for bread."
+  },
+  {
+   "a": 17.92,
+   "b": 19.3,
+   "en": "One dirham twenty."
+  },
+  {
+   "a": 19.32,
+   "b": 21.74,
+   "en": "Grandma calls it twenty-four ryal."
+  },
+  {
+   "a": 21.76,
+   "b": 26.44,
+   "en": "You come back with bread, no change, and your name in the shopkeeper's notebook."
+  },
+  {
+   "a": 26.46,
+   "b": 29.0,
+   "en": "Mum presses the family mark into the dough."
+  },
+  {
+   "a": 29.02,
+   "b": 30.92,
+   "en": "You carry it to the neighbourhood oven."
+  },
+  {
+   "a": 30.94,
+   "b": 31.84,
+   "en": "No tickets."
+  },
+  {
+   "a": 31.86,
+   "b": 34.0,
+   "en": "The baker never mixes them up."
+  },
+  {
+   "a": 34.14,
+   "b": 34.94,
+   "en": "Seven."
+  },
+  {
+   "a": 34.96,
+   "b": 39.04,
+   "en": "At the women's hammam, a lady looks at you and says, \"Too big.\""
+  },
+  {
+   "a": 39.06,
+   "b": 40.88,
+   "en": "Next week, you go with Dad."
+  },
+  {
+   "a": 40.9,
+   "b": 44.54,
+   "en": "A man scrubs you until grey skin rolls off."
+  },
+  {
+   "a": 44.68,
+   "b": 45.6,
+   "en": "Nine."
+  },
+  {
+   "a": 45.62,
+   "b": 48.78,
+   "en": "One morning a year, kids soak each other with water."
+  },
+  {
+   "a": 48.8,
+   "b": 50.26,
+   "en": "You soak the shopkeeper."
+  },
+  {
+   "a": 50.28,
+   "b": 52.18,
+   "en": "He chases you down the street."
+  },
+  {
+   "a": 52.2,
+   "b": 54.56,
+   "en": "Mum hears about it before you get home."
+  },
+  {
+   "a": 54.6,
+   "b": 56.7,
+   "en": "Summer at Grandma's old house."
+  },
+  {
+   "a": 56.72,
+   "b": 58.38,
+   "en": "Everyone sleeps on the roof."
+  },
+  {
+   "a": 58.4,
+   "b": 60.82,
+   "en": "The neighbours' cooking smell drifts over."
+  },
+  {
+   "a": 60.84,
+   "b": 62.64,
+   "en": "Then a plate does."
+  },
+  {
+   "a": 62.7,
+   "b": 63.58,
+   "en": "Twelve."
+  },
+  {
+   "a": 63.6,
+   "b": 66.42,
+   "en": "Grandpa teaches you to pour tea from up high."
+  },
+  {
+   "a": 66.44,
+   "b": 67.3,
+   "en": "No foam?"
+  },
+  {
+   "a": 67.32,
+   "b": 68.5,
+   "en": "Pour it back."
+  },
+  {
+   "a": 68.64,
+   "b": 69.72,
+   "en": "Seventeen."
+  },
+  {
+   "a": 69.74,
+   "b": 71.88,
+   "en": "You talk to a girl for two minutes."
+  },
+  {
+   "a": 71.9,
+   "b": 74.74,
+   "en": "By dinner, your mum knows her whole family."
+  },
+  {
+   "a": 74.76,
+   "b": 75.86,
+   "en": "Years pass."
+  },
+  {
+   "a": 75.88,
+   "b": 77.4,
+   "en": "Girls come and go."
+  },
+  {
+   "a": 77.42,
+   "b": 79.82,
+   "en": "Mum remembers every family."
+  },
+  {
+   "a": 79.9,
+   "b": 81.0,
+   "en": "Thirty-one."
+  },
+  {
+   "a": 81.02,
+   "b": 84.56,
+   "en": "Your family visits hers with sugar, milk and dates."
+  },
+  {
+   "a": 84.58,
+   "b": 86.44,
+   "en": "Over tea, she says yes."
+  },
+  {
+   "a": 86.46,
+   "b": 88.42,
+   "en": "Her grandmother says it louder."
+  },
+  {
+   "a": 88.44,
+   "b": 90.5,
+   "en": "The wedding starts at ten at night."
+  },
+  {
+   "a": 90.52,
+   "b": 92.4,
+   "en": "Dinner is at two in the morning."
+  },
+  {
+   "a": 92.42,
+   "b": 94.66,
+   "en": "She changes dress five times."
+  },
+  {
+   "a": 94.68,
+   "b": 96.1,
+   "en": "You change once."
+  },
+  {
+   "a": 96.12,
+   "b": 97.14,
+   "en": "A son."
+  },
+  {
+   "a": 97.16,
+   "b": 99.46,
+   "en": "On day seven, you say his name."
+  },
+  {
+   "a": 99.48,
+   "b": 101.7,
+   "en": "The whole street hears it."
+  },
+  {
+   "a": 101.78,
+   "b": 102.92,
+   "en": "Forty-five."
+  },
+  {
+   "a": 102.94,
+   "b": 104.52,
+   "en": "The shopkeeper retires."
+  },
+  {
+   "a": 104.54,
+   "b": 105.96,
+   "en": "His son takes over."
+  },
+  {
+   "a": 105.98,
+   "b": 106.92,
+   "en": "Same notebook."
+  },
+  {
+   "a": 106.94,
+   "b": 108.68,
+   "en": "Your name's still in it."
+  },
+  {
+   "a": 108.76,
+   "b": 109.86,
+   "en": "Sixty-two."
+  },
+  {
+   "a": 109.88,
+   "b": 111.8,
+   "en": "You don't go out for two days."
+  },
+  {
+   "a": 111.82,
+   "b": 113.66,
+   "en": "The shopkeeper's son notices."
+  },
+  {
+   "a": 113.68,
+   "b": 115.7,
+   "en": "He brings bread to your door."
+  },
+  {
+   "a": 115.8,
+   "b": 117.04,
+   "en": "Seventy-five."
+  },
+  {
+   "a": 117.06,
+   "b": 120.22,
+   "en": "On the roof, you teach your grandson to pour tea."
+  },
+  {
+   "a": 120.24,
+   "b": 121.14,
+   "en": "No foam?"
+  },
+  {
+   "a": 121.16,
+   "b": 122.38,
+   "en": "Pour it back."
+  },
+  {
+   "a": 122.5,
+   "b": 124.52,
+   "en": "That was your life in Casablanca."
+  },
+  {
+   "a": 124.54,
+   "b": 125.72,
+   "en": "Which country next?"
+  },
+  {
+   "a": 125.74,
+   "b": 128.24,
+   "en": "Tell us in the comments."
+  }
+ ],
+ "shots": [
+  {
+   "a": 0,
+   "k": "M0"
+  },
+  {
+   "a": 6.0,
+   "k": "M01"
+  },
+  {
+   "a": 11.0,
+   "k": "M02"
+  },
+  {
+   "a": 15.3,
+   "k": "M03"
+  },
+  {
+   "a": 19.2,
+   "k": "M04"
+  },
+  {
+   "a": 21.7,
+   "k": "M05"
+  },
+  {
+   "a": 26.4,
+   "k": "M06"
+  },
+  {
+   "a": 28.9,
+   "k": "M07"
+  },
+  {
+   "a": 33.9,
+   "k": "M08"
+  },
+  {
+   "a": 38.9,
+   "k": "M09"
+  },
+  {
+   "a": 40.6,
+   "k": "M10"
+  },
+  {
+   "a": 44.6,
+   "k": "M11"
+  },
+  {
+   "a": 48.7,
+   "k": "M12"
+  },
+  {
+   "a": 52.7,
+   "k": "M13"
+  },
+  {
+   "a": 54.5,
+   "k": "M14"
+  },
+  {
+   "a": 58.3,
+   "k": "M15"
+  },
+  {
+   "a": 62.6,
+   "k": "M16"
+  },
+  {
+   "a": 66.6,
+   "k": "M17"
+  },
+  {
+   "a": 68.5,
+   "k": "M18"
+  },
+  {
+   "a": 71.8,
+   "k": "M19"
+  },
+  {
+   "a": 74.6,
+   "k": "M20"
+  },
+  {
+   "a": 77.3,
+   "k": "M21"
+  },
+  {
+   "a": 79.7,
+   "k": "M22"
+  },
+  {
+   "a": 84.4,
+   "k": "M23"
+  },
+  {
+   "a": 88.4,
+   "k": "M24"
+  },
+  {
+   "a": 90.4,
+   "k": "M25"
+  },
+  {
+   "a": 92.0,
+   "k": "M26"
+  },
+  {
+   "a": 96.0,
+   "k": "M27"
+  },
+  {
+   "a": 101.0,
+   "k": "M28"
+  },
+  {
+   "a": 105.8,
+   "k": "M29"
+  },
+  {
+   "a": 108.6,
+   "k": "M30"
+  },
+  {
+   "a": 111.6,
+   "k": "M31"
+  },
+  {
+   "a": 115.6,
+   "k": "M32"
+  },
+  {
+   "a": 120.0,
+   "k": "M33"
+  },
+  {
+   "a": 122.3,
+   "k": "M34"
+  }
+ ],
+ "vids": {
+  "M10": {
+   "src": "morocco/vid/M10.mp4",
+   "trim": [
+    0,
+    3.4
+   ],
+   "dur": 4.0
+  }
+ }
+}
