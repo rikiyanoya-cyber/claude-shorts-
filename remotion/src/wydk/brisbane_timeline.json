@@ -1,0 +1,586 @@
+{
+ "end": 112.72,
+ "ages": [
+  [
+   5.5,
+   0
+  ],
+  [
+   14.9,
+   6
+  ],
+  [
+   29.2,
+   11
+  ],
+  [
+   40.3,
+   17
+  ],
+  [
+   51.5,
+   26
+  ],
+  [
+   60.0,
+   32
+  ],
+  [
+   68.6,
+   38
+  ],
+  [
+   79.4,
+   45
+  ],
+  [
+   91.0,
+   52
+  ],
+  [
+   98.6,
+   74
+  ]
+ ],
+ "age_end": 106.7,
+ "endcard": 108.9,
+ "title": [
+  3.4,
+  5.45
+ ],
+ "cards": [
+  {
+   "a": 16.1,
+   "b": 17.65,
+   "kind": "c2",
+   "title": "SUMMER SUNRISE",
+   "l1": "4:46 AM",
+   "c": "AMBER",
+   "s": 130,
+   "y": 540
+  },
+  {
+   "a": 37.0,
+   "b": 40.2,
+   "kind": "num",
+   "title": "MUD ARMY · 2011 FLOOD",
+   "fr": 0,
+   "to": 55000,
+   "dec": 0,
+   "pre": "",
+   "suf": "+",
+   "c": "AMBER",
+   "s": 130,
+   "d": 1.2,
+   "y": 540
+  },
+  {
+   "a": 45.6,
+   "b": 48.8,
+   "kind": "c2",
+   "title": "JACARANDA SEASON",
+   "l1": "OCT – NOV",
+   "c": "AMBER",
+   "s": 120
+  },
+  {
+   "a": 57.4,
+   "b": 59.9,
+   "kind": "c2",
+   "title": "STREETS BEACH ENTRY",
+   "l1": "$0",
+   "c": "SAGE",
+   "s": 150,
+   "y": 610
+  },
+  {
+   "a": 61.8,
+   "b": 63.55,
+   "kind": "c2",
+   "title": "STATE OF ORIGIN",
+   "l1": "QLD vs NSW",
+   "c": "BRICK",
+   "s": 110
+  }
+ ],
+ "caps": [
+  {
+   "a": 0.14,
+   "b": 1.84,
+   "en": "Where will you be born today?",
+   "de": ""
+  },
+  {
+   "a": 1.86,
+   "b": 3.42,
+   "en": "Let's spin the wheel...",
+   "de": ""
+  },
+  {
+   "a": 3.44,
+   "b": 4.54,
+   "en": "Australia.",
+   "de": ""
+  },
+  {
+   "a": 4.56,
+   "b": 5.48,
+   "en": "Brisbane.",
+   "de": ""
+  },
+  {
+   "a": 5.5,
+   "b": 11.84,
+   "en": "You're born in Brisbane, on the north side of a wide brown river the locals call the Brown Snake.",
+   "de": ""
+  },
+  {
+   "a": 11.86,
+   "b": 14.88,
+   "en": "Which side you're from will follow you for life.",
+   "de": ""
+  },
+  {
+   "a": 15.08,
+   "b": 16.04,
+   "en": "Six.",
+   "de": ""
+  },
+  {
+   "a": 16.08,
+   "b": 17.76,
+   "en": "Summer starts early here.",
+   "de": ""
+  },
+  {
+   "a": 17.78,
+   "b": 23.04,
+   "en": "The sun is up before five, so your family is down by the river by seven, before the heat.",
+   "de": ""
+  },
+  {
+   "a": 23.06,
+   "b": 25.46,
+   "en": "A white ibis eyes your sandwich.",
+   "de": ""
+  },
+  {
+   "a": 25.48,
+   "b": 29.32,
+   "en": "Locals call it the bin chicken, and somehow they love it.",
+   "de": ""
+  },
+  {
+   "a": 29.34,
+   "b": 30.24,
+   "en": "Eleven.",
+   "de": ""
+  },
+  {
+   "a": 30.26,
+   "b": 32.58,
+   "en": "The river comes up into your street.",
+   "de": ""
+  },
+  {
+   "a": 32.6,
+   "b": 36.18,
+   "en": "The next morning, thousands of strangers turn up with shovels.",
+   "de": ""
+  },
+  {
+   "a": 36.2,
+   "b": 38.18,
+   "en": "They call it the Mud Army.",
+   "de": ""
+  },
+  {
+   "a": 38.2,
+   "b": 40.4,
+   "en": "Nobody asks which side you're from.",
+   "de": ""
+  },
+  {
+   "a": 40.42,
+   "b": 41.5,
+   "en": "Seventeen.",
+   "de": ""
+  },
+  {
+   "a": 41.52,
+   "b": 45.36,
+   "en": "You study for final exams in the room Dad built under the house.",
+   "de": ""
+  },
+  {
+   "a": 45.38,
+   "b": 49.2,
+   "en": "Outside, the jacarandas turn the whole city purple.",
+   "de": ""
+  },
+  {
+   "a": 49.22,
+   "b": 51.58,
+   "en": "Students call it purple panic.",
+   "de": ""
+  },
+  {
+   "a": 51.64,
+   "b": 52.78,
+   "en": "Twenty-six.",
+   "de": ""
+  },
+  {
+   "a": 52.8,
+   "b": 55.16,
+   "en": "You fall for someone from the southside.",
+   "de": ""
+  },
+  {
+   "a": 55.18,
+   "b": 60.82,
+   "en": "Your first date is a swim at South Bank, a free beach someone built right in the middle of the city.",
+   "de": ""
+  },
+  {
+   "a": 60.84,
+   "b": 62.0,
+   "en": "Thirty-two.",
+   "de": ""
+  },
+  {
+   "a": 62.04,
+   "b": 63.58,
+   "en": "State of Origin night.",
+   "de": ""
+  },
+  {
+   "a": 63.6,
+   "b": 68.94,
+   "en": "Caxton Street turns maroon, and your southside father-in-law hugs you like family.",
+   "de": ""
+  },
+  {
+   "a": 69.0,
+   "b": 70.02,
+   "en": "Thirty-eight.",
+   "de": ""
+  },
+  {
+   "a": 70.04,
+   "b": 73.58,
+   "en": "You buy an old house on stumps with a deep verandah.",
+   "de": ""
+  },
+  {
+   "a": 73.6,
+   "b": 76.76,
+   "en": "In July, it's twenty-two degrees and sunny.",
+   "de": ""
+  },
+  {
+   "a": 76.78,
+   "b": 79.54,
+   "en": "Locals say winter is the real summer.",
+   "de": ""
+  },
+  {
+   "a": 79.56,
+   "b": 80.74,
+   "en": "Forty-five.",
+   "de": ""
+  },
+  {
+   "a": 80.76,
+   "b": 85.32,
+   "en": "Saturday, you grill sausages in a hardware store car park with the other parents.",
+   "de": ""
+  },
+  {
+   "a": 85.34,
+   "b": 87.4,
+   "en": "The money pays for your daughter's sport.",
+   "de": ""
+  },
+  {
+   "a": 87.42,
+   "b": 90.78,
+   "en": "The only argument is onions on top, or underneath.",
+   "de": ""
+  },
+  {
+   "a": 90.82,
+   "b": 91.88,
+   "en": "Fifty-two.",
+   "de": ""
+  },
+  {
+   "a": 91.9,
+   "b": 94.2,
+   "en": "Christmas is thirty-two degrees.",
+   "de": ""
+  },
+  {
+   "a": 94.22,
+   "b": 98.7,
+   "en": "Paper crowns, cold prawns, and everyone in the pool before lunch.",
+   "de": ""
+  },
+  {
+   "a": 98.76,
+   "b": 99.94,
+   "en": "Seventy-four.",
+   "de": ""
+  },
+  {
+   "a": 99.96,
+   "b": 101.88,
+   "en": "Saturday, seven a.m.",
+   "de": ""
+  },
+  {
+   "a": 101.92,
+   "b": 107.04,
+   "en": "You walk last in the free five-kilometre run, so nobody else has to finish last.",
+   "de": ""
+  },
+  {
+   "a": 107.1,
+   "b": 108.96,
+   "en": "That was your life in Brisbane.",
+   "de": ""
+  },
+  {
+   "a": 108.98,
+   "b": 110.18,
+   "en": "Which country next?",
+   "de": ""
+  },
+  {
+   "a": 110.2,
+   "b": 112.72,
+   "en": "Tell us in the comments.",
+   "de": ""
+  }
+ ],
+ "shots": [
+  {
+   "a": 0,
+   "k": "B00"
+  },
+  {
+   "a": 5.5,
+   "k": "B01"
+  },
+  {
+   "a": 10.5,
+   "k": "B02"
+  },
+  {
+   "a": 14.9,
+   "k": "B03"
+  },
+  {
+   "a": 17.7,
+   "k": "B04"
+  },
+  {
+   "a": 22.7,
+   "k": "B05"
+  },
+  {
+   "a": 25.2,
+   "k": "B06"
+  },
+  {
+   "a": 29.2,
+   "k": "B07"
+  },
+  {
+   "a": 32.4,
+   "k": "B08"
+  },
+  {
+   "a": 36.9,
+   "k": "B09"
+  },
+  {
+   "a": 40.3,
+   "k": "B10"
+  },
+  {
+   "a": 45.2,
+   "k": "B11"
+  },
+  {
+   "a": 48.9,
+   "k": "B12"
+  },
+  {
+   "a": 51.5,
+   "k": "B13"
+  },
+  {
+   "a": 55.0,
+   "k": "B14"
+  },
+  {
+   "a": 60.0,
+   "k": "B15"
+  },
+  {
+   "a": 63.6,
+   "k": "B16"
+  },
+  {
+   "a": 68.6,
+   "k": "B17"
+  },
+  {
+   "a": 73.4,
+   "k": "B18"
+  },
+  {
+   "a": 76.6,
+   "k": "B19"
+  },
+  {
+   "a": 79.4,
+   "k": "B20"
+  },
+  {
+   "a": 84.3,
+   "k": "B21"
+  },
+  {
+   "a": 87.0,
+   "k": "B22"
+  },
+  {
+   "a": 91.0,
+   "k": "B23"
+  },
+  {
+   "a": 94.0,
+   "k": "B24"
+  },
+  {
+   "a": 98.6,
+   "k": "B25"
+  },
+  {
+   "a": 101.7,
+   "k": "B26"
+  },
+  {
+   "a": 106.7,
+   "k": "B27"
+  }
+ ],
+ "vids": {
+  "B01": {
+   "src": "brisbane/vid/B01_h.mp4",
+   "trim": [
+    0,
+    5.04
+   ],
+   "dur": 5.0
+  },
+  "B02": {
+   "src": "brisbane/vid/B02_h.mp4",
+   "trim": [
+    0,
+    5.04
+   ],
+   "dur": 4.4
+  },
+  "B04": {
+   "src": "brisbane/vid/B04_h.mp4",
+   "trim": [
+    0,
+    5.04
+   ],
+   "dur": 5.0
+  },
+  "B06": {
+   "src": "brisbane/vid/B06_h.mp4",
+   "trim": [
+    0,
+    4.6
+   ],
+   "dur": 4.0
+  },
+  "B08": {
+   "src": "brisbane/vid/B08_h.mp4",
+   "trim": [
+    0,
+    5.04
+   ],
+   "dur": 4.5
+  },
+  "B10": {
+   "src": "brisbane/vid/B10_h.mp4",
+   "trim": [
+    0,
+    5.04
+   ],
+   "dur": 4.9
+  },
+  "B14": {
+   "src": "brisbane/vid/B14_h.mp4",
+   "trim": [
+    0,
+    5.04
+   ],
+   "dur": 5.0
+  },
+  "B16": {
+   "src": "brisbane/vid/B16_h.mp4",
+   "trim": [
+    0,
+    5.04
+   ],
+   "dur": 5.0
+  },
+  "B17": {
+   "src": "brisbane/vid/B17_h.mp4",
+   "trim": [
+    0,
+    5.04
+   ],
+   "dur": 4.8
+  },
+  "B20": {
+   "src": "brisbane/vid/B20_h.mp4",
+   "trim": [
+    0,
+    5.04
+   ],
+   "dur": 4.9
+  },
+  "B22": {
+   "src": "brisbane/vid/B22_h.mp4",
+   "trim": [
+    0,
+    4.6
+   ],
+   "dur": 4.0
+  },
+  "B24": {
+   "src": "brisbane/vid/B24_h.mp4",
+   "trim": [
+    0,
+    5.04
+   ],
+   "dur": 4.6
+  },
+  "B26": {
+   "src": "brisbane/vid/B26_h.mp4",
+   "trim": [
+    0,
+    5.04
+   ],
+   "dur": 5.0
+  }
+ }
+}
