@@ -1,0 +1,763 @@
+{
+ "end": 118.1,
+ "ages": [
+  [
+   5.5,
+   0
+  ],
+  [
+   16.36,
+   7
+  ],
+  [
+   24.76,
+   19
+  ],
+  [
+   32.96,
+   24
+  ],
+  [
+   49.38,
+   29
+  ],
+  [
+   61.4,
+   36
+  ],
+  [
+   69.3,
+   43
+  ],
+  [
+   80.66,
+   52
+  ],
+  [
+   87.62,
+   58
+  ],
+  [
+   95.14,
+   66
+  ],
+  [
+   103.48,
+   75
+  ]
+ ],
+ "age_end": 112.44,
+ "endcard": 114.3,
+ "title": [
+  3.62,
+  5.45
+ ],
+ "cards": [
+  {
+   "a": 8.5,
+   "b": 9.75,
+   "kind": "c2",
+   "title": "HOSPITAL BILL",
+   "l1": "$0",
+   "c": "SAGE",
+   "s": 160,
+   "y": 1330
+  },
+  {
+   "a": 26.0,
+   "b": 27.25,
+   "kind": "c2",
+   "title": "COLLEGE TUITION",
+   "l1": "$0",
+   "c": "SAGE",
+   "s": 160,
+   "y": 1360
+  },
+  {
+   "a": 34.0,
+   "b": 35.25,
+   "kind": "c2",
+   "title": "MOVING DAY",
+   "l1": "JULY 1",
+   "c": "AMBER",
+   "s": 140,
+   "y": 1360
+  },
+  {
+   "a": 43.3,
+   "b": 45.38,
+   "kind": "num",
+   "title": "HER RENT · MONTH",
+   "fr": 0,
+   "to": 1950,
+   "dec": 0,
+   "pre": "$",
+   "suf": "",
+   "c": "BRICK",
+   "s": 140,
+   "d": 1.0,
+   "y": 640
+  },
+  {
+   "a": 46.3,
+   "b": 48.6,
+   "kind": "num",
+   "title": "DOWNSTAIRS · MONTH",
+   "fr": 1950,
+   "to": 600,
+   "dec": 0,
+   "pre": "$",
+   "suf": "",
+   "c": "SAGE",
+   "s": 140,
+   "d": 1.0,
+   "y": 620
+  },
+  {
+   "a": 56.3,
+   "b": 59.35,
+   "kind": "c2",
+   "title": "DAYCARE · DAY",
+   "l1": "UNDER $10",
+   "c": "SAGE",
+   "s": 120,
+   "y": 1360
+  },
+  {
+   "a": 91.6,
+   "b": 94.0,
+   "kind": "num",
+   "title": "CHEAPEST PLAYOFF SEAT",
+   "fr": 0,
+   "to": 450,
+   "dec": 0,
+   "pre": "$",
+   "suf": "",
+   "c": "BRICK",
+   "s": 140,
+   "d": 1.0,
+   "y": 590
+  },
+  {
+   "a": 106.5,
+   "b": 108.3,
+   "kind": "c2",
+   "title": "CANADIAN TIRE MONEY",
+   "l1": "40 YEARS",
+   "c": "BRICK",
+   "s": 120,
+   "y": 1340
+  }
+ ],
+ "caps": [
+  {
+   "a": 0.14,
+   "b": 1.8,
+   "en": "Where will you be born today?",
+   "de": ""
+  },
+  {
+   "a": 1.82,
+   "b": 3.58,
+   "en": "Let's spin the wheel...",
+   "de": ""
+  },
+  {
+   "a": 3.62,
+   "b": 4.48,
+   "en": "Canada.",
+   "de": ""
+  },
+  {
+   "a": 4.5,
+   "b": 5.48,
+   "en": "Montreal.",
+   "de": ""
+  },
+  {
+   "a": 5.5,
+   "b": 7.34,
+   "en": "You're born in Montreal.",
+   "de": ""
+  },
+  {
+   "a": 7.36,
+   "b": 8.52,
+   "en": "Hospital bill:",
+   "de": ""
+  },
+  {
+   "a": 8.54,
+   "b": 9.8,
+   "en": "zero dollars.",
+   "de": ""
+  },
+  {
+   "a": 9.82,
+   "b": 12.1,
+   "en": "Your first home is a \"four and a half\":",
+   "de": ""
+  },
+  {
+   "a": 12.12,
+   "b": 14.38,
+   "en": "two bedrooms, a kitchen, a living room.",
+   "de": ""
+  },
+  {
+   "a": 14.4,
+   "b": 16.34,
+   "en": "The half is the bathroom.",
+   "de": ""
+  },
+  {
+   "a": 16.36,
+   "b": 17.1,
+   "en": "Seven.",
+   "de": ""
+  },
+  {
+   "a": 17.12,
+   "b": 19.08,
+   "en": "Breakfast is your French lesson.",
+   "de": ""
+  },
+  {
+   "a": 19.1,
+   "b": 20.78,
+   "en": "Turn the cereal box around:",
+   "de": ""
+  },
+  {
+   "a": 20.8,
+   "b": 22.8,
+   "en": "same cereal, other language.",
+   "de": ""
+  },
+  {
+   "a": 22.82,
+   "b": 24.74,
+   "en": "The milk comes in a bag.",
+   "de": ""
+  },
+  {
+   "a": 24.76,
+   "b": 25.72,
+   "en": "Nineteen.",
+   "de": ""
+  },
+  {
+   "a": 25.74,
+   "b": 27.26,
+   "en": "College is free.",
+   "de": ""
+  },
+  {
+   "a": 27.28,
+   "b": 29.94,
+   "en": "So your money goes on poutine at three a.m.",
+   "de": ""
+  },
+  {
+   "a": 29.96,
+   "b": 32.94,
+   "en": "The cheese has to squeak, or the night doesn't count.",
+   "de": ""
+  },
+  {
+   "a": 32.96,
+   "b": 33.98,
+   "en": "Twenty-four.",
+   "de": ""
+  },
+  {
+   "a": 34.0,
+   "b": 35.28,
+   "en": "July first.",
+   "de": ""
+  },
+  {
+   "a": 35.3,
+   "b": 37.76,
+   "en": "The rest of Canada celebrates Canada Day.",
+   "de": ""
+  },
+  {
+   "a": 37.78,
+   "b": 39.68,
+   "en": "Montreal moves house.",
+   "de": ""
+  },
+  {
+   "a": 39.7,
+   "b": 43.18,
+   "en": "You and a stranger grab the same free sofa on the sidewalk.",
+   "de": ""
+  },
+  {
+   "a": 43.2,
+   "b": 43.9,
+   "en": "Her rent:",
+   "de": ""
+  },
+  {
+   "a": 43.92,
+   "b": 45.42,
+   "en": "almost two thousand.",
+   "de": ""
+  },
+  {
+   "a": 45.44,
+   "b": 47.9,
+   "en": "The old lady downstairs pays six hundred.",
+   "de": ""
+  },
+  {
+   "a": 47.92,
+   "b": 49.36,
+   "en": "She's never leaving.",
+   "de": ""
+  },
+  {
+   "a": 49.38,
+   "b": 50.42,
+   "en": "Twenty-nine.",
+   "de": ""
+  },
+  {
+   "a": 50.44,
+   "b": 51.5,
+   "en": "A baby.",
+   "de": ""
+  },
+  {
+   "a": 51.52,
+   "b": 52.86,
+   "en": "You never marry.",
+   "de": ""
+  },
+  {
+   "a": 52.88,
+   "b": 55.22,
+   "en": "Here, four in ten couples don't.",
+   "de": ""
+  },
+  {
+   "a": 55.24,
+   "b": 56.0,
+   "en": "Daycare:",
+   "de": ""
+  },
+  {
+   "a": 56.02,
+   "b": 57.64,
+   "en": "under ten dollars a day.",
+   "de": ""
+  },
+  {
+   "a": 57.66,
+   "b": 59.4,
+   "en": "You sign up before he's born.",
+   "de": ""
+  },
+  {
+   "a": 59.42,
+   "b": 61.38,
+   "en": "The spot opens when he's four.",
+   "de": ""
+  },
+  {
+   "a": 61.4,
+   "b": 62.48,
+   "en": "Thirty-six.",
+   "de": ""
+  },
+  {
+   "a": 62.5,
+   "b": 64.12,
+   "en": "A coffee and a muffin.",
+   "de": ""
+  },
+  {
+   "a": 64.14,
+   "b": 67.16,
+   "en": "The card machine suggests a twenty-five percent tip.",
+   "de": ""
+  },
+  {
+   "a": 67.18,
+   "b": 69.28,
+   "en": "You press it, and say sorry.",
+   "de": ""
+  },
+  {
+   "a": 69.3,
+   "b": 70.42,
+   "en": "Forty-three.",
+   "de": ""
+  },
+  {
+   "a": 70.44,
+   "b": 73.8,
+   "en": "One pole, five parking signs, three arrows.",
+   "de": ""
+  },
+  {
+   "a": 73.82,
+   "b": 75.96,
+   "en": "You park, and get a ticket anyway.",
+   "de": ""
+  },
+  {
+   "a": 75.98,
+   "b": 80.64,
+   "en": "The orange cone next to your car has been there so long, your son calls it Uncle.",
+   "de": ""
+  },
+  {
+   "a": 80.66,
+   "b": 81.7,
+   "en": "Fifty-two.",
+   "de": ""
+  },
+  {
+   "a": 81.72,
+   "b": 84.16,
+   "en": "You finally get a family doctor.",
+   "de": ""
+  },
+  {
+   "a": 84.18,
+   "b": 86.02,
+   "en": "You signed up when your son was born.",
+   "de": ""
+  },
+  {
+   "a": 86.04,
+   "b": 87.6,
+   "en": "He's on the list now too.",
+   "de": ""
+  },
+  {
+   "a": 87.62,
+   "b": 88.58,
+   "en": "Fifty-eight.",
+   "de": ""
+  },
+  {
+   "a": 88.6,
+   "b": 90.9,
+   "en": "The cheapest Canadiens playoff ticket:",
+   "de": ""
+  },
+  {
+   "a": 90.92,
+   "b": 92.86,
+   "en": "four hundred and fifty dollars.",
+   "de": ""
+  },
+  {
+   "a": 92.88,
+   "b": 93.8,
+   "en": "They lose.",
+   "de": ""
+  },
+  {
+   "a": 93.82,
+   "b": 95.12,
+   "en": "You buy another one.",
+   "de": ""
+  },
+  {
+   "a": 95.14,
+   "b": 96.32,
+   "en": "Sixty-six.",
+   "de": ""
+  },
+  {
+   "a": 96.34,
+   "b": 97.48,
+   "en": "You retire.",
+   "de": ""
+  },
+  {
+   "a": 97.5,
+   "b": 99.14,
+   "en": "Winters in Florida.",
+   "de": ""
+  },
+  {
+   "a": 99.16,
+   "b": 101.08,
+   "en": "Six months minus one day.",
+   "de": ""
+  },
+  {
+   "a": 101.1,
+   "b": 103.46,
+   "en": "A day longer, and you lose your health card.",
+   "de": ""
+  },
+  {
+   "a": 103.48,
+   "b": 104.64,
+   "en": "Seventy-five.",
+   "de": ""
+  },
+  {
+   "a": 104.66,
+   "b": 109.02,
+   "en": "Clearing the kitchen drawer, you find forty years of Canadian Tire money.",
+   "de": ""
+  },
+  {
+   "a": 109.04,
+   "b": 110.42,
+   "en": "Nobody ever spent it.",
+   "de": ""
+  },
+  {
+   "a": 110.44,
+   "b": 112.38,
+   "en": "You leave it to the grandkids.",
+   "de": ""
+  },
+  {
+   "a": 112.44,
+   "b": 114.4,
+   "en": "That was your life in Montreal.",
+   "de": ""
+  },
+  {
+   "a": 114.42,
+   "b": 115.58,
+   "en": "Which country next?",
+   "de": ""
+  },
+  {
+   "a": 115.6,
+   "b": 118.1,
+   "en": "Tell us in the comments.",
+   "de": ""
+  }
+ ],
+ "shots": [
+  {
+   "a": 0,
+   "k": "M00"
+  },
+  {
+   "a": 5.5,
+   "k": "M01a"
+  },
+  {
+   "a": 6.933,
+   "k": "M01b"
+  },
+  {
+   "a": 8.367,
+   "k": "M01"
+  },
+  {
+   "a": 9.8,
+   "k": "M02"
+  },
+  {
+   "a": 14.4,
+   "k": "M03"
+  },
+  {
+   "a": 16.36,
+   "k": "M04"
+  },
+  {
+   "a": 19.1,
+   "k": "M05a"
+  },
+  {
+   "a": 20.333,
+   "k": "M05b"
+  },
+  {
+   "a": 21.567,
+   "k": "M05"
+  },
+  {
+   "a": 22.8,
+   "k": "M06"
+  },
+  {
+   "a": 24.76,
+   "k": "M07"
+  },
+  {
+   "a": 27.3,
+   "k": "M08"
+  },
+  {
+   "a": 29.96,
+   "k": "M09a"
+  },
+  {
+   "a": 31.46,
+   "k": "M09"
+  },
+  {
+   "a": 32.96,
+   "k": "M10"
+  },
+  {
+   "a": 35.3,
+   "k": "M11a"
+  },
+  {
+   "a": 36.767,
+   "k": "M11b"
+  },
+  {
+   "a": 38.233,
+   "k": "M11"
+  },
+  {
+   "a": 39.7,
+   "k": "M12a"
+  },
+  {
+   "a": 41.45,
+   "k": "M12"
+  },
+  {
+   "a": 43.2,
+   "k": "M13"
+  },
+  {
+   "a": 45.44,
+   "k": "M14a"
+  },
+  {
+   "a": 47.41,
+   "k": "M14"
+  },
+  {
+   "a": 49.38,
+   "k": "M15"
+  },
+  {
+   "a": 52.88,
+   "k": "M16"
+  },
+  {
+   "a": 55.24,
+   "k": "M17"
+  },
+  {
+   "a": 59.42,
+   "k": "M18"
+  },
+  {
+   "a": 61.4,
+   "k": "M19"
+  },
+  {
+   "a": 64.14,
+   "k": "M20a"
+  },
+  {
+   "a": 65.86,
+   "k": "M20b"
+  },
+  {
+   "a": 67.58,
+   "k": "M20"
+  },
+  {
+   "a": 69.3,
+   "k": "M21a"
+  },
+  {
+   "a": 70.807,
+   "k": "M21b"
+  },
+  {
+   "a": 72.313,
+   "k": "M21"
+  },
+  {
+   "a": 73.82,
+   "k": "M22"
+  },
+  {
+   "a": 75.98,
+   "k": "M23a"
+  },
+  {
+   "a": 77.54,
+   "k": "M23b"
+  },
+  {
+   "a": 79.1,
+   "k": "M23"
+  },
+  {
+   "a": 80.66,
+   "k": "M24"
+  },
+  {
+   "a": 84.18,
+   "k": "M25"
+  },
+  {
+   "a": 87.62,
+   "k": "M26"
+  },
+  {
+   "a": 90.9,
+   "k": "M27a"
+  },
+  {
+   "a": 92.313,
+   "k": "M27"
+  },
+  {
+   "a": 93.727,
+   "k": "M27b"
+  },
+  {
+   "a": 95.14,
+   "k": "M28"
+  },
+  {
+   "a": 99.16,
+   "k": "M29a"
+  },
+  {
+   "a": 100.6,
+   "k": "M29b"
+  },
+  {
+   "a": 102.04,
+   "k": "M29"
+  },
+  {
+   "a": 103.48,
+   "k": "M30a"
+  },
+  {
+   "a": 105.1,
+   "k": "M30b"
+  },
+  {
+   "a": 106.72,
+   "k": "M30"
+  },
+  {
+   "a": 108.34,
+   "k": "M31"
+  },
+  {
+   "a": 112.44,
+   "k": "M32"
+  }
+ ],
+ "vids": {}
+}
