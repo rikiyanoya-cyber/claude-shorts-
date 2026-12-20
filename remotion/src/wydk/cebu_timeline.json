@@ -1,0 +1,691 @@
+{
+ "end": 128.4,
+ "ages": [
+  [
+   5.5,
+   0
+  ],
+  [
+   13.3,
+   5
+  ],
+  [
+   21.6,
+   7
+  ],
+  [
+   28.3,
+   9
+  ],
+  [
+   39.2,
+   12
+  ],
+  [
+   49.1,
+   17
+  ],
+  [
+   68.8,
+   22
+  ],
+  [
+   79.6,
+   30
+  ],
+  [
+   87.6,
+   32
+  ],
+  [
+   98.3,
+   49
+  ],
+  [
+   107.4,
+   58
+  ],
+  [
+   114.9,
+   72
+  ]
+ ],
+ "age_end": 124.3,
+ "endcard": 126.0,
+ "title": [
+  3.46,
+  5.45
+ ],
+ "cards": [
+  {
+   "a": 32.4,
+   "b": 34.3,
+   "kind": "c2",
+   "title": "JEEPNEY RIDE",
+   "l1": "14 PESOS",
+   "c": "SAGE",
+   "s": 140,
+   "y": 1340
+  },
+  {
+   "a": 43.4,
+   "b": 45.1,
+   "kind": "c2",
+   "title": "CHRISTMAS SEASON",
+   "l1": "SEPT - DEC",
+   "c": "BRICK",
+   "s": 130,
+   "y": 1340
+  },
+  {
+   "a": 66.9,
+   "b": 68.75,
+   "kind": "num",
+   "title": "VIDEOKE SCORE",
+   "fr": 0,
+   "to": 98,
+   "dec": 0,
+   "pre": "",
+   "suf": "",
+   "c": "AMBER",
+   "s": 170,
+   "d": 0.9,
+   "y": 1560
+  },
+  {
+   "a": 72.3,
+   "b": 74.3,
+   "kind": "c2",
+   "title": "BOX BY SEA",
+   "l1": "45-75 DAYS",
+   "c": "SAGE",
+   "s": 130,
+   "y": 620
+  },
+  {
+   "a": 102.1,
+   "b": 104.5,
+   "kind": "c2",
+   "title": "THE DEBUT",
+   "l1": "18 ROSES",
+   "c": "BRICK",
+   "s": 140,
+   "y": 1340
+  }
+ ],
+ "caps": [
+  {
+   "a": 0.14,
+   "b": 1.78,
+   "en": "Where will you be born today?",
+   "de": ""
+  },
+  {
+   "a": 1.8,
+   "b": 3.32,
+   "en": "Let's spin the wheel...",
+   "de": ""
+  },
+  {
+   "a": 3.46,
+   "b": 4.7,
+   "en": "the Philippines.",
+   "de": ""
+  },
+  {
+   "a": 4.72,
+   "b": 5.54,
+   "en": "Cebu.",
+   "de": ""
+  },
+  {
+   "a": 5.56,
+   "b": 7.26,
+   "en": "You're born in Cebu.",
+   "de": ""
+  },
+  {
+   "a": 7.28,
+   "b": 9.66,
+   "en": "You're named Jose, after your dad.",
+   "de": ""
+  },
+  {
+   "a": 9.68,
+   "b": 11.82,
+   "en": "Nobody will ever call you Jose.",
+   "de": ""
+  },
+  {
+   "a": 11.84,
+   "b": 13.1,
+   "en": "You're Jun-Jun.",
+   "de": ""
+  },
+  {
+   "a": 13.38,
+   "b": 14.36,
+   "en": "Five.",
+   "de": ""
+  },
+  {
+   "a": 14.5,
+   "b": 18.28,
+   "en": "Every grown-up you meet, you take their hand and press it to your forehead.",
+   "de": ""
+  },
+  {
+   "a": 18.3,
+   "b": 21.34,
+   "en": "At a family party, that's forty foreheads.",
+   "de": ""
+  },
+  {
+   "a": 21.64,
+   "b": 22.46,
+   "en": "Seven.",
+   "de": ""
+  },
+  {
+   "a": 22.48,
+   "b": 25.9,
+   "en": "The corner store sells shampoo one wash at a time.",
+   "de": ""
+  },
+  {
+   "a": 25.92,
+   "b": 28.08,
+   "en": "You've never seen a full bottle.",
+   "de": ""
+  },
+  {
+   "a": 28.34,
+   "b": 29.2,
+   "en": "Nine.",
+   "de": ""
+  },
+  {
+   "a": 29.22,
+   "b": 31.92,
+   "en": "On the jeepney, you hand your coins to a stranger.",
+   "de": ""
+  },
+  {
+   "a": 31.94,
+   "b": 33.86,
+   "en": "She passes them to another stranger.",
+   "de": ""
+  },
+  {
+   "a": 33.88,
+   "b": 35.24,
+   "en": "They reach the driver.",
+   "de": ""
+  },
+  {
+   "a": 35.26,
+   "b": 37.38,
+   "en": "Your change comes back the same way.",
+   "de": ""
+  },
+  {
+   "a": 37.4,
+   "b": 39.12,
+   "en": "Nobody keeps a peso.",
+   "de": ""
+  },
+  {
+   "a": 39.32,
+   "b": 40.18,
+   "en": "Twelve.",
+   "de": ""
+  },
+  {
+   "a": 40.2,
+   "b": 41.56,
+   "en": "September first.",
+   "de": ""
+  },
+  {
+   "a": 41.58,
+   "b": 43.12,
+   "en": "Thirty-two degrees.",
+   "de": ""
+  },
+  {
+   "a": 43.14,
+   "b": 45.24,
+   "en": "The mall starts playing Christmas songs.",
+   "de": ""
+  },
+  {
+   "a": 45.26,
+   "b": 48.96,
+   "en": "By December, even the security guard knows every word.",
+   "de": ""
+  },
+  {
+   "a": 49.2,
+   "b": 50.28,
+   "en": "Seventeen.",
+   "de": ""
+  },
+  {
+   "a": 50.3,
+   "b": 51.34,
+   "en": "Fiesta.",
+   "de": ""
+  },
+  {
+   "a": 51.36,
+   "b": 54.02,
+   "en": "Your cousin from Manila asks for lechon sauce.",
+   "de": ""
+  },
+  {
+   "a": 54.04,
+   "b": 56.08,
+   "en": "The whole table goes quiet.",
+   "de": ""
+  },
+  {
+   "a": 56.1,
+   "b": 57.88,
+   "en": "Grandma puts down her fork.",
+   "de": ""
+  },
+  {
+   "a": 57.9,
+   "b": 60.36,
+   "en": "In Cebu, the pig doesn't need help.",
+   "de": ""
+  },
+  {
+   "a": 60.38,
+   "b": 62.46,
+   "en": "The videoke mic comes to you.",
+   "de": ""
+  },
+  {
+   "a": 62.48,
+   "b": 65.3,
+   "en": "Saying no is ruder than singing badly.",
+   "de": ""
+  },
+  {
+   "a": 65.32,
+   "b": 66.46,
+   "en": "You sing badly.",
+   "de": ""
+  },
+  {
+   "a": 66.48,
+   "b": 68.68,
+   "en": "The machine gives you ninety-eight.",
+   "de": ""
+  },
+  {
+   "a": 68.9,
+   "b": 69.98,
+   "en": "Twenty-two.",
+   "de": ""
+  },
+  {
+   "a": 70.0,
+   "b": 71.64,
+   "en": "Your sister moves abroad.",
+   "de": ""
+  },
+  {
+   "a": 71.66,
+   "b": 74.48,
+   "en": "At Christmas, a giant box arrives by ship.",
+   "de": ""
+  },
+  {
+   "a": 74.5,
+   "b": 77.18,
+   "en": "Inside: chocolate, socks, soap...",
+   "de": ""
+  },
+  {
+   "a": 77.2,
+   "b": 79.38,
+   "en": "and a full bottle of shampoo.",
+   "de": ""
+  },
+  {
+   "a": 79.68,
+   "b": 80.5,
+   "en": "Thirty.",
+   "de": ""
+  },
+  {
+   "a": 80.52,
+   "b": 81.6,
+   "en": "A baby.",
+   "de": ""
+  },
+  {
+   "a": 81.62,
+   "b": 83.32,
+   "en": "You pick twelve godparents.",
+   "de": ""
+  },
+  {
+   "a": 83.34,
+   "b": 85.72,
+   "en": "That's twelve gifts every Christmas.",
+   "de": ""
+  },
+  {
+   "a": 85.74,
+   "b": 87.42,
+   "en": "And twelve foreheads.",
+   "de": ""
+  },
+  {
+   "a": 87.66,
+   "b": 88.68,
+   "en": "Thirty-two.",
+   "de": ""
+  },
+  {
+   "a": 88.7,
+   "b": 90.7,
+   "en": "Christmas Eve, midnight.",
+   "de": ""
+  },
+  {
+   "a": 90.72,
+   "b": 93.68,
+   "en": "Your sister joins on a phone propped against the rice cooker.",
+   "de": ""
+  },
+  {
+   "a": 93.7,
+   "b": 95.6,
+   "en": "She's eating breakfast in Chicago.",
+   "de": ""
+  },
+  {
+   "a": 95.62,
+   "b": 98.1,
+   "en": "Somebody keeps asking, \"Can you hear us?\"",
+   "de": ""
+  },
+  {
+   "a": 98.44,
+   "b": 99.48,
+   "en": "Forty-nine.",
+   "de": ""
+  },
+  {
+   "a": 99.5,
+   "b": 101.52,
+   "en": "Your daughter turns eighteen.",
+   "de": ""
+  },
+  {
+   "a": 101.54,
+   "b": 102.92,
+   "en": "Eighteen roses:",
+   "de": ""
+  },
+  {
+   "a": 102.94,
+   "b": 104.74,
+   "en": "eighteen men dance with her.",
+   "de": ""
+  },
+  {
+   "a": 104.76,
+   "b": 105.82,
+   "en": "You go first.",
+   "de": ""
+  },
+  {
+   "a": 105.84,
+   "b": 107.3,
+   "en": "You take your time.",
+   "de": ""
+  },
+  {
+   "a": 107.54,
+   "b": 108.58,
+   "en": "Fifty-eight.",
+   "de": ""
+  },
+  {
+   "a": 108.6,
+   "b": 110.48,
+   "en": "Now you're the godfather.",
+   "de": ""
+  },
+  {
+   "a": 110.5,
+   "b": 114.72,
+   "en": "On Christmas Day, kids you've never met know exactly where you live.",
+   "de": ""
+  },
+  {
+   "a": 115.0,
+   "b": 116.14,
+   "en": "Seventy-two.",
+   "de": ""
+  },
+  {
+   "a": 116.16,
+   "b": 119.32,
+   "en": "On the jeepney, your coins go hand to hand to the driver.",
+   "de": ""
+  },
+  {
+   "a": 119.34,
+   "b": 120.56,
+   "en": "Your grandson shouts:",
+   "de": ""
+  },
+  {
+   "a": 120.58,
+   "b": 122.14,
+   "en": "\"Lugar lang, Manong!\"",
+   "de": ""
+  },
+  {
+   "a": 122.16,
+   "b": 124.16,
+   "en": "It means: right here's fine.",
+   "de": ""
+  },
+  {
+   "a": 124.3,
+   "b": 126.08,
+   "en": "That was your life in Cebu.",
+   "de": ""
+  },
+  {
+   "a": 126.1,
+   "b": 127.24,
+   "en": "Which country next?",
+   "de": ""
+  },
+  {
+   "a": 127.26,
+   "b": 128.4,
+   "en": "Tell us in the comments.",
+   "de": ""
+  }
+ ],
+ "shots": [
+  {
+   "a": 0,
+   "k": "C00"
+  },
+  {
+   "a": 5.5,
+   "k": "C01"
+  },
+  {
+   "a": 7.2,
+   "k": "C02"
+  },
+  {
+   "a": 9.6,
+   "k": "C03"
+  },
+  {
+   "a": 13.3,
+   "k": "C04"
+  },
+  {
+   "a": 15.9,
+   "k": "C05"
+  },
+  {
+   "a": 18.2,
+   "k": "C06"
+  },
+  {
+   "a": 21.6,
+   "k": "C07"
+  },
+  {
+   "a": 25.8,
+   "k": "C08"
+  },
+  {
+   "a": 28.3,
+   "k": "C09"
+  },
+  {
+   "a": 31.9,
+   "k": "C10"
+  },
+  {
+   "a": 35.2,
+   "k": "C11"
+  },
+  {
+   "a": 39.2,
+   "k": "C12"
+  },
+  {
+   "a": 43.1,
+   "k": "C13"
+  },
+  {
+   "a": 45.2,
+   "k": "C14"
+  },
+  {
+   "a": 49.1,
+   "k": "C15"
+  },
+  {
+   "a": 51.3,
+   "k": "C16"
+  },
+  {
+   "a": 54.0,
+   "k": "C17"
+  },
+  {
+   "a": 57.8,
+   "k": "C18"
+  },
+  {
+   "a": 60.3,
+   "k": "C19"
+  },
+  {
+   "a": 62.4,
+   "k": "C20"
+  },
+  {
+   "a": 66.4,
+   "k": "C21"
+  },
+  {
+   "a": 68.8,
+   "k": "C22"
+  },
+  {
+   "a": 71.6,
+   "k": "C23"
+  },
+  {
+   "a": 74.4,
+   "k": "C24"
+  },
+  {
+   "a": 77.1,
+   "k": "C25"
+  },
+  {
+   "a": 79.6,
+   "k": "C26"
+  },
+  {
+   "a": 81.5,
+   "k": "C27"
+  },
+  {
+   "a": 85.6,
+   "k": "C28"
+  },
+  {
+   "a": 87.6,
+   "k": "C29"
+  },
+  {
+   "a": 90.6,
+   "k": "C30"
+  },
+  {
+   "a": 93.6,
+   "k": "C31"
+  },
+  {
+   "a": 95.5,
+   "k": "C32"
+  },
+  {
+   "a": 98.3,
+   "k": "C33"
+  },
+  {
+   "a": 101.4,
+   "k": "C34"
+  },
+  {
+   "a": 104.6,
+   "k": "C35"
+  },
+  {
+   "a": 107.4,
+   "k": "C36"
+  },
+  {
+   "a": 110.4,
+   "k": "C37"
+  },
+  {
+   "a": 114.9,
+   "k": "C38"
+  },
+  {
+   "a": 119.2,
+   "k": "C39"
+  },
+  {
+   "a": 122.0,
+   "k": "C40"
+  },
+  {
+   "a": 124.3,
+   "k": "C41"
+  }
+ ],
+ "vids": {}
+}
