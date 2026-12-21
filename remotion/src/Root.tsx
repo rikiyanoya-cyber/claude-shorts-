@@ -33,6 +33,7 @@ import { MoroccoReel, MA_END } from "./wydk/MoroccoReel";
 import { BrisbaneReel, BR_END } from "./wydk/BrisbaneReel";
 import { MontrealReel, MO_END } from "./wydk/MontrealReel";
 import { CebuReel, CE_END } from "./wydk/CebuReel";
+import { LagosReel, LA_END } from "./wydk/LagosReel";
 import { UsaTour, USA_END } from "./wydk/UsaTour";
 import { IndiaTour, INDIA_END } from "./wydk/IndiaTour";
 import { HungaryTour, HUNGARY_END } from "./wydk/HungaryTour";
@@ -109,6 +110,7 @@ export const Root: React.FC = () => {
       <Composition id="BrisbaneReel" component={BrisbaneReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(BR_END * 30)} />
       <Composition id="MontrealReel" component={MontrealReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(MO_END * 30)} />
       <Composition id="CebuReel" component={CebuReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(CE_END * 30)} />
+      <Composition id="LagosReel" component={LagosReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(LA_END * 30)} />
       <Composition id="QatarReel" component={QatarReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(QA_END * 30)} />
       <Composition id="IndonesiaMapTest" component={IndonesiaMapTest} width={1080} height={1920} fps={30} durationInFrames={Math.round(MAP_LEN * 30)} />
       <Composition id="UsaTour" component={UsaTour} width={1080} height={1920} fps={30} durationInFrames={Math.round(USA_END * 30)} />

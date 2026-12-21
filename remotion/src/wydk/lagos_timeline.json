@@ -1,0 +1,837 @@
+{
+ "end": 129.46,
+ "ages": [
+  [
+   5.3,
+   0
+  ],
+  [
+   14.08,
+   5
+  ],
+  [
+   24.74,
+   8
+  ],
+  [
+   31.92,
+   11
+  ],
+  [
+   43.06,
+   13
+  ],
+  [
+   52.1,
+   17
+  ],
+  [
+   60.36,
+   19
+  ],
+  [
+   67.34,
+   24
+  ],
+  [
+   80.6,
+   26
+  ],
+  [
+   92.26,
+   31
+  ],
+  [
+   100.42,
+   33
+  ],
+  [
+   110.26,
+   58
+  ],
+  [
+   116.96,
+   72
+  ]
+ ],
+ "age_end": 123.66,
+ "endcard": 125.78,
+ "title": [
+  3.36,
+  5.3
+ ],
+ "cards": [
+  {
+   "a": 21.95,
+   "b": 24.6,
+   "kind": "c2",
+   "title": "WHAT LAGOS CALLED NEPA",
+   "l1": "NEVER EXPECT",
+   "l2": "POWER ALWAYS",
+   "c": "BRICK",
+   "s": 96,
+   "y": 640
+  },
+  {
+   "a": 48.3,
+   "b": 50.3,
+   "kind": "c2",
+   "title": "NAMED AFTER",
+   "l1": "JOLOF EMPIRE",
+   "c": "AMBER",
+   "s": 110,
+   "y": 1480
+  },
+  {
+   "a": 96.9,
+   "b": 98.8,
+   "kind": "num",
+   "title": "MINIMUM FINE",
+   "fr": 0,
+   "to": 50000,
+   "dec": 0,
+   "pre": "",
+   "suf": " NAIRA",
+   "c": "BRICK",
+   "s": 110,
+   "d": 0.9,
+   "y": 1560
+  },
+  {
+   "a": 104.5,
+   "b": 106.15,
+   "kind": "c2",
+   "title": "OXFORD DICTIONARY",
+   "l1": "SINCE 2025",
+   "c": "SAGE",
+   "s": 130,
+   "y": 1500
+  }
+ ],
+ "caps": [
+  {
+   "a": 0.14,
+   "b": 1.72,
+   "en": "Where will you be born today?",
+   "de": ""
+  },
+  {
+   "a": 1.74,
+   "b": 3.28,
+   "en": "Let's spin the wheel...",
+   "de": ""
+  },
+  {
+   "a": 3.36,
+   "b": 4.5,
+   "en": "Nigeria.",
+   "de": ""
+  },
+  {
+   "a": 4.52,
+   "b": 5.42,
+   "en": "Lagos.",
+   "de": ""
+  },
+  {
+   "a": 5.44,
+   "b": 7.2,
+   "en": "You're born in Lagos.",
+   "de": ""
+  },
+  {
+   "a": 7.22,
+   "b": 8.16,
+   "en": "Day eight:",
+   "de": ""
+  },
+  {
+   "a": 8.18,
+   "b": 10.72,
+   "en": "honey on your lips, for a sweet life.",
+   "de": ""
+  },
+  {
+   "a": 10.74,
+   "b": 12.64,
+   "en": "Every relative gives you a name.",
+   "de": ""
+  },
+  {
+   "a": 12.66,
+   "b": 14.26,
+   "en": "Now you have too many.",
+   "de": ""
+  },
+  {
+   "a": 14.28,
+   "b": 15.04,
+   "en": "Five.",
+   "de": ""
+  },
+  {
+   "a": 15.06,
+   "b": 16.02,
+   "en": "Power cut.",
+   "de": ""
+  },
+  {
+   "a": 16.04,
+   "b": 17.96,
+   "en": "When it comes back, the street shouts:",
+   "de": ""
+  },
+  {
+   "a": 17.98,
+   "b": 19.0,
+   "en": "\"Up NEPA!\"",
+   "de": ""
+  },
+  {
+   "a": 19.02,
+   "b": 21.88,
+   "en": "Mum runs to the blender, Dad to the iron.",
+   "de": ""
+  },
+  {
+   "a": 21.9,
+   "b": 24.92,
+   "en": "NEPA hasn't existed since 2005.",
+   "de": ""
+  },
+  {
+   "a": 24.94,
+   "b": 25.56,
+   "en": "Eight.",
+   "de": ""
+  },
+  {
+   "a": 25.58,
+   "b": 26.86,
+   "en": "Balogun Market.",
+   "de": ""
+  },
+  {
+   "a": 26.88,
+   "b": 28.12,
+   "en": "No price tags.",
+   "de": ""
+  },
+  {
+   "a": 28.14,
+   "b": 30.34,
+   "en": "Mum offers half and walks away.",
+   "de": ""
+  },
+  {
+   "a": 30.36,
+   "b": 32.1,
+   "en": "The seller calls her back.",
+   "de": ""
+  },
+  {
+   "a": 32.12,
+   "b": 32.98,
+   "en": "Eleven.",
+   "de": ""
+  },
+  {
+   "a": 33.0,
+   "b": 33.86,
+   "en": "Owambe.",
+   "de": ""
+  },
+  {
+   "a": 33.88,
+   "b": 36.4,
+   "en": "Your whole family wears one fabric:",
+   "de": ""
+  },
+  {
+   "a": 36.42,
+   "b": 37.34,
+   "en": "aso ebi.",
+   "de": ""
+  },
+  {
+   "a": 37.36,
+   "b": 40.42,
+   "en": "Every guest pays a little, so everyone gets a party.",
+   "de": ""
+  },
+  {
+   "a": 40.44,
+   "b": 43.24,
+   "en": "A party without jollof is just a meeting.",
+   "de": ""
+  },
+  {
+   "a": 43.26,
+   "b": 44.18,
+   "en": "Thirteen.",
+   "de": ""
+  },
+  {
+   "a": 44.2,
+   "b": 46.38,
+   "en": "You say Ghana's jollof is better.",
+   "de": ""
+  },
+  {
+   "a": 46.4,
+   "b": 48.32,
+   "en": "The whole table turns.",
+   "de": ""
+  },
+  {
+   "a": 48.34,
+   "b": 50.56,
+   "en": "Jollof actually comes from Senegal.",
+   "de": ""
+  },
+  {
+   "a": 50.58,
+   "b": 52.28,
+   "en": "Nobody wants to hear that.",
+   "de": ""
+  },
+  {
+   "a": 52.3,
+   "b": 53.28,
+   "en": "Seventeen.",
+   "de": ""
+  },
+  {
+   "a": 53.3,
+   "b": 55.66,
+   "en": "You learn to fix phones at a market stall.",
+   "de": ""
+  },
+  {
+   "a": 55.68,
+   "b": 56.9,
+   "en": "Customers walk in:",
+   "de": ""
+  },
+  {
+   "a": 56.92,
+   "b": 57.8,
+   "en": "\"How far?\"",
+   "de": ""
+  },
+  {
+   "a": 57.82,
+   "b": 58.8,
+   "en": "Not a distance.",
+   "de": ""
+  },
+  {
+   "a": 58.82,
+   "b": 60.54,
+   "en": "It means \"How are you?\"",
+   "de": ""
+  },
+  {
+   "a": 60.56,
+   "b": 61.52,
+   "en": "Nineteen.",
+   "de": ""
+  },
+  {
+   "a": 61.54,
+   "b": 62.88,
+   "en": "The yellow danfo.",
+   "de": ""
+  },
+  {
+   "a": 62.9,
+   "b": 65.08,
+   "en": "Google Maps says twenty-five minutes.",
+   "de": ""
+  },
+  {
+   "a": 65.1,
+   "b": 67.52,
+   "en": "Google Maps has never met Lagos.",
+   "de": ""
+  },
+  {
+   "a": 67.54,
+   "b": 68.52,
+   "en": "Twenty-four.",
+   "de": ""
+  },
+  {
+   "a": 68.54,
+   "b": 70.02,
+   "en": "Your own stall.",
+   "de": ""
+  },
+  {
+   "a": 70.04,
+   "b": 70.9,
+   "en": "Your ajo:",
+   "de": ""
+  },
+  {
+   "a": 70.92,
+   "b": 74.92,
+   "en": "ten traders save together, one takes the whole pot each month.",
+   "de": ""
+  },
+  {
+   "a": 74.94,
+   "b": 76.4,
+   "en": "This month, it's you.",
+   "de": ""
+  },
+  {
+   "a": 76.42,
+   "b": 77.28,
+   "en": "Perfect.",
+   "de": ""
+  },
+  {
+   "a": 77.3,
+   "b": 80.78,
+   "en": "The landlord wants a whole year's rent, up front.",
+   "de": ""
+  },
+  {
+   "a": 80.8,
+   "b": 81.88,
+   "en": "Twenty-six.",
+   "de": ""
+  },
+  {
+   "a": 81.9,
+   "b": 83.04,
+   "en": "The calls start:",
+   "de": ""
+  },
+  {
+   "a": 83.06,
+   "b": 84.5,
+   "en": "\"urgent two thousand.\"",
+   "de": ""
+  },
+  {
+   "a": 84.52,
+   "b": 88.7,
+   "en": "So you set the family budget first, and pay school fees straight to the school.",
+   "de": ""
+  },
+  {
+   "a": 88.72,
+   "b": 90.42,
+   "en": "The stall has your name.",
+   "de": ""
+  },
+  {
+   "a": 90.44,
+   "b": 92.44,
+   "en": "The bills have a village.",
+   "de": ""
+  },
+  {
+   "a": 92.46,
+   "b": 93.44,
+   "en": "Thirty-one.",
+   "de": ""
+  },
+  {
+   "a": 93.46,
+   "b": 94.46,
+   "en": "Your wedding.",
+   "de": ""
+  },
+  {
+   "a": 94.48,
+   "b": 96.82,
+   "en": "Your rich uncle sprays cash.",
+   "de": ""
+  },
+  {
+   "a": 96.84,
+   "b": 99.02,
+   "en": "That can mean six months in jail now.",
+   "de": ""
+  },
+  {
+   "a": 99.04,
+   "b": 100.6,
+   "en": "He sprays faster.",
+   "de": ""
+  },
+  {
+   "a": 100.62,
+   "b": 101.62,
+   "en": "Thirty-three.",
+   "de": ""
+  },
+  {
+   "a": 101.64,
+   "b": 103.1,
+   "en": "Your friends japa:",
+   "de": ""
+  },
+  {
+   "a": 103.12,
+   "b": 104.54,
+   "en": "Yoruba for \"run.\"",
+   "de": ""
+  },
+  {
+   "a": 104.56,
+   "b": 106.4,
+   "en": "It's in the Oxford dictionary now.",
+   "de": ""
+  },
+  {
+   "a": 106.42,
+   "b": 108.08,
+   "en": "At the airport, they all say:",
+   "de": ""
+  },
+  {
+   "a": 108.1,
+   "b": 110.44,
+   "en": "\"I'd stay, if things got better.\"",
+   "de": ""
+  },
+  {
+   "a": 110.46,
+   "b": 111.42,
+   "en": "Fifty-eight.",
+   "de": ""
+  },
+  {
+   "a": 111.44,
+   "b": 113.0,
+   "en": "Your daughter's owambe.",
+   "de": ""
+  },
+  {
+   "a": 113.02,
+   "b": 114.5,
+   "en": "The family chips in.",
+   "de": ""
+  },
+  {
+   "a": 114.52,
+   "b": 117.14,
+   "en": "Three hundred guests in your green.",
+   "de": ""
+  },
+  {
+   "a": 117.16,
+   "b": 118.16,
+   "en": "Seventy-two.",
+   "de": ""
+  },
+  {
+   "a": 118.18,
+   "b": 119.5,
+   "en": "The power comes back.",
+   "de": ""
+  },
+  {
+   "a": 119.52,
+   "b": 121.86,
+   "en": "Your grandson shouts: \"Up NEPA!\"",
+   "de": ""
+  },
+  {
+   "a": 121.88,
+   "b": 123.84,
+   "en": "He's never heard of NEPA.",
+   "de": ""
+  },
+  {
+   "a": 123.86,
+   "b": 125.76,
+   "en": "That was your life in Lagos.",
+   "de": ""
+  },
+  {
+   "a": 125.78,
+   "b": 126.92,
+   "en": "Which country next?",
+   "de": ""
+  },
+  {
+   "a": 126.94,
+   "b": 129.46,
+   "en": "Tell us in the comments.",
+   "de": ""
+  }
+ ],
+ "shots": [
+  {
+   "a": 0,
+   "k": "C00"
+  },
+  {
+   "a": 5.3,
+   "k": "C01"
+  },
+  {
+   "a": 7.98,
+   "k": "C02"
+  },
+  {
+   "a": 10.54,
+   "k": "C03"
+  },
+  {
+   "a": 14.08,
+   "k": "C04"
+  },
+  {
+   "a": 15.84,
+   "k": "C05"
+  },
+  {
+   "a": 18.82,
+   "k": "C06"
+  },
+  {
+   "a": 21.7,
+   "k": "C07"
+  },
+  {
+   "a": 24.74,
+   "k": "C08"
+  },
+  {
+   "a": 27.94,
+   "k": "C09"
+  },
+  {
+   "a": 30.16,
+   "k": "C10"
+  },
+  {
+   "a": 31.92,
+   "k": "C11"
+  },
+  {
+   "a": 33.68,
+   "k": "C12"
+  },
+  {
+   "a": 37.16,
+   "k": "C13"
+  },
+  {
+   "a": 40.24,
+   "k": "C14"
+  },
+  {
+   "a": 43.06,
+   "k": "C15"
+  },
+  {
+   "a": 46.2,
+   "k": "C16"
+  },
+  {
+   "a": 48.14,
+   "k": "C17"
+  },
+  {
+   "a": 50.38,
+   "k": "C18"
+  },
+  {
+   "a": 52.1,
+   "k": "C19"
+  },
+  {
+   "a": 55.48,
+   "k": "C20"
+  },
+  {
+   "a": 57.62,
+   "k": "C21"
+  },
+  {
+   "a": 60.36,
+   "k": "C22"
+  },
+  {
+   "a": 62.7,
+   "k": "C23"
+  },
+  {
+   "a": 64.9,
+   "k": "C24"
+  },
+  {
+   "a": 67.34,
+   "k": "C25"
+  },
+  {
+   "a": 69.84,
+   "k": "C26"
+  },
+  {
+   "a": 72.42,
+   "k": "C27"
+  },
+  {
+   "a": 76.22,
+   "k": "C28"
+  },
+  {
+   "a": 80.6,
+   "k": "C29"
+  },
+  {
+   "a": 84.32,
+   "k": "C30"
+  },
+  {
+   "a": 88.52,
+   "k": "C31"
+  },
+  {
+   "a": 92.26,
+   "k": "C32"
+  },
+  {
+   "a": 94.28,
+   "k": "C33"
+  },
+  {
+   "a": 96.64,
+   "k": "C34"
+  },
+  {
+   "a": 98.84,
+   "k": "C35"
+  },
+  {
+   "a": 100.42,
+   "k": "C36"
+  },
+  {
+   "a": 104.36,
+   "k": "C37"
+  },
+  {
+   "a": 106.22,
+   "k": "C38"
+  },
+  {
+   "a": 110.26,
+   "k": "C39"
+  },
+  {
+   "a": 112.82,
+   "k": "C40"
+  },
+  {
+   "a": 114.32,
+   "k": "C41"
+  },
+  {
+   "a": 116.96,
+   "k": "C42"
+  },
+  {
+   "a": 119.32,
+   "k": "C43"
+  },
+  {
+   "a": 121.68,
+   "k": "C44"
+  },
+  {
+   "a": 123.66,
+   "k": "C45"
+  }
+ ],
+ "vids": {
+  "C05": {
+   "src": "lagos/vid/C05.mp4",
+   "trim": [
+    0,
+    2.95
+   ],
+   "dur": 2.98
+  },
+  "C06": {
+   "src": "lagos/vid/C06.mp4",
+   "trim": [
+    0,
+    2.867
+   ],
+   "dur": 2.88
+  },
+  "C10": {
+   "src": "lagos/vid/C10.mp4",
+   "trim": [
+    0,
+    1.742
+   ],
+   "dur": 1.76
+  },
+  "C12": {
+   "src": "lagos/vid/C12.mp4",
+   "trim": [
+    0,
+    3.45
+   ],
+   "dur": 3.48
+  },
+  "C16": {
+   "src": "lagos/vid/C16.mp4",
+   "trim": [
+    0,
+    1.867
+   ],
+   "dur": 1.94
+  },
+  "C28": {
+   "src": "lagos/vid/C28.mp4",
+   "trim": [
+    0,
+    4.367
+   ],
+   "dur": 4.38
+  },
+  "C35": {
+   "src": "lagos/vid/C35.mp4",
+   "trim": [
+    0,
+    1.533
+   ],
+   "dur": 1.58
+  },
+  "C36": {
+   "src": "lagos/vid/C36.mp4",
+   "trim": [
+    0,
+    3.7
+   ],
+   "dur": 3.94
+  },
+  "C41": {
+   "src": "lagos/vid/C41.mp4",
+   "trim": [
+    0,
+    2.617
+   ],
+   "dur": 2.64
+  },
+  "C43": {
+   "src": "lagos/vid/C43.mp4",
+   "trim": [
+    0,
+    2.325
+   ],
+   "dur": 2.36
+  }
+ }
+}
