@@ -1,4 +1,4 @@
-// The Life Atlas — "Your life in Lagos" (Instagram reel, 1080x1920, 30 fps, ~2:10). Built like BrisbaneReel: stills plus 10 owner-made clips.
+// The Life Atlas — "Your life in Lagos" (Instagram reel, 1080x1920, 30 fps, ~2:10). Built like BrisbaneReel: stills plus 19 owner-made clips.
 // Captions: English only (narration only). Pictures, clips and globe frames in public/lagos/ (owner material, not committed).
 // The globe lands on the city and the country name pops in.
 import React from "react";
@@ -15,7 +15,7 @@ const SHOTS = (TL.shots as { a: number; b: number; k: string }[]).map((s, i, arr
 const MID: Record<string, number> = {};
 const NO_BADGE = new Set<string>([]);
 // pictures whose faces reach the fixed top caption are zoomed from the top edge (owner: nothing on faces, no blurred fill)
-const DROP: Record<string, number> = { C02: 100, C03: 220, C06: 160, C08: 240, C12: 180, C19: 180, C20: 180, C21: 180, C31: 240, C39: 200 };   // also used by clips (zoom from the top edge)
+const DROP: Record<string, number> = { C02: 100, C03: 220, C06: 160, C08: 240, C12: 180, C13: 120, C19: 180, C20: 180, C21: 180, C31: 240, C39: 200 };   // also used by clips (zoom from the top edge)
 const LOW = new Set<string>([]);
 const shotAt = (t: number) => (SHOTS.find((s) => s.a <= t && t < s.b) ?? SHOTS[0]).k;
 const cl = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
