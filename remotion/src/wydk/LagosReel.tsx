@@ -1,4 +1,4 @@
-// The Life Atlas — "Your life in Lagos" (Instagram reel, 1080x1920, 30 fps, ~2:10). Built like BrisbaneReel: stills plus 19 owner-made clips.
+// The Life Atlas — "Your life in Lagos" (Instagram reel, 1080x1920, 30 fps, ~2:10). Built like BrisbaneReel: stills plus 20 owner-made clips.
 // Captions: English only (narration only). Pictures, clips and globe frames in public/lagos/ (owner material, not committed).
 // The globe lands on the city and the country name pops in.
 import React from "react";

@@ -881,6 +881,14 @@
    ],
    "dur": 3.94
   },
+  "C38": {
+   "src": "lagos/vid/C38.mp4",
+   "trim": [
+    0,
+    3.992
+   ],
+   "dur": 4.04
+  },
   "C41": {
    "src": "lagos/vid/C41.mp4",
    "trim": [
