@@ -15,9 +15,9 @@ const SHOTS = (TL.shots as { a: number; b: number; k: string }[]).map((s, i, arr
 const MID: Record<string, number> = {};
 const NO_BADGE = new Set<string>([]);
 // pictures whose faces reach the fixed top caption are zoomed from the top edge (owner: nothing on faces, no blurred fill)
-const DROP: Record<string, number> = { C01: 80, C02: 100, C07: 50, C09: 200, C10: 200, C15: 150, C18: 100, C27: 80, C28: 110, C29: 110, C30: 100, C11: 230, C12: 230, C32: 170, C33: 220, C34: 170, C35: 170, C36: 170, C42: 150, C43: 130, C46: 200 };   // also used by clips (zoom from the top edge)
+const DROP: Record<string, number> = { C01: 80, C02: 100, C07: 50, C15: 150, C18: 100, C27: 80, C28: 110, C29: 110, C30: 100, C12: 230, C32: 170, C33: 220, C34: 170, C35: 170, C36: 170, C42: 150, C43: 130, C46: 130 };   // also used by clips (zoom from the top edge)
 const LOW = new Set<string>([]);
-const CAPY: Record<string, number> = { C11: 830, C12: 830 };
+const CAPY: Record<string, number> = { C09: 1000, C10: 1000, C11: 560, C12: 830 };
 const shotAt = (t: number) => (SHOTS.find((s) => s.a <= t && t < s.b) ?? SHOTS[0]).k;
 const cl = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
 
@@ -170,7 +170,7 @@ export const GeorgiaReel: React.FC = () => {
   // the AGE badge sits at the top (y 268-392); once it is on screen, cards start below it
   const cy = t >= AGES[0][0] && t < AGE_END ? 420 : 330;
   // a card with its own spot (under the top caption) leaves the caption at the top
-  // C11/C12: the mum shouts from the very top of the picture, so the caption sits on the balcony railing below her
+  // C09-C12 (owner: no zoom on C09-C11): the caption moves off the shouting mum instead
   const capY = CAPY[s.k] ?? 420;   // one fixed spot for every caption, under the AGE badge: jumping around was hard to read, and Instagram covers the bottom
   const noCap = false;
   return <AbsoluteFill style={{ background: INK }}>
