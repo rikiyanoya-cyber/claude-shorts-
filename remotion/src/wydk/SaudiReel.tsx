@@ -16,7 +16,7 @@ const NO_BADGE = new Set<string>(["K22"]);   // the head grows to the top in the
 // pictures whose faces reach the fixed top caption are zoomed from the top edge (owner: nothing on faces, no blurred fill)
 const DROP: Record<string, number> = {};   // also used by clips (zoom from the top edge)
 const LOW = new Set<string>([]);
-const CAPY: Record<string, number> = { K12: 1450, K15: 1450, K15b: 1450, K16: 1450, K26: 1450, K27: 1450, K22: 300 };   // big heads at the top: the caption goes on the table/body instead (owner: nothing on faces)   // faces reach the top caption: the caption goes on the body instead of a zoom
+const CAPY: Record<string, number> = { K01: 1450, K01b: 1450, K17: 1450, K21: 1450, K29: 1450, K12: 1450, K15: 1450, K15b: 1450, K16: 1450, K26: 1450, K27: 1450, K22: 300 };   // big heads at the top: the caption goes on the table/body instead (owner: nothing on faces)   // faces reach the top caption: the caption goes on the body instead of a zoom
 const shotAt = (t: number) => (SHOTS.find((s) => s.a <= t && t < s.b) ?? SHOTS[0]).k;
 const cl = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
 
