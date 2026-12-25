@@ -1,0 +1,813 @@
+{
+ "end": 119.52,
+ "ages": [
+  [
+   6.34,
+   0
+  ],
+  [
+   14.18,
+   5
+  ],
+  [
+   27.08,
+   7
+  ],
+  [
+   34.9,
+   12
+  ],
+  [
+   42.66,
+   15
+  ],
+  [
+   50.54,
+   18
+  ],
+  [
+   59.22,
+   23
+  ],
+  [
+   67.42,
+   25
+  ],
+  [
+   74.14,
+   27
+  ],
+  [
+   80.38,
+   29
+  ],
+  [
+   92.18,
+   39
+  ],
+  [
+   97.6,
+   62
+  ],
+  [
+   105.16,
+   70
+  ]
+ ],
+ "age_end": 115.72,
+ "endcard": 115.72,
+ "title": [
+  3.4,
+  6.3
+ ],
+ "cards": [
+  {
+   "a": 24.2,
+   "b": 26.4,
+   "kind": "c2",
+   "title": "IT HAS A NAME",
+   "l1": "CHOCOLATE",
+   "l2": "SANTAFEREÑO",
+   "c": "AMBER",
+   "s": 96,
+   "y": 1400
+  },
+  {
+   "a": 28.4,
+   "b": 30.8,
+   "kind": "c2",
+   "title": "EVERY SUNDAY",
+   "l1": "SINCE 1974",
+   "c": "SAGE",
+   "s": 130,
+   "y": 1460
+  },
+  {
+   "a": 48.9,
+   "b": 50.5,
+   "kind": "c2",
+   "title": "LAW 613",
+   "l1": "YEAR 2000",
+   "c": "BRICK",
+   "s": 130,
+   "y": 1460
+  },
+  {
+   "a": 77.3,
+   "b": 78.95,
+   "kind": "c2",
+   "title": "IT'S CALLED",
+   "l1": "PICO Y PLACA",
+   "c": "AMBER",
+   "s": 104,
+   "y": 720
+  },
+  {
+   "a": 84.9,
+   "b": 86.45,
+   "kind": "c2",
+   "title": "THE STADIUM",
+   "l1": "EL CAMPÍN",
+   "c": "SAGE",
+   "s": 124,
+   "y": 1460
+  },
+  {
+   "a": 99.6,
+   "b": 101.8,
+   "kind": "c2",
+   "title": "1,300 WEEKS =",
+   "l1": "25 YEARS",
+   "c": "BRICK",
+   "s": 130,
+   "y": 1460
+  }
+ ],
+ "caps": [
+  {
+   "a": 0.14,
+   "b": 1.78,
+   "en": "Where will you be born today?",
+   "de": "¿Dónde vas a nacer hoy?"
+  },
+  {
+   "a": 1.8,
+   "b": 3.32,
+   "en": "Let's spin the wheel...",
+   "de": "Giremos la ruleta..."
+  },
+  {
+   "a": 3.42,
+   "b": 4.4,
+   "en": "Colombia.",
+   "de": "Colombia."
+  },
+  {
+   "a": 4.42,
+   "b": 5.56,
+   "en": "With an O.",
+   "de": "Con O."
+  },
+  {
+   "a": 5.58,
+   "b": 6.52,
+   "en": "Bogotá.",
+   "de": "Bogotá."
+  },
+  {
+   "a": 6.54,
+   "b": 8.4,
+   "en": "You're born in Bogotá.",
+   "de": "Naces en Bogotá."
+  },
+  {
+   "a": 8.42,
+   "b": 10.86,
+   "en": "Two thousand six hundred metres up.",
+   "de": "A dos mil seiscientos metros de altura."
+  },
+  {
+   "a": 10.88,
+   "b": 13.28,
+   "en": "Sun at breakfast, hail by three.",
+   "de": "Sol en el desayuno, granizo a las tres."
+  },
+  {
+   "a": 13.3,
+   "b": 14.36,
+   "en": "No beach.",
+   "de": "No hay playa."
+  },
+  {
+   "a": 14.38,
+   "b": 15.26,
+   "en": "Five.",
+   "de": "Cinco."
+  },
+  {
+   "a": 15.28,
+   "b": 16.56,
+   "en": "Mum calls your name.",
+   "de": "Tu mamá te llama."
+  },
+  {
+   "a": 16.58,
+   "b": 17.94,
+   "en": "You don't say \"What?\"",
+   "de": "No dices \"¿Qué?\""
+  },
+  {
+   "a": 17.96,
+   "b": 19.42,
+   "en": "You say \"Señora?\"",
+   "de": "Dices \"¿Señora?\""
+  },
+  {
+   "a": 19.44,
+   "b": 20.88,
+   "en": "To your own mum.",
+   "de": "A tu propia mamá."
+  },
+  {
+   "a": 20.9,
+   "b": 22.32,
+   "en": "Say \"What?\" once.",
+   "de": "Di \"¿Qué?\" una vez."
+  },
+  {
+   "a": 22.34,
+   "b": 23.54,
+   "en": "Only once.",
+   "de": "Solo una vez."
+  },
+  {
+   "a": 23.56,
+   "b": 26.18,
+   "en": "Grandma drops cheese into your hot chocolate.",
+   "de": "La abuela le echa queso a tu chocolate caliente."
+  },
+  {
+   "a": 26.2,
+   "b": 27.26,
+   "en": "Best part.",
+   "de": "Lo mejor."
+  },
+  {
+   "a": 27.28,
+   "b": 28.02,
+   "en": "Seven.",
+   "de": "Siete."
+  },
+  {
+   "a": 28.04,
+   "b": 29.7,
+   "en": "Every Sunday, the city closes",
+   "de": "Cada domingo, la ciudad cierra"
+  },
+  {
+   "a": 29.72,
+   "b": 32.64,
+   "en": "a hundred and forty kilometres of road to cars.",
+   "de": "ciento cuarenta kilómetros de vías a los carros."
+  },
+  {
+   "a": 32.66,
+   "b": 35.08,
+   "en": "Your dad teaches you to ride on a highway.",
+   "de": "Tu papá te enseña a montar bici en una autopista."
+  },
+  {
+   "a": 35.1,
+   "b": 35.94,
+   "en": "Twelve.",
+   "de": "Doce."
+  },
+  {
+   "a": 35.96,
+   "b": 37.62,
+   "en": "Everyone gets a nickname.",
+   "de": "Todos tienen apodo."
+  },
+  {
+   "a": 37.64,
+   "b": 38.32,
+   "en": "Skinny.",
+   "de": "Flaco."
+  },
+  {
+   "a": 38.34,
+   "b": 39.12,
+   "en": "Fatty.",
+   "de": "Gordo."
+  },
+  {
+   "a": 39.14,
+   "b": 40.8,
+   "en": "Yours is \"Bombillo.\"",
+   "de": "El tuyo es \"Bombillo.\""
+  },
+  {
+   "a": 40.82,
+   "b": 41.68,
+   "en": "Light bulb.",
+   "de": "Como un foco."
+  },
+  {
+   "a": 41.7,
+   "b": 42.84,
+   "en": "Look at your head.",
+   "de": "Mira tu cabeza."
+  },
+  {
+   "a": 42.86,
+   "b": 43.72,
+   "en": "Fifteen.",
+   "de": "Quince."
+  },
+  {
+   "a": 43.74,
+   "b": 44.48,
+   "en": "Tejo.",
+   "de": "Tejo."
+  },
+  {
+   "a": 44.5,
+   "b": 46.66,
+   "en": "You throw a metal disc at gunpowder.",
+   "de": "Lanzas un disco de metal contra pólvora."
+  },
+  {
+   "a": 46.68,
+   "b": 48.56,
+   "en": "If it explodes, you score.",
+   "de": "Si explota, sumas."
+  },
+  {
+   "a": 48.58,
+   "b": 49.74,
+   "en": "National sport.",
+   "de": "Deporte nacional."
+  },
+  {
+   "a": 49.76,
+   "b": 50.72,
+   "en": "By law.",
+   "de": "Por ley."
+  },
+  {
+   "a": 50.74,
+   "b": 51.6,
+   "en": "Eighteen.",
+   "de": "Dieciocho."
+  },
+  {
+   "a": 51.62,
+   "b": 54.54,
+   "en": "Your cousin swears he showers three times a day.",
+   "de": "Tu primo jura que se baña tres veces al día."
+  },
+  {
+   "a": 54.56,
+   "b": 57.26,
+   "en": "The coast says Bogotá people don't shower at all.",
+   "de": "En la costa dicen que los rolos no se bañan."
+  },
+  {
+   "a": 57.28,
+   "b": 59.4,
+   "en": "The truth is somewhere in between.",
+   "de": "La verdad está en el medio."
+  },
+  {
+   "a": 59.42,
+   "b": 60.46,
+   "en": "Twenty-three.",
+   "de": "Veintitrés."
+  },
+  {
+   "a": 60.48,
+   "b": 61.46,
+   "en": "First job.",
+   "de": "Primer trabajo."
+  },
+  {
+   "a": 61.48,
+   "b": 62.54,
+   "en": "Minimum wage.",
+   "de": "Salario mínimo."
+  },
+  {
+   "a": 62.56,
+   "b": 64.52,
+   "en": "On weekends you sell empanadas.",
+   "de": "Los fines de semana vendes empanadas."
+  },
+  {
+   "a": 64.54,
+   "b": 66.4,
+   "en": "Here it's called \"el rebusque.\"",
+   "de": "Aquí se llama \"el rebusque.\""
+  },
+  {
+   "a": 66.42,
+   "b": 67.6,
+   "en": "Everyone has one.",
+   "de": "Todos tienen uno."
+  },
+  {
+   "a": 67.62,
+   "b": 68.58,
+   "en": "Twenty-five.",
+   "de": "Veinticinco."
+  },
+  {
+   "a": 68.6,
+   "b": 70.02,
+   "en": "A friend invites you out.",
+   "de": "Un amigo te invita a salir."
+  },
+  {
+   "a": 70.04,
+   "b": 71.52,
+   "en": "You say \"de pronto.\"",
+   "de": "Dices \"de pronto.\""
+  },
+  {
+   "a": 71.54,
+   "b": 72.24,
+   "en": "Maybe.",
+   "de": "Tal vez."
+  },
+  {
+   "a": 72.26,
+   "b": 73.34,
+   "en": "It means no.",
+   "de": "Significa que no."
+  },
+  {
+   "a": 73.36,
+   "b": 74.32,
+   "en": "You go anyway.",
+   "de": "Igual vas."
+  },
+  {
+   "a": 74.34,
+   "b": 75.28,
+   "en": "Twenty-seven.",
+   "de": "Veintisiete."
+  },
+  {
+   "a": 75.3,
+   "b": 76.56,
+   "en": "Your first car.",
+   "de": "Tu primer carro."
+  },
+  {
+   "a": 76.58,
+   "b": 79.18,
+   "en": "Your plate number decides which days you can drive.",
+   "de": "Tu placa decide qué días puedes manejar."
+  },
+  {
+   "a": 79.2,
+   "b": 80.56,
+   "en": "So you take the bus.",
+   "de": "Así que coges el bus."
+  },
+  {
+   "a": 80.58,
+   "b": 81.5,
+   "en": "Twenty-nine.",
+   "de": "Veintinueve."
+  },
+  {
+   "a": 81.52,
+   "b": 83.04,
+   "en": "You support Millonarios.",
+   "de": "Eres hincha de Millonarios."
+  },
+  {
+   "a": 83.06,
+   "b": 84.68,
+   "en": "She supports Santa Fe.",
+   "de": "Ella es de Santa Fe."
+  },
+  {
+   "a": 84.7,
+   "b": 86.66,
+   "en": "Same stadium, opposite ends.",
+   "de": "Mismo estadio, tribunas opuestas."
+  },
+  {
+   "a": 86.68,
+   "b": 87.9,
+   "en": "You marry her anyway.",
+   "de": "Igual te casas con ella."
+  },
+  {
+   "a": 87.92,
+   "b": 89.9,
+   "en": "Christmas here starts in September.",
+   "de": "Aquí la Navidad empieza en septiembre."
+  },
+  {
+   "a": 89.92,
+   "b": 92.36,
+   "en": "So does the fight over whose family hosts it.",
+   "de": "Y también la pelea de en qué casa se hace."
+  },
+  {
+   "a": 92.38,
+   "b": 93.28,
+   "en": "Thirty-nine.",
+   "de": "Treinta y nueve."
+  },
+  {
+   "a": 93.3,
+   "b": 94.42,
+   "en": "You call your son.",
+   "de": "Llamas a tu hijo."
+  },
+  {
+   "a": 94.44,
+   "b": 95.94,
+   "en": "He says \"Señor?\"",
+   "de": "Te dice \"¿Señor?\""
+  },
+  {
+   "a": 95.96,
+   "b": 97.78,
+   "en": "You pretend you're not proud.",
+   "de": "Finges que no estás orgulloso."
+  },
+  {
+   "a": 97.8,
+   "b": 98.7,
+   "en": "Sixty-two.",
+   "de": "Sesenta y dos."
+  },
+  {
+   "a": 98.72,
+   "b": 102.02,
+   "en": "To retire, you need thirteen hundred weeks of payments.",
+   "de": "Para pensionarte, necesitas mil trescientas semanas cotizadas."
+  },
+  {
+   "a": 102.04,
+   "b": 103.82,
+   "en": "The rebusque years don't count.",
+   "de": "Los años del rebusque no cuentan."
+  },
+  {
+   "a": 103.84,
+   "b": 105.34,
+   "en": "You finally make it.",
+   "de": "Por fin lo logras."
+  },
+  {
+   "a": 105.36,
+   "b": 106.14,
+   "en": "Seventy.",
+   "de": "Setenta."
+  },
+  {
+   "a": 106.16,
+   "b": 106.86,
+   "en": "Sunday.",
+   "de": "Domingo."
+  },
+  {
+   "a": 106.88,
+   "b": 108.86,
+   "en": "The road is closed to cars again.",
+   "de": "La vía está cerrada a los carros otra vez."
+  },
+  {
+   "a": 108.88,
+   "b": 110.66,
+   "en": "Your grandson asks if you're coming.",
+   "de": "Tu nieto te pregunta si vienes."
+  },
+  {
+   "a": 110.68,
+   "b": 112.16,
+   "en": "You say \"de pronto.\"",
+   "de": "Dices \"de pronto.\""
+  },
+  {
+   "a": 112.18,
+   "b": 114.0,
+   "en": "Then you get on the bike.",
+   "de": "Y te subes a la bici."
+  },
+  {
+   "a": 114.02,
+   "b": 115.8,
+   "en": "That was your life in Bogotá.",
+   "de": "Esa fue tu vida en Bogotá."
+  },
+  {
+   "a": 115.82,
+   "b": 116.98,
+   "en": "Which country next?",
+   "de": "¿Qué país sigue?"
+  },
+  {
+   "a": 117.0,
+   "b": 119.52,
+   "en": "Tell us in the comments.",
+   "de": "Cuéntanos en los comentarios."
+  }
+ ],
+ "shots": [
+  {
+   "a": 0,
+   "k": "C00"
+  },
+  {
+   "a": 6.34,
+   "k": "C01"
+  },
+  {
+   "a": 8.22,
+   "k": "C02"
+  },
+  {
+   "a": 10.68,
+   "k": "C03"
+  },
+  {
+   "a": 13.1,
+   "k": "C04"
+  },
+  {
+   "a": 14.18,
+   "k": "C05"
+  },
+  {
+   "a": 16.38,
+   "k": "C06"
+  },
+  {
+   "a": 19.24,
+   "k": "C07"
+  },
+  {
+   "a": 20.7,
+   "k": "C08"
+  },
+  {
+   "a": 23.36,
+   "k": "C09"
+  },
+  {
+   "a": 26.0,
+   "k": "C10"
+  },
+  {
+   "a": 27.08,
+   "k": "C11"
+  },
+  {
+   "a": 29.64,
+   "k": "C12"
+  },
+  {
+   "a": 32.46,
+   "k": "C13"
+  },
+  {
+   "a": 34.9,
+   "k": "C14"
+  },
+  {
+   "a": 37.44,
+   "k": "C15"
+  },
+  {
+   "a": 38.94,
+   "k": "C16"
+  },
+  {
+   "a": 40.62,
+   "k": "C17"
+  },
+  {
+   "a": 42.66,
+   "k": "C18"
+  },
+  {
+   "a": 44.3,
+   "k": "C19"
+  },
+  {
+   "a": 46.48,
+   "k": "C20"
+  },
+  {
+   "a": 48.38,
+   "k": "C21"
+  },
+  {
+   "a": 50.54,
+   "k": "C22"
+  },
+  {
+   "a": 54.36,
+   "k": "C23"
+  },
+  {
+   "a": 57.08,
+   "k": "C24"
+  },
+  {
+   "a": 59.22,
+   "k": "C25"
+  },
+  {
+   "a": 62.36,
+   "k": "C26"
+  },
+  {
+   "a": 64.34,
+   "k": "C27"
+  },
+  {
+   "a": 67.42,
+   "k": "C28"
+  },
+  {
+   "a": 69.84,
+   "k": "C29"
+  },
+  {
+   "a": 73.16,
+   "k": "C30"
+  },
+  {
+   "a": 74.14,
+   "k": "C31"
+  },
+  {
+   "a": 76.38,
+   "k": "C32"
+  },
+  {
+   "a": 79.0,
+   "k": "C33"
+  },
+  {
+   "a": 80.38,
+   "k": "C34"
+  },
+  {
+   "a": 82.86,
+   "k": "C35"
+  },
+  {
+   "a": 84.5,
+   "k": "C36"
+  },
+  {
+   "a": 86.48,
+   "k": "C37"
+  },
+  {
+   "a": 87.72,
+   "k": "C38"
+  },
+  {
+   "a": 89.72,
+   "k": "C39"
+  },
+  {
+   "a": 92.18,
+   "k": "C40"
+  },
+  {
+   "a": 94.24,
+   "k": "C41"
+  },
+  {
+   "a": 95.76,
+   "k": "C42"
+  },
+  {
+   "a": 97.6,
+   "k": "C43"
+  },
+  {
+   "a": 101.84,
+   "k": "C44"
+  },
+  {
+   "a": 103.64,
+   "k": "C45"
+  },
+  {
+   "a": 105.16,
+   "k": "C46"
+  },
+  {
+   "a": 106.68,
+   "k": "C47"
+  },
+  {
+   "a": 108.68,
+   "k": "C48"
+  },
+  {
+   "a": 110.48,
+   "k": "C49"
+  },
+  {
+   "a": 111.98,
+   "k": "C50"
+  },
+  {
+   "a": 113.82,
+   "k": "C51"
+  }
+ ],
+ "vids": {}
+}
