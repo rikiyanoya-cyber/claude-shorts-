@@ -65,7 +65,7 @@ def flash():
     anim(f); return 46
 def title():
     stage(9, 26); r, P = armour(); lights(1.5, (0, 0, 13), 1.6); c, t = cam((-3, -13, 13.6), (0, 0, 13.9), 60, 12.6, 3); 
-    def f(s): u = E(s / 4); c.location = (-3.6 + 2.2 * u, -14.5 + 1.8 * u, 13.2); t.location = (2.9, 0, 14.35 - .25 * u)
+    def f(s): u = E(s / 4); c.location = (-3.6 + 2.2 * u, -16.3 + 1.3 * u, 13.2); t.location = (3.0, 0, 14.75 - .1 * u)
     anim(f); return 90
 GL = lambda: mat('gmap', (1, .62, .17), .42, .45, .3)
 def jpmap():

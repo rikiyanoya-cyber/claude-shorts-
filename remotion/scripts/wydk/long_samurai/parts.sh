@@ -1,0 +1,3 @@
+#!/bin/bash
+# the parts that do not wait for 3D scenes, one after another
+cd "$(dirname "$0")"; for p in "p02 2088 2354" "p04 2470 4900" "p05 4901 7786" "p07 7938 10382" "p09 10515 11838" "p11 11919 12899" "p13 13019 16124" "p15 16174 18296"; do set -- $p; [ -s /home/user/wydk/longform/samurai/out/$1.ok ] || { ./render_part.sh $1 $2 $3 2 2>&1 | grep -E "Error|\(404|Could not" ; N=$(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 /home/user/wydk/longform/samurai/out/$1.mp4 | tr -d ,); echo $1 $N $(($3-$2+1)); [ "$N" = "$(($3-$2+1))" ] && echo ok > /home/user/wydk/longform/samurai/out/$1.ok; }; done; echo PARTSDONE

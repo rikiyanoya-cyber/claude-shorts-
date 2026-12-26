@@ -35,7 +35,7 @@ const Pic: React.FC<{ id: string; m: any; u: number; d: number }> = ({ id, m, u,
   else if (Array.isArray(m)) { if (Array.isArray(m[0])) [f, t] = m; else { f = m; t = [m[0], m[1], m[2] * (1 + g * .7)]; } }
   const q = Array.isArray(m) && Array.isArray(m[0]) ? ease(e) : e, z = f[2] + (t[2] - f[2]) * q, h = .5 / z, cx = Math.max(h, Math.min(1 - h, f[0] + (t[0] - f[0]) * q)), cy = Math.max(h, Math.min(1 - h, f[1] + (t[1] - f[1]) * q));
   return <AbsoluteFill><Img src={staticFile(`samurailong/p/${id}.jpg`)} style={{ position: "absolute", filter: m === "bw" ? "grayscale(1) contrast(1.05) brightness(.8)" : undefined, width: W, height: H, transformOrigin: "0 0", transform: `translate(${W / 2 - cx * W * z}px, ${H / 2 - cy * H * z}px) scale(${z})` }} />
-    {m === "bw" && <Seal k={u} a={.25} x={W / 2} y={520} t="NOT YOU" s={210} r={-9} bg="rgba(245,236,212,.88)" />}</AbsoluteFill>;
+    {m === "bw" && <Seal k={u} a={.25} x={W / 2} y={520} t="NOT YOU" s={165} r={-9} bg="rgba(245,236,212,.88)" />}</AbsoluteFill>;
 };
 
 // ---------- Blender scenes: frame sequence, then a slow push on the last frame
