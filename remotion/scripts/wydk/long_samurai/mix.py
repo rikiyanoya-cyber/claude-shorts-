@@ -19,7 +19,7 @@ cue(sh[(57, 'eldest')] + 1.95, L + 'counter.mp3', -21, 1.3, 0, .3); cue(sh[(72, 
 cue(sh[(74, 'sale')] + .1, L + 'whoosh.mp3', -20); cue(sh[(74, 'sale')] + .95, L + 'whoosh.mp3', -20); cue(w(74, 3, 'sale'), L + 'counter.mp3', -20, .8, 0, .2)
 for a in (2.95, 3.75): cue(sh[(74, 'sale')] + a, L + 'pop.mp3', -15)
 cue(w(85, 14, 'diary') - .7, L + 'counter.mp3', -19, 1.7, 0, .2); cue(sh[(85, 'diary')], E + 'photo_slide_table.mp3', -18, 1); cue(w(85, 24, 'diary'), E + 'badge_table_thud.mp3', -12, .8)
-cue(sh[(89, 'rice')] + 1.7, L + 'whoosh.mp3', -20); cue(sh[(92, 'ledger')], E + 'photo_slide_table.mp3', -18, 1); cue(sh[(92, 'ledger')] + .1, L + 'counter.mp3', -21, .9, 0, .2)
+cue(sh[(89, 'rice')] + 1.72, L + 'whoosh.mp3', -18); cue(sh[(92, 'ledger')], E + 'photo_slide_table.mp3', -18, 1); cue(sh[(92, 'ledger')] + .1, L + 'counter.mp3', -21, .9, 0, .2)
 d1 = sh[(101, 'docs1')]; a7 = w(101, 7, 'docs1') - .1
 for t in (d1, a7, sh[(102, 'docs2')], sh[(103, 'docs3')]): cue(max(0, t), E + 'photo_slide_table.mp3', -16, .9)
 for t in (w(101, 6, 'docs1') - .08, w(101, 11, 'docs1'), sh[(102, 'docs2')] + .77, sh[(103, 'docs3')] + .34, sh[(92, 'ledger')] + 3.02): cue(t, E + 'badge_table_thud.mp3', -10, .8)

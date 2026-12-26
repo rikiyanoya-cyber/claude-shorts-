@@ -238,28 +238,34 @@ def sale():
         for q, a, s in ((t1, 2.95, 1.15), (t2, 3.75, 1.5)): u = k - a; q.scale = (s * max(.001, 1.0 if u > 0 else 0),) * 3; q.rotation_euler = (0, .75 * math.exp(-max(0, u) * 4) * math.cos(max(0, u) * 13), 0)
         w = E(k / 4.6); c.location = (-5.0 + 5.0 * w, -31.5 - 1.0 * w, 10.4); t.location = (-1.0 + 2.2 * w, 0, 9.75 - .1 * w)
     anim(f); return 126
-def rice():
-    stage(9); L = lights(1.5, (0, 0, 2.6), 1.2); e = empty('gr'); e.location = (-1.2, 0, 2.7); th = []
-    def peel(nt, b):
-        co = nt.nodes.new('ShaderNodeTexCoord'); n = nt.nodes.new('ShaderNodeTexNoise'); n.inputs['Scale'].default_value = 1.5; n.inputs['Detail'].default_value = 6; nt.links.new(co.outputs['Object'], n.inputs['Vector']); sx = nt.nodes.new('ShaderNodeSeparateXYZ'); nt.links.new(co.outputs['Object'], sx.inputs[0])
-        ma = nt.nodes.new('ShaderNodeMath'); ma.operation = 'MULTIPLY_ADD'; ma.inputs[1].default_value = .16; nt.links.new(sx.outputs[0], ma.inputs[0]); nt.links.new(n.outputs[0], ma.inputs[2])
-        ad = nt.nodes.new('ShaderNodeMath'); nt.links.new(ma.outputs[0], ad.inputs[0]); th.append(ad.inputs[1]); r = ramp(nt, ad.outputs[0], [(.49, (.92, .9, .84)), (.5, (.9, .6, .25)), (.52, (.17, .07, .018)), (.8, (.26, .12, .035))]); nt.links.new(r.outputs[0], b.inputs['Base Color'])
-        h = ramp(nt, ad.outputs[0], [(.49, (0,) * 3), (.52, (1,) * 3)]); bp = nt.nodes.new('ShaderNodeBump'); bp.inputs['Distance'].default_value = .12; nt.links.new(h.outputs[0], bp.inputs['Height']); nt.links.new(bp.outputs[0], b.inputs['Normal'])
-        b.inputs['Subsurface Weight'].default_value = .0
-    m = mat('grain', rough=.32, coat=.35, fn=peel)
-    def g(u, v): a = pi * v; x = -3.3 * math.cos(a); r = math.sin(a) ** .72 * 1.28 * (1 - .06 * x / 3.3); y = r * .86 * math.cos(2 * pi * u); z = r * math.sin(2 * pi * u); d = math.exp(-((x + 2.75) ** 2 + (z - .75) ** 2) / .35); return (x + .3 * d, y, z - .32 * d)
-    grid('gr', g, 120, 90, m, True, e); fl = []
-    BR = mat('bran', (.24, .1, .028), .6)
-    for i in range(110):
-        u, v = rnd(i, 2), .08 + .84 * rnd(i, 3); p = Vector(g(u, v)); s = .10 + .2 * rnd(i, 5); o = grid('f', lambda a, b: (s * (a - .5) * 2, s * (b - .5) * (1.2 + rnd(i, 6)), .25 * s * math.sin(a * 5 + b * 3)), 5, 4, BR, parent=None, solid=.012); fl.append((o, p, i))
-    for i in range(60): q = grid('sm', lambda u, v: (.33 * -math.cos(pi * v), .13 * math.sin(pi * v) * math.cos(2 * pi * u), .13 * math.sin(pi * v) * math.sin(2 * pi * u)), 16, 10, mat('white', (.9, .88, .8), .35, 0, .3), True); q.location = (-6 + 12 * rnd(i, 8), -3.2 + 5 * rnd(i, 9), .13); q.rotation_euler = (0, 0, 6 * rnd(i, 10))
-    c, t = cam((0, -13.5, 3.8), (.9, 0, 2.5), 48); lab('b1', (2.0, 0, 4.2))
+def rice():   # a wooden measuring box heaped with brown rice; the bran flies off in a wave and the rice turns white
+    stage(9); lights(1.4, (0, 0, 2.0), 1.2); W = 3.0
+    wd = mat('masu', rough=.5, coat=.1, fn=lambda nt, b: woodfn(nt, b, (.50, .30, .12), (.76, .53, .27)))
+    for s in (-1, 1): box('mx', .28, 2 * W + .28, 2.6, wd, (s * W, 0, 1.3), .05); box('my', 2 * W - .28, .28, 2.6, wd, (0, s * W, 1.3), .05)
+    H = lambda x, y: 2.25 + 1.25 * max(0, math.cos(min(1, math.hypot(x, y) / 3.6) * pi / 2)) ** 1.3
+    def two(nt, b):
+        o = nt.nodes.new('ShaderNodeObjectInfo'); r = ramp(nt, o.outputs['Random'], [(0, (.80, .74, .66)), (1, (1, 1, 1))]); mx = nt.nodes.new('ShaderNodeMix'); mx.data_type = 'RGBA'; mx.blend_type = 'MULTIPLY'; mx.inputs[0].default_value = 1
+        nt.links.new(o.outputs['Color'], mx.inputs[6]); nt.links.new(r.outputs[0], mx.inputs[7]); nt.links.new(mx.outputs[2], b.inputs['Base Color'])
+    m = mat('grain', rough=.38, coat=.15, fn=two); L_, R_ = .30, .125
+    def g(u, v):   # one grain: tapered at both ends, slightly flat, with the small notch of the germ
+        c = -math.cos(pi * v); r = R_ * math.sin(pi * v) ** .85 * (1 - .10 * c); q = 2 * pi * u; d = math.exp(-((c + .82) ** 2) / .03) * max(0, math.sin(q)) ** 2; return (L_ * c, r * .82 * math.cos(q), r * math.sin(q) * (1 - .55 * d))
+    gr = grid('g0', g, 18, 14, m, True); gr.location.z = -9; me = gr.data; G = []
+    BC, WC = (.50, .285, .10), (.93, .91, .85); bed = grid('bed', lambda u, v: ((u - .5) * 5.7, (v - .5) * 5.7, H((u - .5) * 5.7, (v - .5) * 5.7) - .16), 40, 40, m)
+    for i in range(2600):
+        x, y = (rnd(i, 1) - .5) * 5.6, (rnd(i, 2) - .5) * 5.6; o = bpy.data.objects.new('g', me); bpy.context.collection.objects.link(o); o.location = (x, y, H(x, y) - .05 + .10 * rnd(i, 3)); o.rotation_euler = ((rnd(i, 4) - .5) * .9, (rnd(i, 5) - .5) * .8, 2 * pi * rnd(i, 6)); G.append((o, x + .5 * (rnd(i, 7) - .5)))
+    for i in range(46):   # a few spilled on the floor
+        o = bpy.data.objects.new('g', me); bpy.context.collection.objects.link(o); q = 2 * pi * rnd(i, 8); d = 3.7 + 2.6 * rnd(i, 9); o.location = (d * math.cos(q) * 1.3, d * math.sin(q), .12); o.rotation_euler = (0, 0, 6 * rnd(i, 10)); G.append((o, o.location.x))
+    BR = mat('bran', (.42, .22, .07), .6); fl = []
+    for i in range(170):
+        s = .05 + .09 * rnd(i, 15); o = grid('f', lambda a, b: (s * (a - .5) * 2, s * (b - .5) * (1.2 + rnd(i, 16)), .3 * s * math.sin(a * 5 + b * 3)), 5, 4, BR, solid=.008); fl.append((o, (rnd(i, 11) - .5) * 5.2, (rnd(i, 12) - .5) * 5.2, i))
+    when = lambda x: 1.75 + .75 * (x + 3) / 6; c, t = cam((0, -11.5, 7.6), (0, 0, 2.4), 48, 11.6, 5.6)
     def f(k):
-        w = max(0, min(1, (k - 1.7) / 1.3)); th[0].default_value = .62 - 1.15 * w; e.rotation_euler = (.25 + .5 * k, -.22, .1)
-        for o, p, i in fl:
-            a = 1.75 + 1.25 * (.5 + .5 * p.x / 3.3) ** 1 * .85 + .1 * rnd(i, 4); u = k - a; o.scale = (1 if u > 0 else .001,) * 3; q = p.normalized(); s = e.location + p * 1.03
-            z = s.z + q.z * 3.2 * u + 1.2 * u - 4.9 * u * u * .9; o.location = (s.x + (q.x * 1.2 + 1.2) * u * 1.6, s.y + q.y * 2.4 * u, max(.05, z)); o.rotation_euler = (u * 5 * rnd(i, 12), u * 6 * rnd(i, 13), 6 * rnd(i, 14)) if z > .05 else (0, 0, 6 * rnd(i, 14))
-        c.location = (-1.0 + .35 * k, -16.2, 4.2); t.location = (.1, 0, 2.7)
+        for o, x in G: w = max(0, min(1, (k - when(x)) / .14)); o.color = tuple(BC[j] + (WC[j] - BC[j]) * w for j in range(3)) + (1,)
+        w = max(0, min(1, (k - 1.8) / .8)); bed.color = tuple((BC[j] + (WC[j] - BC[j]) * w) * .8 for j in range(3)) + (1,)
+        for o, x, y, i in fl:
+            u = k - when(x) - .05 * rnd(i, 17); o.scale = (1 if u > 0 else .001,) * 3; z = H(x, y) + (3.0 + 2.6 * rnd(i, 13)) * u - 4.6 * u * u; px, py = x * (1 + .25 * u) + (1.2 + 1.5 * rnd(i, 14)) * u, y + 2.2 * (rnd(i, 18) - .6) * u
+            o.location = (px, py, z if abs(px) < 3 and abs(py) < 3 and z > H(px, py) or z > .05 and max(abs(px), abs(py)) > 3.2 else -5); o.rotation_euler = (u * 7 * rnd(i, 19), u * 8 * rnd(i, 20), 6 * rnd(i, 21))
+        u = k / 3.8; c.location = (-2.6 + 2.4 * u, -11.8 + .5 * u, 8.0 - .5 * u); t.location = (0, 0, 2.05)
     anim(f); return 112
 def coins():
     stage(9); lights(1.2, (0, 0, 1.6), 1.2); 

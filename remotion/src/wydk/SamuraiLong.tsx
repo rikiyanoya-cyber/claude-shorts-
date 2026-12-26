@@ -63,7 +63,7 @@ const Three: React.FC<{ s: Shot; k: number; d: number }> = ({ s, k, d }) => { co
     case "debt": return <><Plate x={pos(id, k, "inc")[0]} y={1000} k={k - .6} s={58}>1 YEAR'S INCOME</Plate><Plate x={pos(id, k, "owe")[0]} y={1000} k={k - 1.8} s={58}>WHAT THEY OWED</Plate><Plate x={620} y={100} k={k - .3} s={54}>THE INOYAMA BOOKS, 1842</Plate></>;
     case "sale": return <Plate x={1330} y={190} k={k - say(74, 3)} s={118}>{Math.round(88 * prog(k, say(74, 3), .7))} THINGS SOLD</Plate>;
     case "walk": return <><Plate x={690} y={110} k={k - .2} s={82}>THE BUSINESS TRIP (ON FOOT)</Plate>{(() => { const q = pos(id, k, "edo"); return q[0] < 2200 ? <Plate x={Math.min(1780, q[0])} y={q[1] - 60} k={k - 1.4} s={52}>EDO</Plate> : null; })()}</>;
-    case "rice": return <><Plate x={960} y={120} k={k - .15} d={1.55} s={84}>BROWN RICE</Plate><Plate x={960} y={120} k={k - 1.75} d={1.35} s={84}>POLISHING…</Plate><Plate x={960} y={120} k={k - 3.15} s={84} sub="most of the vitamin B1 is gone">WHITE RICE</Plate></>;
+    case "rice": return <><Plate x={960} y={120} k={k - .15} d={1.6} s={84}>BROWN RICE</Plate><Plate x={960} y={120} k={k - 1.8} d={.78} s={84}>POLISHING…</Plate><Plate x={960} y={120} k={k - 2.62} s={84} sub="most of the vitamin B1 is gone">WHITE RICE</Plate></>;
     case "coins": return <><Plate x={pos(id, k, "you")[0]} y={330} k={k - .9} s={76} sub="your family, per month">≈2–3 YEN</Plate><Plate x={pos(id, k, "pol")[0]} y={250} k={k - 3.05} s={76} sub="a policeman, per month">7–8 YEN</Plate></>;
     case "swords": return s.n === 118 ? <Title k={k - .1} past /> : null;
   } return null; })();
