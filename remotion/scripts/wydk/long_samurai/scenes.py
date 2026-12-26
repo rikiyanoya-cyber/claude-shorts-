@@ -161,19 +161,39 @@ def bill():
         u = E((k - .3) / 1.0); v = E((k - .55) / 1.0); P['saya'].location = (-.6 + 5.2 * u * (1 - v) + .9 * v, -.0 - .6 * u, -1.45 * v); P['tsuka'].location = (-1.55 * u, 0, 0); P['tsuba'].location = (-.78 * u, 0, 0); P['habaki'].location = (-.3 * u, 0, 0); P['saya'].location.x = (5.4 * E((k - .15) / .55)) * (1 - v) + .1 * v
         P['tsuba'].rotation_euler = (0, 0, 0); w = E(k / 5.4); c.location = (-2.3 + 1.7 * w, -15.6, 3.1); t.location = (-.9, 0, 2.5)
     anim(f); return 60
+def stamps(e):   # what is struck into a koban: a fan with the paulownia crest above and below, two small vertical seals between
+    m = mat('koban2', (1, .62, .2), .3, 1); arc = lambda r, n=24: [(r * math.sin(a), r * math.cos(a)) for a in [-.75 + 1.5 * i / n for i in range(n + 1)]]
+    for sg in (1, -1):
+        h = empty('fan', e); h.location = (0, .82 * sg, .066); h.rotation_euler = (0, 0, 0 if sg > 0 else pi)
+        L = arc(.52) + arc(.2)[::-1]; M_ = [((x) * .84, (y - .37) * .8 + .37) for x, y in L]; flat('fr', [L, M_], m, .012, .006, h)
+        for x, y, r in ((0, .40, .062), (-.13, .36, .05), (.13, .36, .05), (0, .30, .04)): cyl('dot', r, .02, m, (x, y, .006), 20, .006, h)
+    for t_, y in (('光', .17), ('次', -.15)): o = text(t_, .3, m, .01, .004, e); o.location = (0, y, .068)
+def straw():
+    def fn(nt, b):
+        n = nt.nodes.new('ShaderNodeTexNoise'); g = nt.nodes.new('ShaderNodeTexCoord'); mp = nt.nodes.new('ShaderNodeMapping'); mp.inputs['Scale'].default_value = (16, .7, 16); nt.links.new(g.outputs['Object'], mp.inputs[0]); nt.links.new(mp.outputs[0], n.inputs['Vector']); n.inputs['Detail'].default_value = 5
+        r = ramp(nt, n.outputs[0], [(.3, (.30, .17, .045)), (.5, (.66, .45, .15)), (.7, (.86, .66, .28))]); nt.links.new(r.outputs[0], b.inputs['Base Color'])
+    return mat('straw', (.6, .4, .13), .85, fn=fn)
+def tawara(parent=None):   # a rice bale: long straw stalks, closed by round straw lids, tied with five thick ropes
+    e = empty('bale', parent); st = straw(); rp = mat('rope', (.42, .25, .08), .9); R0 = .8
+    pr = lambda v: R0 * (1 - .10 * abs(2 * v - 1) ** 5) * (1 + .05 * math.cos((v * 6 - .5) * 2 * pi) * 1)
+    grid('bl', lambda u, v: ((pr(v) * (1 + .022 * abs(math.sin(48 * pi * u + 2.2 * math.sin(3 * v))))) * math.cos(2 * pi * u), -1.6 + 3.2 * v, (pr(v) * (1 + .022 * abs(math.sin(48 * pi * u + 2.2 * math.sin(3 * v))))) * math.sin(2 * pi * u)), 480, 60, st, True, e)
+    for s in (-1, 1):
+        grid('lid', lambda u, v: (R0 * .93 * v * math.cos(2 * pi * u), s * (1.6 + .13 * math.cos(v * pi / 2) + .02 * abs(math.sin(20 * pi * u)) * v), R0 * .93 * v * math.sin(2 * pi * u)), 320, 12, st, True, e)
+        for k in range(3): r = .24 + .22 * k; tube('lr', [(r * math.cos(a), s * (1.63 + .13 * math.cos(r / .75 * pi / 2)), r * math.sin(a)) for a in [2 * pi * i / 24 for i in range(24)]], .025, rp, e, True)
+        for i in range(70): a = 2 * pi * rnd(i, 3); r = R0 * .9; q = .1 + .16 * rnd(i, 4); tube('tf', [(r * math.cos(a), s * 1.55, r * math.sin(a)), ((r + .05) * math.cos(a), s * (1.6 + q), (r + .05) * math.sin(a))], .011, st, e)
+    for i in range(5):
+        y = -1.33 + .665 * i
+        for d in (-.05, .05): tube('rp', [((R0 * 1.0 + .03) * math.cos(a), y + d, (R0 * 1.0 + .03) * math.sin(a)) for a in [2 * pi * j / 28 for j in range(28)]], .06, rp, e, True)
+    return e
 def ryo():
-    stage(9); lights(1.4, (0, 0, .6), 1.2); box('tray', 9.4, 4.6, .22, black(), (0, 0, .15), .1); 
-    for s in (-1, 1): box('rx', .2, 4.6, .5, red(), (s * 4.7, 0, .28), .08); box('ry', 9.6, .2, .5, red(), (0, s * 2.3, .28), .08)
+    stage(9); lights(1.4, (0, 0, .6), 1.2); box('tray', 9.8, 4.6, .22, black(), (0, 0, .15), .1)
+    for s in (-1, 1): box('rx', .2, 4.6, .5, red(), (s * 4.9, 0, .28), .08); box('ry', 10, .2, .5, red(), (0, s * 2.3, .28), .08)
     ks = [koban() for _ in range(3)]
-    for i, k_ in enumerate(ks): k_.location = (-3.0 + i * 2.3, -.1, 0); k_.rotation_euler = (0, 0, (.06, -.05, .08)[i]); drop(k_, .35 + i * .22, 5, .28, .33)
+    for i, k_ in enumerate(ks): stamps(k_); k_.location = (-3.6 + i * 2.1, -.1, 0); k_.rotation_euler = (0, 0, (.06, -.05, .08)[i]); drop(k_, .35 + i * .22, 5, .28, .33)
     c, t = cam((0, -8.6, 6.4), (0, 0, .2), 50); lab('k', (-.7, 0, .4))
-    def f(k): u = E(k / 3); c.location = (-1.0 + 1.6 * u, -12.2 + .5 * u, 8.6 - .3 * u); t.location = (.35, .2, .2)
-    anim(f); bale = empty('bale')
-    st = mat('straw', (.55, .36, .12), .8, fn=lambda nt, b: bump(nt, b, 14, .7, 'ShaderNodeTexWave', .04)); grid('bl', lambda u, v: (.78 * math.cos(2 * pi * u) * (1 + .04 * math.cos(v * 2 * pi)), -1.45 + 2.9 * v, .78 * math.sin(2 * pi * u)), 60, 30, st, True, bale)
-    for s in (-1, 1): grid('be', lambda u, v: (.8 * v * math.cos(2 * pi * u), s * (1.45 + .14 * (1 - v)), .8 * v * math.sin(2 * pi * u)), 60, 6, st, True, bale)
-    for y in (-1.1, -.55, 0, .55, 1.1): tube('rp', [(.83 * math.cos(a), y, .83 * math.sin(a)) for a in [2 * pi * i / 20 for i in range(20)]], .065, mat('rope', (.36, .21, .07), .9), bale, True)
-    bale.location.x = 3.55; bale.rotation_euler = (0, 0, .1); bale.scale = (.88,) * 3
-    def g(k): u = EO((k - 1.65) / .3); bale.location.z = 1.0 + 6 * (1 - u); bale.scale = (.88 if u > 0 else .001,) * 3
+    def f(k): u = E(k / 3); c.location = (-1.0 + 1.6 * u, -12.2 + .5 * u, 8.6 - .3 * u); t.location = (.3, .2, .2)
+    anim(f); ba = tawara(); ba.location = (3.05, .25, 0); ba.rotation_euler = (0, 0, 1.12)
+    def g(k): u = EO((k - 1.65) / .3); ba.location.z = 1.02 + 6 * (1 - u); ba.scale = (.84 if u > 0 else .001,) * 3
     anim(g); return 70
 def debt():
     stage(9); lights(1.4, (0, 0, 2.5), 1.3); A = []; B_ = []

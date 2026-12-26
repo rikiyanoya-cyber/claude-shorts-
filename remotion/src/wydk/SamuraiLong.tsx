@@ -23,7 +23,7 @@ const Plate: React.FC<{ x: number; y: number; k: number; d?: number; s?: number;
   return <div style={{ position: "absolute", left: x, top: y, transform: `translate(${al === "center" ? "-50%" : "0"},-50%) translateY(${(1 - u) * 26}px)`, opacity: o }}>
     <div style={{ background: "linear-gradient(180deg, #2A2523, #0D0B0B 55%, #171313)", border: "4px solid #D9A548", outline: "6px solid #120E0D", borderRadius: 12, padding: `${s * .2}px ${s * .42}px ${s * .1}px`, textAlign: "center", boxShadow: "0 16px 34px rgba(0,0,0,.5), inset 0 2px 0 rgba(255,255,255,.16)" }}>
       <div style={{ fontFamily: "LG", fontSize: s, lineHeight: 1.05, whiteSpace: "nowrap", background: GOLD, WebkitBackgroundClip: "text", color: "transparent" }}>{children}</div>
-      {sub && <div style={{ fontFamily: "PH", fontSize: s * .62, lineHeight: 1.1, color: CREAM, whiteSpace: "nowrap", paddingBottom: 6 }}>{sub}</div>}</div></div>;
+      {sub && <div style={{ fontFamily: "PH", fontSize: Math.max(48, s * .62), lineHeight: 1.1, color: CREAM, whiteSpace: "nowrap", paddingBottom: 6 }}>{sub}</div>}</div></div>;
 };
 
 // ---------- a picture: one slow camera move, or a close-up of a part of it
@@ -59,7 +59,7 @@ const Three: React.FC<{ s: Shot; k: number; d: number }> = ({ s, k, d }) => { co
       return <>{it.map(([l, x, y, t, p], i) => { const a = 1.35 + i * .42, q0 = pos(id, k, l), q: [number, number] = [q0[0], q0[1] + (l === "blade" ? 24 : l === "saya" ? 0 : -14)]; return <React.Fragment key={l}><Lead k={k - a} from={q} to={[x, y + (y < 500 ? 70 : -70)]} /><Plate k={k - a - .1} x={x} y={y} s={48} sub={p}>{t}</Plate></React.Fragment>; })}<Plate x={490} y={880} k={k - say(50, 6)} s={104} sub="Edo, 1840: one short sword">5½ RYO</Plate></>; }
     case "ryo": return <Plate x={700} y={120} k={k - .5} s={78} sub="the lowest-paid samurai">3 RYO A YEAR + RICE</Plate>;
     case "eldest": { const v = [53, 55, 53, 51, 48], nm = ["AKITA", "AIZU", "KAGA", "HAGI", "SAGA"]; return <>{v.map((p, i) => { const q = pos(id, k, "d" + i); return <Plate key={i} x={q[0]} y={q[1] - 62} k={k - .4 - i * .12} s={44} sub={k > 2.7 + i * .12 ? `${p}%` : "…"}>{nm[i]}</Plate>; })}<Plate x={960} y={1005} k={k - say(57, 5)} s={62}>ELDEST SON TOOK OVER: ABOUT HALF</Plate></>; }
-    case "debt": return <><Plate x={pos(id, k, "inc")[0]} y={1000} k={k - .6} s={58}>1 YEAR'S INCOME</Plate><Plate x={pos(id, k, "owe")[0]} y={1000} k={k - 1.8} s={58}>WHAT THEY OWED</Plate><Plate x={960} y={100} k={k - .3} s={54}>THE INOYAMA BOOKS, 1842</Plate></>;
+    case "debt": return <><Plate x={pos(id, k, "inc")[0]} y={1000} k={k - .6} s={58}>1 YEAR'S INCOME</Plate><Plate x={pos(id, k, "owe")[0]} y={1000} k={k - 1.8} s={58}>WHAT THEY OWED</Plate><Plate x={620} y={100} k={k - .3} s={54}>THE INOYAMA BOOKS, 1842</Plate></>;
     case "sale": return <Plate x={1330} y={190} k={k - say(74, 3)} s={118}>{Math.round(88 * prog(k, say(74, 3), .7))} THINGS SOLD</Plate>;
     case "walk": return <><Plate x={960} y={110} k={k - .2} s={82}>THE BUSINESS TRIP (ON FOOT)</Plate>{(() => { const q = pos(id, k, "edo"); return q[0] < 1900 ? <Plate x={Math.min(1780, q[0])} y={q[1] - 60} k={k - 1.4} s={52}>EDO</Plate> : null; })()}</>;
     case "rice": return <><Plate x={960} y={120} k={k - .15} d={1.55} s={84}>BROWN RICE</Plate><Plate x={960} y={120} k={k - 1.75} d={1.35} s={84}>POLISHING…</Plate><Plate x={960} y={120} k={k - 3.15} s={84} sub="most of the vitamin B1 is gone">WHITE RICE</Plate></>;
