@@ -42,6 +42,7 @@ const Pic: React.FC<{ id: string; m: any; u: number; d: number }> = ({ id, m, u,
 const FR = (TL as any).frames as Record<string, number>, POS = (TL as any).pos as Record<string, Record<string, Record<string, [number, number]>>>;
 const Scene: React.FC<{ id: string; k: number; d: number; from?: number }> = ({ id, k, d, from = 0 }) => {
   const n = FR[id], i = Math.min(n, 1 + from + Math.floor(k * 30 + .01)), over = Math.max(0, k - (n - from) / 30), z = 1 + .012 * over;
+  if (id === "lords") return <AbsoluteFill style={{ transform: `scale(${z})` }}><Img src={staticFile(`samurailong/r/${id}/${String(i).padStart(4, "0")}.jpg`)} style={{ width: W, height: H, filter: "brightness(1.35) saturate(1.1)" }} /><AbsoluteFill style={{ background: `linear-gradient(rgba(9,9,8,${cl((k - 1) / 1)}) 7%, rgba(9,9,8,0) 13%)` }} /></AbsoluteFill>;
   return <AbsoluteFill style={{ transform: `scale(${z})` }}><Img src={staticFile(`samurailong/r/${id}/${String(i).padStart(4, "0")}.jpg`)} style={{ width: W, height: H }} /></AbsoluteFill>;
 };
 const pos = (id: string, k: number, l: string): [number, number] => { const i = String(Math.min(FR[id], 1 + Math.floor(k * 30 + .01))), p = POS[id][i][l]; return [p[0] * W, p[1] * H]; };
@@ -53,7 +54,7 @@ const Title: React.FC<{ k: number; past?: boolean }> = ({ k, past }) => <div sty
 const Three: React.FC<{ s: Shot; k: number; d: number }> = ({ s, k, d }) => { const id = s.id;
   const over = (() => { switch (id) {
     case "title": return <Title k={k} />;
-    case "lords": { const c = Math.round(260 * prog(k, say(17, 6) - .3, 2.1)); return <><Plate x={110} y={190} al="left" k={k - say(17, 4)} s={96}>1 SHOGUN</Plate><Plate x={110} y={370} al="left" k={k - say(17, 8)} s={96} sub="called daimyo">≈{c} LORDS</Plate></>; }
+    case "lords": { const c = Math.round(260 * cl((k - 3.0) / 2.2)); return <><Plate x={110} y={190} al="left" k={k - say(17, 4)} s={96}>1 SHOGUN</Plate><Plate x={110} y={370} al="left" k={k - say(17, 8)} s={96} sub="called daimyo">≈{c} LORDS</Plate></>; }
     case "line": return <><Plate x={960} y={92} k={k - .9} s={62}>UPPER SAMURAI: ABOUT 1 IN 4</Plate><Plate x={960} y={990} k={k - say(20, 5)} s={62}>LOWER SAMURAI: ABOUT 3 IN 4</Plate></>;
     case "bill": { const it: [string, number, number, string, string][] = [["blade", 1480, 215, "THE BLADE", "2 ryo"], ["carve", 990, 185, "CARVING", "2 ryo 1 bu"], ["letters", 480, 215, "ENGRAVED LETTERS", "1 bu 2 shu"], ["saya", 1420, 880, "POLISH + SCABBARD", "3 bu 2 shu"]];
       return <>{it.map(([l, x, y, t, p], i) => { const a = 1.35 + i * .42, q0 = pos(id, k, l), q: [number, number] = [q0[0], q0[1] + (l === "blade" ? 24 : l === "saya" ? 0 : -14)]; return <React.Fragment key={l}><Lead k={k - a} from={q} to={[x, y + (y < 500 ? 70 : -70)]} /><Plate k={k - a - .1} x={x} y={y} s={48} sub={p}>{t}</Plate></React.Fragment>; })}<Plate x={490} y={880} k={k - say(50, 6)} s={104} sub="Edo, 1840: one short sword">5½ RYO</Plate></>; }

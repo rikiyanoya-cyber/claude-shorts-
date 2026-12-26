@@ -111,7 +111,9 @@ def lords():
         u = EO((k - .95) / .4); s.scale = (max(.001, u),) * 3; s.location.z = .3 + 3 * (1 - u); sl.data.energy = 260 * u
         for i, e in enumerate(ob): w = EO((k - 3.0 - 1.9 * i / len(ob)) / .22); e.scale = (1, 1, max(.001, w)); e.location.z = .3 if w > 0 else -2; e.scale = (max(.001, w),) * 3
         z = E((k - .2) / 2.6); y = E(k / 6.6); c.location = (edo[0] * (1 - z) - 4.6 * z - .8 * y, -8 * (1 - z) - 19.6 * z, 5.5 * (1 - z) + 19.6 * z); t.location = (edo[0] * (1 - z) - 4.3 * z, edo[1] * (1 - z) - 1.7 * z, .9 * (1 - z))
-    anim(f); return 176
+    L0 = c.data.lens
+    def f2(k): f(k); z = E((k - .2) / 2.6); c.data.lens = L0 * (1 - .17 * z); t.location.y += .3 * z
+    anim(f2); return 176
 def walk():
     q, polys = jpmap(); maplights(); way = [q(c) for c in [(133.6, 34.75), (135.0, 34.85), (135.75, 35.0), (136.9, 35.2), (138.4, 35.05), (139.1, 35.3), (139.75, 35.68)]]; Ls = [math.dist(a, b) for a, b in zip(way, way[1:])]; T = sum(Ls)
     def at(u):
