@@ -55,12 +55,12 @@ const Three: React.FC<{ s: Shot; k: number; d: number }> = ({ s, k, d }) => { co
   const over = (() => { switch (id) {
     case "title": return <Title k={k} />;
     case "lords": { const c = Math.round(260 * cl((k - 3.0) / 2.2)); return <><Plate x={110} y={190} al="left" k={k - say(17, 4)} s={96}>1 SHOGUN</Plate><Plate x={110} y={370} al="left" k={k - say(17, 8)} s={96} sub="called daimyo">≈{c} LORDS</Plate></>; }
-    case "line": return <><Plate x={960} y={92} k={k - .9} s={62}>UPPER SAMURAI: ABOUT 1 IN 4</Plate><Plate x={960} y={990} k={k - say(20, 5)} s={62}>LOWER SAMURAI: ABOUT 3 IN 4</Plate></>;
-    case "bill": { const it: [string, number, number, string, string][] = [["blade", 1480, 215, "THE BLADE", "2 ryo"], ["carve", 990, 185, "CARVING", "2 ryo 1 bu"], ["letters", 480, 215, "ENGRAVED LETTERS", "1 bu 2 shu"], ["saya", 1420, 880, "POLISH + SCABBARD", "3 bu 2 shu"]];
-      return <>{it.map(([l, x, y, t, p], i) => { const a = 1.35 + i * .42, q0 = pos(id, k, l), q: [number, number] = [q0[0], q0[1] + (l === "blade" ? 24 : l === "saya" ? 0 : -14)]; return <React.Fragment key={l}><Lead k={k - a} from={q} to={[x, y + (y < 500 ? 70 : -70)]} /><Plate k={k - a - .1} x={x} y={y} s={48} sub={p}>{t}</Plate></React.Fragment>; })}<Plate x={490} y={880} k={k - say(50, 6)} s={104} sub="Edo, 1840: one short sword">5½ RYO</Plate></>; }
+    case "line": return <><Plate x={960} y={92} k={k - .9} s={62}>UPPER SAMURAI: ABOUT 1 IN 4</Plate><Plate x={960} y={890} k={k - say(20, 5)} s={62}>LOWER SAMURAI: ABOUT 3 IN 4</Plate></>;
+    case "bill": { const it: [string, number, number, string, string][] = [["blade", 1480, 215, "THE BLADE", "2 ryo"], ["carve", 990, 185, "CARVING", "2 ryo 1 bu"], ["letters", 480, 215, "ENGRAVED LETTERS", "1 bu 2 shu"], ["saya", 1420, 850, "POLISH + SCABBARD", "3 bu 2 shu"]];
+      return <>{it.map(([l, x, y, t, p], i) => { const a = 1.35 + i * .42, q0 = pos(id, k, l), q: [number, number] = [q0[0], q0[1] + (l === "blade" ? 24 : l === "saya" ? 0 : -14)]; return <React.Fragment key={l}><Lead k={k - a} from={q} to={[x, y + (y < 500 ? 70 : -70)]} /><Plate k={k - a - .1} x={x} y={y} s={48} sub={p}>{t}</Plate></React.Fragment>; })}<Plate x={490} y={840} k={k - say(50, 6)} s={92} sub="Edo, 1840: one short sword">5½ RYO</Plate></>; }
     case "ryo": return <Plate x={700} y={120} k={k - .5} s={78} sub="the lowest-paid samurai">3 RYO A YEAR + RICE</Plate>;
-    case "eldest": { const v = [53, 55, 53, 51, 48], nm = ["AKITA", "AIZU", "KAGA", "HAGI", "SAGA"]; return <>{v.map((p, i) => { const q = pos(id, k, "d" + i); return <Plate key={i} x={q[0]} y={q[1] - 62} k={k - .4 - i * .12} s={44} sub={k > 2.7 + i * .12 ? `${p}%` : "…"}>{nm[i]}</Plate>; })}<Plate x={960} y={1005} k={k - say(57, 5)} s={62}>ELDEST SON TOOK OVER: ABOUT HALF</Plate></>; }
-    case "debt": return <><Plate x={pos(id, k, "inc")[0]} y={1000} k={k - .6} s={58}>1 YEAR'S INCOME</Plate><Plate x={pos(id, k, "owe")[0]} y={1000} k={k - 1.8} s={58}>WHAT THEY OWED</Plate><Plate x={620} y={100} k={k - .3} s={54}>THE INOYAMA BOOKS, 1842</Plate></>;
+    case "eldest": { const v = [53, 55, 53, 51, 48], nm = ["AKITA", "AIZU", "KAGA", "HAGI", "SAGA"]; return <>{v.map((p, i) => { const q = pos(id, k, "d" + i); return <Plate key={i} x={q[0]} y={q[1] - 62} k={k - .4 - i * .12} s={44} sub={k > 2.7 + i * .12 ? `${p}%` : "…"}>{nm[i]}</Plate>; })}<Plate x={960} y={905} k={k - say(57, 5)} s={62}>ELDEST SON TOOK OVER: ABOUT HALF</Plate></>; }
+    case "debt": return <><Plate x={pos(id, k, "inc")[0]} y={905} k={k - .6} s={58}>1 YEAR'S INCOME</Plate><Plate x={pos(id, k, "owe")[0]} y={905} k={k - 1.8} s={58}>WHAT THEY OWED</Plate><Plate x={620} y={100} k={k - .3} s={54}>THE INOYAMA BOOKS, 1842</Plate></>;
     case "sale": return <Plate x={1330} y={190} k={k - say(74, 3)} s={118}>{Math.round(88 * prog(k, say(74, 3), .7))} THINGS SOLD</Plate>;
     case "walk": return <><Plate x={690} y={110} k={k - .2} s={82}>THE BUSINESS TRIP (ON FOOT)</Plate>{(() => { const q = pos(id, k, "edo"); return q[0] < 2200 ? <Plate x={Math.min(1780, q[0])} y={q[1] - 60} k={k - 1.4} s={52}>EDO</Plate> : null; })()}</>;
     case "rice": return <><Plate x={960} y={120} k={k - .15} d={1.6} s={84}>BROWN RICE</Plate><Plate x={960} y={120} k={k - 1.8} d={.78} s={84}>POLISHING…</Plate><Plate x={960} y={120} k={k - 2.62} s={84} sub="most of the vitamin B1 is gone">WHITE RICE</Plate></>;
@@ -102,6 +102,9 @@ const Paper: React.FC<{ s: Shot; k: number; d: number }> = ({ s, k, d }) => { co
 const Doors: React.FC<{ t: number }> = ({ t }) => { for (const c of (TL.ch as number[]).slice(1)) { const q = t - (c - .1); if (q < -.75 || q > .5) continue; const u = q < -.35 ? ease(cl((q + .75) / .36)) : q < 0 ? 1 : 1 - ease(cl(q / .48)), x = 960 * (1 - u) + 14 * (1 - u);
   return <>{[-1, 1].map((s) => <div key={s} style={{ position: "absolute", left: s < 0 ? -x : 960 + x, top: 0, width: 960, height: H, transform: s > 0 ? "scaleX(-1)" : undefined, boxShadow: "0 0 60px 14px rgba(0,0,0,.6)" }}><Img src={staticFile("samurailong/r/door/0001.jpg")} style={{ width: 960, height: H }} /></div>)}</>; } return null; };
 const View: React.FC<{ s: Shot; t: number }> = ({ s, t }) => { const k = t - s.a, d = s.b - s.a; return s.k === "p" ? <Pic id={s.id} m={s.m} u={k} d={d} /> : s.k === "3" ? <Three s={s} k={k} d={d} /> : <Paper s={s} k={k} d={d} />; };
+// ---------- captions: one line at the bottom, words as spoken (captions.py)
+const Caption: React.FC<{ t: number }> = ({ t }) => { const c = (TL.caps as { a: number; b: number; t: string }[]).find((x) => t >= x.a && t < x.b);
+  return c ? <div style={{ position: "absolute", left: 0, right: 0, top: 972, height: 92, display: "flex", justifyContent: "center", alignItems: "center" }}><span style={{ fontFamily: "PH", fontSize: 62, lineHeight: 1, color: "#FFFDF4", background: "rgba(14,12,11,.84)", padding: "11px 30px 15px", borderRadius: 16, whiteSpace: "nowrap" }}>{c.t}</span></div> : null; };
 export const SamuraiLong: React.FC = () => {
   const t = useCurrentFrame() / 30, ok = useSamuraiAssets(); if (!ok) return <AbsoluteFill style={{ background: INK }} />;
   const i = Math.max(0, S.findIndex((s) => t < s.b)), s = t >= SL_END ? S[S.length - 1] : S[i], p = S[i - 1];
@@ -111,6 +114,7 @@ export const SamuraiLong: React.FC = () => {
     {soft && <View s={p} t={p.b - .01} />}<AbsoluteFill style={{ opacity: soft ? (t - s.a + .034) / .16 : 1 }}><View s={s} t={t} /></AbsoluteFill>
     {L.map((l) => <Plate key={l.t} x={l.x} y={l.y} s={l.s} k={t - l.a}>{l.t}</Plate>)}
     <Doors t={t} />
+    <Caption t={t} />
     <AbsoluteFill style={{ background: "#000", opacity: cl((t - (SL_END - .9)) / .7) }} />
   </AbsoluteFill>;
 };
