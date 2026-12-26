@@ -36,6 +36,7 @@ import { CebuReel, CE_END } from "./wydk/CebuReel";
 import { LagosReel, LA_END } from "./wydk/LagosReel";
 import { GeorgiaReel, GE_END } from "./wydk/GeorgiaReel";
 import { ColombiaReel, CO_END } from "./wydk/ColombiaReel";
+import { SamuraiLong, SL_END } from "./wydk/SamuraiLong";
 import { SamuraiLongSample, SLS_END } from "./wydk/SamuraiLongSample";
 import { SaudiReel, SA_END } from "./wydk/SaudiReel";
 import { UsaTour, USA_END } from "./wydk/UsaTour";
@@ -117,6 +118,7 @@ export const Root: React.FC = () => {
       <Composition id="LagosReel" component={LagosReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(LA_END * 30)} />
       <Composition id="GeorgiaReel" component={GeorgiaReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(GE_END * 30)} />
       <Composition id="ColombiaReel" component={ColombiaReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(CO_END * 30)} />
+      <Composition id="SamuraiLong" component={SamuraiLong} width={1920} height={1080} fps={30} durationInFrames={Math.round(SL_END * 30)} />
       <Composition id="SamuraiLongSample" component={SamuraiLongSample} width={1920} height={1080} fps={30} durationInFrames={Math.round(SLS_END * 30)} />
       <Composition id="SaudiReel" component={SaudiReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(SA_END * 30)} />
       <Composition id="QatarReel" component={QatarReel} width={1080} height={1920} fps={30} durationInFrames={Math.round(QA_END * 30)} />
