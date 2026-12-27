@@ -1,0 +1,770 @@
+{
+ "end": 129.26,
+ "ages": [
+  [
+   6.3,
+   0
+  ],
+  [
+   24.95,
+   6
+  ],
+  [
+   39.05,
+   11
+  ],
+  [
+   52.7,
+   23
+  ],
+  [
+   62.85,
+   27
+  ],
+  [
+   74.0,
+   33
+  ],
+  [
+   86.24,
+   40
+  ],
+  [
+   93.94,
+   48
+  ],
+  [
+   101.59,
+   62
+  ],
+  [
+   113.44,
+   70
+  ]
+ ],
+ "age_end": 123.34,
+ "endcard": 125.44,
+ "title": [
+  3.76,
+  6.25
+ ],
+ "cards": [],
+ "caps": [
+  {
+   "a": 0.14,
+   "b": 1.83,
+   "en": "Where will you be born today?",
+   "de": "Hôm nay bạn sẽ sinh ra ở đâu?"
+  },
+  {
+   "a": 1.88,
+   "b": 3.71,
+   "en": "Let's spin the wheel...",
+   "de": "Quay thử nào..."
+  },
+  {
+   "a": 3.76,
+   "b": 4.83,
+   "en": "Vietnam.",
+   "de": "Việt Nam."
+  },
+  {
+   "a": 4.88,
+   "b": 6.39,
+   "en": "Ho Chi Minh City.",
+   "de": "Thành phố Hồ Chí Minh."
+  },
+  {
+   "a": 6.44,
+   "b": 8.97,
+   "en": "You're born in 1999.",
+   "de": "Bạn sinh năm 1999."
+  },
+  {
+   "a": 9.02,
+   "b": 11.13,
+   "en": "Locals still say Saigon.",
+   "de": "Dân ở đây vẫn quen gọi là Sài Gòn."
+  },
+  {
+   "a": 11.18,
+   "b": 13.71,
+   "en": "In China, it's the Year of the Rabbit.",
+   "de": "Ở Trung Quốc, đó là năm con Thỏ."
+  },
+  {
+   "a": 13.76,
+   "b": 16.93,
+   "en": "In Vietnam, it's the Year of the Cat.",
+   "de": "Ở Việt Nam, đó là năm con Mèo."
+  },
+  {
+   "a": 16.98,
+   "b": 18.41,
+   "en": "You're the first child.",
+   "de": "Bạn là con đầu lòng."
+  },
+  {
+   "a": 18.46,
+   "b": 20.51,
+   "en": "So your family calls you \"Hai.\"",
+   "de": "Nên cả nhà gọi bạn là “Hai”."
+  },
+  {
+   "a": 20.56,
+   "b": 21.83,
+   "en": "It means \"Two.\"",
+   "de": "Nghĩa là số hai."
+  },
+  {
+   "a": 21.88,
+   "b": 25.2,
+   "en": "In the south, nobody is Number One.",
+   "de": "Ở miền Nam, chẳng ai là số một."
+  },
+  {
+   "a": 25.25,
+   "b": 26.08,
+   "en": "Six.",
+   "de": "Sáu tuổi."
+  },
+  {
+   "a": 26.13,
+   "b": 28.88,
+   "en": "Breakfast is a grilled pork chop on rice.",
+   "de": "Bữa sáng là cơm tấm sườn nướng."
+  },
+  {
+   "a": 28.93,
+   "b": 29.92,
+   "en": "On the pavement.",
+   "de": "Ngay trên vỉa hè."
+  },
+  {
+   "a": 29.97,
+   "b": 32.75,
+   "en": "On a tiny plastic stool.",
+   "de": "Trên chiếc ghế nhựa bé xíu."
+  },
+  {
+   "a": 32.88,
+   "b": 35.57,
+   "en": "Bankers, drivers, same stool.",
+   "de": "Dân ngân hàng, bác tài, ghế như nhau."
+  },
+  {
+   "a": 35.62,
+   "b": 37.71,
+   "en": "Nobody looks down on anybody.",
+   "de": "Chẳng ai nhìn xuống ai."
+  },
+  {
+   "a": 37.76,
+   "b": 39.31,
+   "en": "Nobody can.",
+   "de": "Muốn cũng không được."
+  },
+  {
+   "a": 39.36,
+   "b": 40.33,
+   "en": "Eleven.",
+   "de": "Mười một tuổi."
+  },
+  {
+   "a": 40.38,
+   "b": 41.41,
+   "en": "You meet your enemy.",
+   "de": "Bạn gặp kẻ thù của đời mình."
+  },
+  {
+   "a": 41.46,
+   "b": 43.39,
+   "en": "\"Con nhà người ta.\"",
+   "de": "“Con nhà người ta”."
+  },
+  {
+   "a": 43.44,
+   "b": 44.95,
+   "en": "Someone else's kid.",
+   "de": "Đứa con hoàn hảo của nhà khác."
+  },
+  {
+   "a": 45.0,
+   "b": 46.03,
+   "en": "Top marks.",
+   "de": "Toàn điểm mười."
+  },
+  {
+   "a": 46.08,
+   "b": 47.81,
+   "en": "Folds his own blanket.",
+   "de": "Tự gấp mền."
+  },
+  {
+   "a": 47.86,
+   "b": 50.78,
+   "en": "Your mum mentions him every day.",
+   "de": "Ngày nào má cũng nhắc tới nó."
+  },
+  {
+   "a": 50.83,
+   "b": 52.88,
+   "en": "Nobody has ever seen him.",
+   "de": "Chưa ai từng thấy nó."
+  },
+  {
+   "a": 52.93,
+   "b": 54.1,
+   "en": "Twenty-three.",
+   "de": "Hai mươi ba tuổi."
+  },
+  {
+   "a": 54.15,
+   "b": 56.39,
+   "en": "First office job.",
+   "de": "Công việc văn phòng đầu tiên."
+  },
+  {
+   "a": 56.73,
+   "b": 57.42,
+   "en": "Noon.",
+   "de": "Mười hai giờ trưa."
+  },
+  {
+   "a": 57.47,
+   "b": 58.7,
+   "en": "The lights go off.",
+   "de": "Đèn tắt."
+  },
+  {
+   "a": 58.75,
+   "b": 60.62,
+   "en": "Everyone naps under their desk.",
+   "de": "Ai cũng ngủ trưa dưới gầm bàn."
+  },
+  {
+   "a": 60.67,
+   "b": 63.08,
+   "en": "The boss snores the loudest.",
+   "de": "Sếp ngáy to nhất."
+  },
+  {
+   "a": 63.13,
+   "b": 64.26,
+   "en": "Twenty-seven.",
+   "de": "Hai mươi bảy tuổi."
+  },
+  {
+   "a": 64.31,
+   "b": 65.98,
+   "en": "A foreign friend visits.",
+   "de": "Một người bạn nước ngoài qua chơi."
+  },
+  {
+   "a": 66.03,
+   "b": 67.82,
+   "en": "You teach him to cross the road.",
+   "de": "Bạn dạy bạn mình cách qua đường."
+  },
+  {
+   "a": 67.87,
+   "b": 69.18,
+   "en": "Walk slowly.",
+   "de": "Đi từ từ."
+  },
+  {
+   "a": 69.23,
+   "b": 70.2,
+   "en": "Don't stop.",
+   "de": "Đừng dừng lại."
+  },
+  {
+   "a": 70.25,
+   "b": 72.49,
+   "en": "The motorbikes go around you.",
+   "de": "Xe máy sẽ tự tránh bạn."
+  },
+  {
+   "a": 72.54,
+   "b": 74.27,
+   "en": "He's still on the other side.",
+   "de": "Bạn ấy vẫn còn ở bên kia đường."
+  },
+  {
+   "a": 74.32,
+   "b": 75.41,
+   "en": "Thirty-three.",
+   "de": "Ba mươi ba tuổi."
+  },
+  {
+   "a": 75.46,
+   "b": 76.81,
+   "en": "A baby girl.",
+   "de": "Một bé gái chào đời."
+  },
+  {
+   "a": 76.86,
+   "b": 78.17,
+   "en": "Grandma moves in.",
+   "de": "Bà nội dọn vào ở chung."
+  },
+  {
+   "a": 78.22,
+   "b": 79.97,
+   "en": "Old rules: for a month,",
+   "de": "Kiêng cữ kiểu xưa: suốt một tháng,"
+  },
+  {
+   "a": 80.02,
+   "b": 82.62,
+   "en": "your wife gets no cold water.",
+   "de": "vợ bạn không được uống nước lạnh."
+  },
+  {
+   "a": 82.67,
+   "b": 84.56,
+   "en": "It's thirty-five degrees.",
+   "de": "Trời nóng ba mươi lăm độ."
+  },
+  {
+   "a": 84.61,
+   "b": 86.54,
+   "en": "Nobody argues with Grandma.",
+   "de": "Không ai dám cãi bà."
+  },
+  {
+   "a": 86.59,
+   "b": 87.36,
+   "en": "Forty.",
+   "de": "Bốn mươi tuổi."
+  },
+  {
+   "a": 87.41,
+   "b": 88.54,
+   "en": "You move house.",
+   "de": "Bạn dọn nhà."
+  },
+  {
+   "a": 88.59,
+   "b": 89.72,
+   "en": "By motorbike.",
+   "de": "Bằng xe máy."
+  },
+  {
+   "a": 89.77,
+   "b": 90.84,
+   "en": "First the mattress.",
+   "de": "Đầu tiên là tấm nệm."
+  },
+  {
+   "a": 90.89,
+   "b": 91.98,
+   "en": "Then the fridge.",
+   "de": "Rồi tới cái tủ lạnh."
+  },
+  {
+   "a": 92.03,
+   "b": 94.18,
+   "en": "Nobody even looks.",
+   "de": "Chẳng ai thèm nhìn."
+  },
+  {
+   "a": 94.23,
+   "b": 95.18,
+   "en": "Forty-eight.",
+   "de": "Bốn mươi tám tuổi."
+  },
+  {
+   "a": 95.23,
+   "b": 97.48,
+   "en": "Your neighbour buys a karaoke speaker.",
+   "de": "Hàng xóm mua loa karaoke."
+  },
+  {
+   "a": 97.53,
+   "b": 99.44,
+   "en": "There's a fine for loud singing.",
+   "de": "Hát to quá thì bị phạt."
+  },
+  {
+   "a": 99.49,
+   "b": 101.79,
+   "en": "Not for bad singing.",
+   "de": "Hát dở thì không."
+  },
+  {
+   "a": 101.94,
+   "b": 102.99,
+   "en": "Sixty-two.",
+   "de": "Sáu mươi hai tuổi."
+  },
+  {
+   "a": 103.04,
+   "b": 104.19,
+   "en": "You retire.",
+   "de": "Bạn về hưu."
+  },
+  {
+   "a": 104.24,
+   "b": 106.23,
+   "en": "Finally, you can sleep in.",
+   "de": "Cuối cùng cũng được ngủ nướng."
+  },
+  {
+   "a": 106.28,
+   "b": 107.39,
+   "en": "Five-thirty a.m.,",
+   "de": "Năm rưỡi sáng,"
+  },
+  {
+   "a": 107.44,
+   "b": 109.41,
+   "en": "you're ballroom dancing in the park.",
+   "de": "bạn đang khiêu vũ trong công viên."
+  },
+  {
+   "a": 109.46,
+   "b": 111.05,
+   "en": "Your partner is eighty.",
+   "de": "Bạn nhảy của bạn đã tám mươi tuổi."
+  },
+  {
+   "a": 111.1,
+   "b": 113.16,
+   "en": "You can't keep up.",
+   "de": "Bạn theo không kịp."
+  },
+  {
+   "a": 113.76,
+   "b": 114.57,
+   "en": "Seventy.",
+   "de": "Bảy mươi tuổi."
+  },
+  {
+   "a": 114.62,
+   "b": 116.94,
+   "en": "You take your bird out for coffee.",
+   "de": "Bạn xách lồng chim đi cà phê."
+  },
+  {
+   "a": 116.99,
+   "b": 118.9,
+   "en": "Men hang their cages in a row.",
+   "de": "Mấy ông treo lồng thành một hàng."
+  },
+  {
+   "a": 118.95,
+   "b": 121.04,
+   "en": "The birds talk all morning.",
+   "de": "Lũ chim trò chuyện suốt buổi sáng."
+  },
+  {
+   "a": 121.09,
+   "b": 123.69,
+   "en": "The men don't say a word.",
+   "de": "Mấy ông thì chẳng nói câu nào."
+  },
+  {
+   "a": 123.74,
+   "b": 125.49,
+   "en": "That was your life in Saigon.",
+   "de": "Đó là cuộc đời bạn ở Sài Gòn."
+  },
+  {
+   "a": 125.54,
+   "b": 126.65,
+   "en": "Which country next?",
+   "de": "Tiếp theo là nước nào?"
+  },
+  {
+   "a": 126.7,
+   "b": 129.26,
+   "en": "Tell us in the comments.",
+   "de": "Hãy bình luận cho chúng tôi biết nhé."
+  }
+ ],
+ "shots": [
+  {
+   "a": 0.0,
+   "k": "G3"
+  },
+  {
+   "a": 6.3,
+   "k": "K01"
+  },
+  {
+   "a": 8.85,
+   "k": "K02"
+  },
+  {
+   "a": 11.0,
+   "k": "K03"
+  },
+  {
+   "a": 13.55,
+   "k": "K04"
+  },
+  {
+   "a": 16.75,
+   "k": "K05"
+  },
+  {
+   "a": 20.35,
+   "k": "K06"
+  },
+  {
+   "a": 24.95,
+   "k": "K07"
+  },
+  {
+   "a": 28.7,
+   "k": "K08"
+  },
+  {
+   "a": 32.6,
+   "k": "K09"
+  },
+  {
+   "a": 35.35,
+   "k": "K10"
+  },
+  {
+   "a": 39.05,
+   "k": "K11"
+  },
+  {
+   "a": 43.1,
+   "k": "K12"
+  },
+  {
+   "a": 45.85,
+   "k": "K13"
+  },
+  {
+   "a": 50.6,
+   "k": "K14"
+  },
+  {
+   "a": 52.7,
+   "k": "K15"
+  },
+  {
+   "a": 56.5,
+   "k": "K16"
+  },
+  {
+   "a": 58.5,
+   "k": "K17"
+  },
+  {
+   "a": 62.85,
+   "k": "K18"
+  },
+  {
+   "a": 65.8,
+   "k": "K19"
+  },
+  {
+   "a": 67.65,
+   "k": "K20"
+  },
+  {
+   "a": 72.35,
+   "k": "K21"
+  },
+  {
+   "a": 74.0,
+   "k": "K22"
+  },
+  {
+   "a": 76.55,
+   "k": "K23"
+  },
+  {
+   "a": 77.95,
+   "k": "K24"
+  },
+  {
+   "a": 82.39,
+   "k": "K25"
+  },
+  {
+   "a": 84.29,
+   "k": "K26"
+  },
+  {
+   "a": 86.24,
+   "k": "K27"
+  },
+  {
+   "a": 89.49,
+   "k": "K28"
+  },
+  {
+   "a": 90.74,
+   "k": "K29"
+  },
+  {
+   "a": 93.94,
+   "k": "K30"
+  },
+  {
+   "a": 97.34,
+   "k": "K31"
+  },
+  {
+   "a": 101.59,
+   "k": "K32"
+  },
+  {
+   "a": 103.94,
+   "k": "K33"
+  },
+  {
+   "a": 105.99,
+   "k": "K34"
+  },
+  {
+   "a": 109.29,
+   "k": "K35"
+  },
+  {
+   "a": 113.44,
+   "k": "K36"
+  },
+  {
+   "a": 116.74,
+   "k": "K37"
+  },
+  {
+   "a": 118.74,
+   "k": "K38"
+  },
+  {
+   "a": 123.34,
+   "k": "K39"
+  }
+ ],
+ "vids": {
+  "G3": {
+   "src": "vietnam/vid/G3.mp4",
+   "trim": [
+    0,
+    5.04
+   ],
+   "dur": 6.3
+  },
+  "K04": {
+   "src": "vietnam/vid/K04.mp4",
+   "trim": [
+    0.4,
+    3.6
+   ],
+   "dur": 3.2
+  },
+  "K06": {
+   "src": "vietnam/vid/K06.mp4",
+   "trim": [
+    0.4,
+    5.0
+   ],
+   "dur": 4.6
+  },
+  "K08": {
+   "src": "vietnam/vid/K08.mp4",
+   "trim": [
+    0.5,
+    4.4
+   ],
+   "dur": 3.9
+  },
+  "K10": {
+   "src": "vietnam/vid/K10.mp4",
+   "trim": [
+    0.4,
+    4.1
+   ],
+   "dur": 3.7
+  },
+  "K13": {
+   "src": "vietnam/vid/K13.mp4",
+   "trim": [
+    0.25,
+    5.0
+   ],
+   "dur": 4.75
+  },
+  "K15": {
+   "src": "vietnam/vid/K15.mp4",
+   "trim": [
+    0.9,
+    4.7
+   ],
+   "dur": 3.8
+  },
+  "K17": {
+   "src": "vietnam/vid/K17.mp4",
+   "trim": [
+    0.4,
+    4.75
+   ],
+   "dur": 4.35
+  },
+  "K20": {
+   "src": "vietnam/vid/K20.mp4",
+   "trim": [
+    0.2,
+    4.9
+   ],
+   "dur": 4.7
+  },
+  "K24": {
+   "src": "vietnam/vid/K24.mp4",
+   "trim": [
+    0.6,
+    5.04
+   ],
+   "dur": 4.44
+  },
+  "K29": {
+   "src": "vietnam/vid/K29.mp4",
+   "trim": [
+    0.7,
+    3.9
+   ],
+   "dur": 3.2
+  },
+  "K31": {
+   "src": "vietnam/vid/K31.mp4",
+   "trim": [
+    0.5,
+    4.75
+   ],
+   "dur": 4.25
+  },
+  "K35": {
+   "src": "vietnam/vid/K35.mp4",
+   "trim": [
+    0.45,
+    4.6
+   ],
+   "dur": 4.15
+  },
+  "K36": {
+   "src": "vietnam/vid/K36.mp4",
+   "trim": [
+    0.5,
+    3.8
+   ],
+   "dur": 3.3
+  },
+  "K38": {
+   "src": "vietnam/vid/K38.mp4",
+   "trim": [
+    0.3,
+    4.9
+   ],
+   "dur": 4.6
+  }
+ }
+}
