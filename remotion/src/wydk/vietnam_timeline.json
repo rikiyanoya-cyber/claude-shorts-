@@ -70,31 +70,31 @@
   },
   {
    "a": 4.88,
-   "b": 6.39,
+   "b": 6.24,
    "en": "Ho Chi Minh City.",
    "de": "Thành phố Hồ Chí Minh."
   },
   {
    "a": 6.44,
-   "b": 8.97,
+   "b": 8.79,
    "en": "You're born in 1999.",
    "de": "Bạn sinh năm 1999."
   },
   {
    "a": 9.02,
-   "b": 11.13,
+   "b": 10.94,
    "en": "Locals still say Saigon.",
    "de": "Dân ở đây vẫn quen gọi là Sài Gòn."
   },
   {
    "a": 11.18,
-   "b": 13.71,
+   "b": 13.49,
    "en": "In China, it's the Year of the Rabbit.",
    "de": "Ở Trung Quốc, đó là năm con Thỏ."
   },
   {
    "a": 13.76,
-   "b": 16.93,
+   "b": 16.69,
    "en": "In Vietnam, it's the Year of the Cat.",
    "de": "Ở Việt Nam, đó là năm con Mèo."
   },
@@ -106,7 +106,7 @@
   },
   {
    "a": 18.46,
-   "b": 20.51,
+   "b": 20.29,
    "en": "So your family calls you \"Hai.\"",
    "de": "Nên cả nhà gọi bạn là “Hai”."
   },
@@ -118,7 +118,7 @@
   },
   {
    "a": 21.88,
-   "b": 25.2,
+   "b": 24.89,
    "en": "In the south, nobody is Number One.",
    "de": "Ở miền Nam, chẳng ai là số một."
   },
@@ -130,7 +130,7 @@
   },
   {
    "a": 26.13,
-   "b": 28.88,
+   "b": 28.64,
    "en": "Breakfast is a grilled pork chop on rice.",
    "de": "Bữa sáng là cơm tấm sườn nướng."
   },
@@ -142,13 +142,13 @@
   },
   {
    "a": 29.97,
-   "b": 32.75,
+   "b": 32.54,
    "en": "On a tiny plastic stool.",
    "de": "Trên chiếc ghế nhựa bé xíu."
   },
   {
    "a": 32.88,
-   "b": 35.57,
+   "b": 35.29,
    "en": "Bankers, drivers, same stool.",
    "de": "Dân ngân hàng, bác tài, ghế như nhau."
   },
@@ -160,7 +160,7 @@
   },
   {
    "a": 37.76,
-   "b": 39.31,
+   "b": 38.99,
    "en": "Nobody can.",
    "de": "Muốn cũng không được."
   },
@@ -178,7 +178,7 @@
   },
   {
    "a": 41.46,
-   "b": 43.39,
+   "b": 43.04,
    "en": "\"Con nhà người ta.\"",
    "de": "“Con nhà người ta”."
   },
@@ -190,7 +190,7 @@
   },
   {
    "a": 45.0,
-   "b": 46.03,
+   "b": 45.79,
    "en": "Top marks.",
    "de": "Toàn điểm mười."
   },
@@ -202,13 +202,13 @@
   },
   {
    "a": 47.86,
-   "b": 50.78,
+   "b": 50.54,
    "en": "Your mum mentions him every day.",
    "de": "Ngày nào má cũng nhắc tới nó."
   },
   {
    "a": 50.83,
-   "b": 52.88,
+   "b": 52.64,
    "en": "Nobody has ever seen him.",
    "de": "Chưa ai từng thấy nó."
   },
@@ -232,7 +232,7 @@
   },
   {
    "a": 57.47,
-   "b": 58.7,
+   "b": 58.44,
    "en": "The lights go off.",
    "de": "Đèn tắt."
   },
@@ -244,7 +244,7 @@
   },
   {
    "a": 60.67,
-   "b": 63.08,
+   "b": 62.79,
    "en": "The boss snores the loudest.",
    "de": "Sếp ngáy to nhất."
   },
@@ -256,13 +256,13 @@
   },
   {
    "a": 64.31,
-   "b": 65.98,
+   "b": 65.74,
    "en": "A foreign friend visits.",
    "de": "Một người bạn nước ngoài qua chơi."
   },
   {
    "a": 66.03,
-   "b": 67.82,
+   "b": 67.59,
    "en": "You teach him to cross the road.",
    "de": "Bạn dạy bạn mình cách qua đường."
   },
@@ -280,13 +280,13 @@
   },
   {
    "a": 70.25,
-   "b": 72.49,
+   "b": 72.29,
    "en": "The motorbikes go around you.",
    "de": "Xe máy sẽ tự tránh bạn."
   },
   {
    "a": 72.54,
-   "b": 74.27,
+   "b": 73.94,
    "en": "He's still on the other side.",
    "de": "Bạn ấy vẫn còn ở bên kia đường."
   },
@@ -298,13 +298,13 @@
   },
   {
    "a": 75.46,
-   "b": 76.81,
+   "b": 76.49,
    "en": "A baby girl.",
    "de": "Một bé gái chào đời."
   },
   {
    "a": 76.86,
-   "b": 78.17,
+   "b": 77.89,
    "en": "Grandma moves in.",
    "de": "Bà nội dọn vào ở chung."
   },
@@ -316,19 +316,19 @@
   },
   {
    "a": 80.02,
-   "b": 82.62,
+   "b": 82.33,
    "en": "your wife gets no cold water.",
    "de": "vợ bạn không được uống nước lạnh."
   },
   {
    "a": 82.67,
-   "b": 84.56,
+   "b": 84.23,
    "en": "It's thirty-five degrees.",
    "de": "Trời nóng ba mươi lăm độ."
   },
   {
    "a": 84.61,
-   "b": 86.54,
+   "b": 86.18,
    "en": "Nobody argues with Grandma.",
    "de": "Không ai dám cãi bà."
   },
@@ -346,13 +346,13 @@
   },
   {
    "a": 88.59,
-   "b": 89.72,
+   "b": 89.43,
    "en": "By motorbike.",
    "de": "Bằng xe máy."
   },
   {
    "a": 89.77,
-   "b": 90.84,
+   "b": 90.68,
    "en": "First the mattress.",
    "de": "Đầu tiên là tấm nệm."
   },
@@ -364,7 +364,7 @@
   },
   {
    "a": 92.03,
-   "b": 94.18,
+   "b": 93.88,
    "en": "Nobody even looks.",
    "de": "Chẳng ai thèm nhìn."
   },
@@ -376,7 +376,7 @@
   },
   {
    "a": 95.23,
-   "b": 97.48,
+   "b": 97.28,
    "en": "Your neighbour buys a karaoke speaker.",
    "de": "Hàng xóm mua loa karaoke."
   },
@@ -388,7 +388,7 @@
   },
   {
    "a": 99.49,
-   "b": 101.79,
+   "b": 101.53,
    "en": "Not for bad singing.",
    "de": "Hát dở thì không."
   },
@@ -400,13 +400,13 @@
   },
   {
    "a": 103.04,
-   "b": 104.19,
+   "b": 103.88,
    "en": "You retire.",
    "de": "Bạn về hưu."
   },
   {
    "a": 104.24,
-   "b": 106.23,
+   "b": 105.93,
    "en": "Finally, you can sleep in.",
    "de": "Cuối cùng cũng được ngủ nướng."
   },
@@ -418,7 +418,7 @@
   },
   {
    "a": 107.44,
-   "b": 109.41,
+   "b": 109.23,
    "en": "you're ballroom dancing in the park.",
    "de": "bạn đang khiêu vũ trong công viên."
   },
@@ -442,13 +442,13 @@
   },
   {
    "a": 114.62,
-   "b": 116.94,
+   "b": 116.68,
    "en": "You take your bird out for coffee.",
    "de": "Bạn xách lồng chim đi cà phê."
   },
   {
    "a": 116.99,
-   "b": 118.9,
+   "b": 118.68,
    "en": "Men hang their cages in a row.",
    "de": "Mấy ông treo lồng thành một hàng."
   },
@@ -460,7 +460,7 @@
   },
   {
    "a": 121.09,
-   "b": 123.69,
+   "b": 123.28,
    "en": "The men don't say a word.",
    "de": "Mấy ông thì chẳng nói câu nào."
   },
