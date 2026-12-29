@@ -16,7 +16,7 @@ const NO_BADGE = new Set<string>(["K17", "K46"]);   // the raised hand is there
 const DROP: Record<string, number> = {};   // also used by clips (zoom from the top edge)
 const LOW = new Set<string>([]);
 // pictures where faces (or the joke) reach the top caption: the caption goes on the body or the ground instead (owner: nothing on faces)
-const CAPY: Record<string, number> = { G3: 270, K04: 1650, K36: 1610, K11: 1085, K62: 1085, K13: 1330, K15: 1150, K17: 1150, K46: 1150, K20: 1500, K21: 1540, K43: 1500 };
+const CAPY: Record<string, number> = { G3: 270, K04: 1650, K36: 1610, K11: 1070, K62: 1070, K13: 1330, K15: 1150, K17: 1150, K46: 1150, K20: 1500, K21: 1540, K43: 1500 };
 const shotAt = (t: number) => (SHOTS.find((s) => s.a <= t && t < s.b) ?? SHOTS[0]).k;
 
 // the big reactions get a quick punch-in, the rest one slow push or pull
@@ -83,7 +83,7 @@ const Card: React.FC<{ k: number; d: number; children: React.ReactNode; y: numbe
 };
 type CardDef = { a: number; b: number; h: number; y?: number; body: (k: number) => React.ReactNode };
 const CARDS: CardDef[] = [
-  { a: TL.endcard, b: 1e9, h: 360, y: 290, body: () => <><Big s={100} c={CREAM}>WHICH COUNTRY</Big><Big s={150}>NEXT?</Big><Lab s={56}>Tell us in the comments</Lab></> },
+  { a: TL.endcard, b: 1e9, h: 360, y: 290, body: () => <><Big s={100} c={CREAM}>WHICH COUNTRY</Big><Big s={150}>NEXT?</Big><Lab s={56}>Tell us in the comments</Lab><Lab s={50} c="#A3421F" style={{ marginTop: 12 }}>¿Qué país será el próximo?<br />Dínoslo en los comentarios</Lab></> },
 ];
 
 // the country name pops in when the globe lands on the city
@@ -107,10 +107,12 @@ const Caption: React.FC<{ t: number; y: number }> = ({ t, y }) => {
   const c = CAPS.find((x) => x.a <= t && t < x.b + .05); if (!c) return null;
   const k = t - c.a, al = Math.min(1, k / .08);
   y = CAPY[shotAt(c.a + .02)] ?? 420;   // a caption keeps the spot of the shot it starts on, so it never jumps at a cut
-  const es = ["K11", "K62"].includes(shotAt(c.a + .02)) && c.en.length > 24 ? 70 : c.en.length < 24 ? 104 : c.en.length < 34 ? 92 : 84, js = c.de.length < 24 ? 68 : c.de.length < 33 ? 60 : 54;
+  // one line each, as large as the width allows (Patrick Hand is about .39 em at most per letter)
+  const low = ["K11", "K62"].includes(shotAt(c.a + .02)), fit = (n: number, top: number) => Math.max(50, Math.min(top, Math.floor(950 / ((n > 32 ? .36 : .39) * n))));
+  const es = fit(c.en.length, low ? 70 : 96), js = fit(c.de.length, low ? 60 : 74);
   return <div style={{ position: "absolute", right: 50, left: 50, top: y, textAlign: "center", opacity: al }}>
     <div style={{ fontFamily: "PH", fontSize: es, lineHeight: 1.04, textWrap: "balance" as any, color: CREAM, WebkitTextStroke: `15px ${INK}`, paintOrder: "stroke fill", textShadow: "4px 6px 0 rgba(19,27,26,.7)" }}>{c.en}</div>
-    {c.de && <div style={{ marginTop: 10, fontFamily: "VI", fontWeight: 700, fontSize: js, lineHeight: 1.18, color: AMBER, WebkitTextStroke: `8px ${INK}`, paintOrder: "stroke fill", textShadow: "3px 5px 0 rgba(19,27,26,.7)" }}>{c.de}</div>}
+    {c.de && c.de !== c.en && <div style={{ marginTop: 6, fontFamily: "PH", fontSize: js, lineHeight: 1.08, color: "#FFCB5C", WebkitTextStroke: `14px ${INK}`, paintOrder: "stroke fill", textShadow: "3px 5px 0 rgba(19,27,26,.7)" }}>{c.de}</div>}
   </div>;
 };
 
