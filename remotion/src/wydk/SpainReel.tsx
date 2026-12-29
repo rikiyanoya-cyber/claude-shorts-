@@ -16,7 +16,7 @@ const NO_BADGE = new Set<string>(["K17", "K46"]);   // the raised hand is there
 const DROP: Record<string, number> = {};   // also used by clips (zoom from the top edge)
 const LOW = new Set<string>([]);
 // pictures where faces (or the joke) reach the top caption: the caption goes on the body or the ground instead (owner: nothing on faces)
-const CAPY: Record<string, number> = { K04: 1650, K36: 1610, K11: 1085, K62: 1085, K13: 1330, K15: 1150, K17: 1150, K46: 1150, K20: 1500, K21: 1540, K43: 1500 };
+const CAPY: Record<string, number> = { G3: 270, K04: 1650, K36: 1610, K11: 1085, K62: 1085, K13: 1330, K15: 1150, K17: 1150, K46: 1150, K20: 1500, K21: 1540, K43: 1500 };
 const shotAt = (t: number) => (SHOTS.find((s) => s.a <= t && t < s.b) ?? SHOTS[0]).k;
 
 // the big reactions get a quick punch-in, the rest one slow push or pull
