@@ -16,7 +16,7 @@ const NO_BADGE = new Set<string>(["K17", "K46"]);   // the raised hand is there
 const DROP: Record<string, number> = {};   // also used by clips (zoom from the top edge)
 const LOW = new Set<string>([]);
 // pictures where faces (or the joke) reach the top caption: the caption goes on the body or the ground instead (owner: nothing on faces)
-const CAPY: Record<string, number> = { K11: 1085, K62: 1085, K13: 1330, K15: 1150, K17: 1150, K46: 1150, K20: 1500, K21: 1540, K43: 1500 };
+const CAPY: Record<string, number> = { K04: 1650, K36: 1610, K11: 1085, K62: 1085, K13: 1330, K15: 1150, K17: 1150, K46: 1150, K20: 1500, K21: 1540, K43: 1500 };
 const shotAt = (t: number) => (SHOTS.find((s) => s.a <= t && t < s.b) ?? SHOTS[0]).k;
 
 // the big reactions get a quick punch-in, the rest one slow push or pull
@@ -107,9 +107,9 @@ const Caption: React.FC<{ t: number; y: number }> = ({ t, y }) => {
   const c = CAPS.find((x) => x.a <= t && t < x.b + .05); if (!c) return null;
   const k = t - c.a, al = Math.min(1, k / .08);
   y = CAPY[shotAt(c.a + .02)] ?? 420;   // a caption keeps the spot of the shot it starts on, so it never jumps at a cut
-  const es = c.en.length < 24 ? 104 : c.en.length < 34 ? 92 : 84, js = c.de.length < 24 ? 68 : c.de.length < 33 ? 60 : 54;
+  const es = ["K11", "K62"].includes(shotAt(c.a + .02)) && c.en.length > 24 ? 70 : c.en.length < 24 ? 104 : c.en.length < 34 ? 92 : 84, js = c.de.length < 24 ? 68 : c.de.length < 33 ? 60 : 54;
   return <div style={{ position: "absolute", right: 50, left: 50, top: y, textAlign: "center", opacity: al }}>
-    <div style={{ fontFamily: "PH", fontSize: es, lineHeight: 1.04, textWrap: "balance" as any, color: CREAM, WebkitTextStroke: `9px ${INK}`, paintOrder: "stroke fill", textShadow: "4px 6px 0 rgba(19,27,26,.7)" }}>{c.en}</div>
+    <div style={{ fontFamily: "PH", fontSize: es, lineHeight: 1.04, textWrap: "balance" as any, color: CREAM, WebkitTextStroke: `15px ${INK}`, paintOrder: "stroke fill", textShadow: "4px 6px 0 rgba(19,27,26,.7)" }}>{c.en}</div>
     {c.de && <div style={{ marginTop: 10, fontFamily: "VI", fontWeight: 700, fontSize: js, lineHeight: 1.18, color: AMBER, WebkitTextStroke: `8px ${INK}`, paintOrder: "stroke fill", textShadow: "3px 5px 0 rgba(19,27,26,.7)" }}>{c.de}</div>}
   </div>;
 };
