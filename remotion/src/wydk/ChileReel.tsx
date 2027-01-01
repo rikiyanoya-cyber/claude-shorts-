@@ -11,7 +11,7 @@ type Cap = { a: number; b: number; en: string; es: string };
 const CAPS = TL.caps as Cap[];
 const SHOTS = (TL.shots as { a: number; b: number; k: string }[]).map((s, i, arr) => ({ ...s, b: i + 1 < arr.length ? arr[i + 1].a : CL_END }));
 // pictures where faces (or the joke) reach the top caption: the caption goes on the body or the ground instead (owner: nothing on faces)
-const CAPY: Record<string, number> = { G3: 270, K04: 1620, K27: 1560, K30: 1640, K40: 1590, K43: 1650, K44: 1640, K54: 1470, K55: 1650, K56: 1660, K57: 1530, K59: 1640, K66: 1620, K67: 1500 };
+const CAPY: Record<string, number> = { G3: 270, K04: 1620, K27: 1560, K30: 1640, K40: 1590, K43: 1650, K44: 1640, K54: 1470, K55: 1650, K56: 1660, K57: 1530, K59: 1640, K60: 1660, K66: 1620, K67: 1500 };
 const shotAt = (t: number) => (SHOTS.find((s) => s.a <= t && t < s.b) ?? SHOTS[0]).k;
 
 // the big reactions get a quick punch-in, the rest one slow push or pull
