@@ -64,517 +64,620 @@
   {
    "a": 0.1,
    "b": 1.83,
-   "en": "Where will you be born today?"
+   "en": "Where will you be born today?",
+   "es": "¿Dónde vas a nacer hoy?"
   },
   {
    "a": 1.84,
    "b": 3.61,
-   "en": "Let's spin the wheel..."
+   "en": "Let's spin the wheel...",
+   "es": "Giramos la ruleta..."
   },
   {
    "a": 3.78,
    "b": 4.63,
-   "en": "Chile."
+   "en": "Chile.",
+   "es": "Chile."
   },
   {
    "a": 4.64,
    "b": 5.72,
-   "en": "Santiago."
+   "en": "Santiago.",
+   "es": "Santiago."
   },
   {
    "a": 5.82,
    "b": 7.44,
-   "en": "Your name is Nicolás."
+   "en": "Your name is Nicolás.",
+   "es": "Te llamas Nicolás."
   },
   {
    "a": 7.54,
    "b": 9.4,
-   "en": "But Chileans drop the S."
+   "en": "But Chileans drop the S.",
+   "es": "Pero los chilenos se comen la S."
   },
   {
    "a": 9.5,
    "b": 11.16,
-   "en": "Dad says \"Nicolá\"."
+   "en": "Dad says \"Nicolá\".",
+   "es": "Papá dice «Nicolá»."
   },
   {
    "a": 11.26,
    "b": 13.38,
-   "en": "So the clerk writes \"Nicolá\"."
+   "en": "So the clerk writes \"Nicolá\".",
+   "es": "Y el funcionario escribe «Nicolá»."
   },
   {
    "a": 13.48,
    "b": 14.83,
-   "en": "It's official now."
+   "en": "It's official now.",
+   "es": "Ya es oficial."
   },
   {
    "a": 14.98,
    "b": 15.77,
-   "en": "Four."
+   "en": "Four.",
+   "es": "Cuatro."
   },
   {
    "a": 15.78,
    "b": 17.22,
-   "en": "The house shakes."
+   "en": "The house shakes.",
+   "es": "La casa tiembla."
   },
   {
    "a": 17.32,
    "b": 18.82,
-   "en": "Mum saves her tea."
+   "en": "Mum saves her tea.",
+   "es": "Mamá salva su té."
   },
   {
    "a": 18.92,
    "b": 20.72,
-   "en": "Dad saves the TV."
+   "en": "Dad saves the TV.",
+   "es": "Papá salva la tele."
   },
   {
    "a": 20.82,
    "b": 22.32,
-   "en": "Nobody saves you."
+   "en": "Nobody saves you.",
+   "es": "A ti no te salva nadie."
   },
   {
    "a": 22.42,
    "b": 23.27,
-   "en": "Chile records"
+   "en": "Chile records",
+   "es": "Chile registra"
   },
   {
    "a": 23.28,
    "b": 25.01,
-   "en": "twenty of these a day."
+   "en": "twenty of these a day.",
+   "es": "veinte de estos al día."
   },
   {
    "a": 25.14,
    "b": 25.87,
-   "en": "Eight."
+   "en": "Eight.",
+   "es": "Ocho."
   },
   {
    "a": 25.88,
    "b": 26.9,
-   "en": "September."
+   "en": "September.",
+   "es": "Septiembre."
   },
   {
    "a": 27.0,
    "b": 27.87,
-   "en": "Your class learns"
+   "en": "Your class learns",
+   "es": "Tu clase aprende"
   },
   {
    "a": 27.88,
    "b": 29.2,
-   "en": "the national dance."
+   "en": "the national dance.",
+   "es": "el baile nacional."
   },
   {
    "a": 29.3,
    "b": 30.68,
-   "en": "Boys are roosters."
+   "en": "Boys are roosters.",
+   "es": "Los niños son gallos."
   },
   {
    "a": 30.78,
    "b": 32.16,
-   "en": "Girls are hens."
+   "en": "Girls are hens.",
+   "es": "Las niñas son gallinas."
   },
   {
    "a": 32.26,
    "b": 33.61,
-   "en": "Your hen is Irene,"
+   "en": "Your hen is Irene,",
+   "es": "Tu gallina es Irene,"
   },
   {
    "a": 33.62,
    "b": 35.22,
-   "en": "the new girl from Madrid."
+   "en": "the new girl from Madrid.",
+   "es": "la niña nueva de Madrid."
   },
   {
    "a": 35.32,
    "b": 36.6,
-   "en": "Nobody has told her."
+   "en": "Nobody has told her.",
+   "es": "Nadie le ha avisado."
   },
   {
    "a": 36.7,
    "b": 37.27,
-   "en": "You chase her"
+   "en": "You chase her",
+   "es": "La persigues"
   },
   {
    "a": 37.28,
    "b": 38.36,
-   "en": "with a handkerchief."
+   "en": "with a handkerchief.",
+   "es": "con un pañuelo."
   },
   {
    "a": 38.46,
    "b": 39.76,
-   "en": "She runs home."
+   "en": "She runs home.",
+   "es": "Ella se va corriendo a casa."
   },
   {
    "a": 39.86,
    "b": 40.71,
-   "en": "Eleven."
+   "en": "Eleven.",
+   "es": "Once."
   },
   {
    "a": 40.72,
    "b": 42.52,
-   "en": "You invite her for \"eleven\"."
+   "en": "You invite her for \"eleven\".",
+   "es": "La invitas a tomar «once»."
   },
   {
    "a": 42.62,
    "b": 43.79,
-   "en": "That's tea, bread"
+   "en": "That's tea, bread",
+   "es": "Es té, pan"
   },
   {
    "a": 43.8,
    "b": 44.76,
-   "en": "and avocado."
+   "en": "and avocado.",
+   "es": "y palta."
   },
   {
    "a": 44.86,
    "b": 46.3,
-   "en": "At seven in the evening."
+   "en": "At seven in the evening.",
+   "es": "A las siete de la tarde."
   },
   {
    "a": 46.4,
    "b": 48.1,
-   "en": "Irene comes at eleven."
+   "en": "Irene comes at eleven.",
+   "es": "Irene llega a las once."
   },
   {
    "a": 48.2,
    "b": 49.17,
-   "en": "In the morning."
+   "en": "In the morning.",
+   "es": "De la mañana."
   },
   {
    "a": 49.18,
    "b": 50.54,
-   "en": "You're in your pyjamas."
+   "en": "You're in your pyjamas.",
+   "es": "Tú estás en pijama."
   },
   {
    "a": 50.64,
    "b": 52.63,
-   "en": "She waits eight hours."
+   "en": "She waits eight hours.",
+   "es": "Ella espera ocho horas."
   },
   {
    "a": 52.74,
    "b": 53.73,
-   "en": "Eighteen."
+   "en": "Eighteen.",
+   "es": "Dieciocho."
   },
   {
    "a": 53.74,
    "b": 55.62,
-   "en": "Irene moves back to Madrid."
+   "en": "Irene moves back to Madrid.",
+   "es": "Irene se vuelve a Madrid."
   },
   {
    "a": 55.72,
    "b": 56.59,
-   "en": "At the airport,"
+   "en": "At the airport,",
+   "es": "En el aeropuerto,"
   },
   {
    "a": 56.6,
    "b": 57.98,
-   "en": "you tell her you love her."
+   "en": "you tell her you love her.",
+   "es": "le dices que la quieres."
   },
   {
    "a": 58.08,
    "b": 58.94,
-   "en": "Too fast."
+   "en": "Too fast.",
+   "es": "Demasiado rápido."
   },
   {
    "a": 59.04,
    "b": 60.74,
-   "en": "She says, \"Bless you.\""
+   "en": "She says, \"Bless you.\"",
+   "es": "Ella dice: «¡Salud!»."
   },
   {
    "a": 60.84,
    "b": 61.91,
-   "en": "Twenty-seven."
+   "en": "Twenty-seven.",
+   "es": "Veintisiete."
   },
   {
    "a": 61.92,
    "b": 63.34,
-   "en": "You fly to Madrid."
+   "en": "You fly to Madrid.",
+   "es": "Vuelas a Madrid."
   },
   {
    "a": 63.44,
    "b": 65.34,
-   "en": "You've practised every S."
+   "en": "You've practised every S.",
+   "es": "Has practicado cada S."
   },
   {
    "a": 65.44,
    "b": 67.74,
-   "en": "\"Irenes, will yous marry mes?\""
+   "en": "\"Irenes, will yous marry mes?\"",
+   "es": "«Irenes, ¿tes casas conmigos?»"
   },
   {
    "a": 67.84,
    "b": 68.93,
-   "en": "She says yes,"
+   "en": "She says yes,",
+   "es": "Ella dice que sí,"
   },
   {
    "a": 68.94,
    "b": 70.26,
-   "en": "to make it stop."
+   "en": "to make it stop.",
+   "es": "para que pares."
   },
   {
    "a": 70.36,
    "b": 71.37,
-   "en": "Twenty-eight."
+   "en": "Twenty-eight.",
+   "es": "Veintiocho."
   },
   {
    "a": 71.38,
    "b": 72.26,
-   "en": "The wedding."
+   "en": "The wedding.",
+   "es": "La boda."
   },
   {
    "a": 72.36,
    "b": 73.82,
-   "en": "Irene wears white."
+   "en": "Irene wears white.",
+   "es": "Irene va de blanco."
   },
   {
    "a": 73.92,
    "b": 75.15,
-   "en": "You serve hot dogs,"
+   "en": "You serve hot dogs,",
+   "es": "Sirves completos,"
   },
   {
    "a": 75.16,
    "b": 77.04,
-   "en": "under a mountain of avocado."
+   "en": "under a mountain of avocado.",
+   "es": "bajo una montaña de palta."
   },
   {
    "a": 77.14,
    "b": 78.84,
-   "en": "Irene wears green."
+   "en": "Irene wears green.",
+   "es": "Irene va de verde."
   },
   {
    "a": 78.94,
    "b": 79.97,
-   "en": "Thirty-three."
+   "en": "Thirty-three.",
+   "es": "Treinta y tres."
   },
   {
    "a": 79.98,
    "b": 80.83,
-   "en": "You buy a flat"
+   "en": "You buy a flat",
+   "es": "Compras un departamento"
   },
   {
    "a": 80.84,
    "b": 82.34,
-   "en": "with a view of the Andes."
+   "en": "with a view of the Andes.",
+   "es": "con vista a los Andes."
   },
   {
    "a": 82.44,
    "b": 83.33,
-   "en": "It's winter."
+   "en": "It's winter.",
+   "es": "Es invierno."
   },
   {
    "a": 83.34,
    "b": 85.26,
-   "en": "You get four months of smog."
+   "en": "You get four months of smog.",
+   "es": "Te tocan cuatro meses de esmog."
   },
   {
    "a": 85.36,
    "b": 86.68,
-   "en": "Then it rains."
+   "en": "Then it rains.",
+   "es": "Entonces llueve."
   },
   {
    "a": 86.78,
    "b": 88.18,
-   "en": "Irene screams."
+   "en": "Irene screams.",
+   "es": "Irene grita."
   },
   {
    "a": 88.28,
    "b": 88.99,
-   "en": "There's a mountain"
+   "en": "There's a mountain",
+   "es": "Hay una montaña"
   },
   {
    "a": 89.0,
    "b": 90.15,
-   "en": "in the window."
+   "en": "in the window.",
+   "es": "en la ventana."
   },
   {
    "a": 90.26,
    "b": 91.41,
-   "en": "Thirty-five."
+   "en": "Thirty-five.",
+   "es": "Treinta y cinco."
   },
   {
    "a": 91.42,
    "b": 92.98,
-   "en": "The building sways."
+   "en": "The building sways.",
+   "es": "El edificio se balancea."
   },
   {
    "a": 93.08,
    "b": 94.21,
-   "en": "It's meant to."
+   "en": "It's meant to.",
+   "es": "Está hecho para eso."
   },
   {
    "a": 94.22,
    "b": 95.48,
-   "en": "Stiff ones break."
+   "en": "Stiff ones break.",
+   "es": "Los rígidos se rompen."
   },
   {
    "a": 95.58,
    "b": 97.37,
-   "en": "Irene runs down twenty floors"
+   "en": "Irene runs down twenty floors",
+   "es": "Irene baja veinte pisos corriendo"
   },
   {
    "a": 97.38,
    "b": 98.66,
-   "en": "with the passports."
+   "en": "with the passports.",
+   "es": "con los pasaportes."
   },
   {
    "a": 98.76,
    "b": 100.33,
-   "en": "You don't wake up."
+   "en": "You don't wake up.",
+   "es": "Tú no te despiertas."
   },
   {
    "a": 100.44,
    "b": 101.49,
-   "en": "Thirty-nine."
+   "en": "Thirty-nine.",
+   "es": "Treinta y nueve."
   },
   {
    "a": 101.5,
    "b": 102.84,
-   "en": "Your daughter is born."
+   "en": "Your daughter is born.",
+   "es": "Nace tu hija."
   },
   {
    "a": 102.94,
    "b": 103.78,
-   "en": "Inés."
+   "en": "Inés.",
+   "es": "Inés."
   },
   {
    "a": 103.88,
    "b": 105.32,
-   "en": "You spell it for the clerk."
+   "en": "You spell it for the clerk.",
+   "es": "Se lo deletreas al funcionario."
   },
   {
    "a": 105.42,
    "b": 106.14,
-   "en": "Twice."
+   "en": "Twice.",
+   "es": "Dos veces."
   },
   {
    "a": 106.24,
    "b": 107.91,
-   "en": "He writes \"Iné\"."
+   "en": "He writes \"Iné\".",
+   "es": "Él escribe «Iné»."
   },
   {
    "a": 108.08,
    "b": 109.17,
-   "en": "Sixty-one."
+   "en": "Sixty-one.",
+   "es": "Sesenta y uno."
   },
   {
    "a": 109.18,
    "b": 109.87,
-   "en": "Iné works"
+   "en": "Iné works",
+   "es": "Iné trabaja"
   },
   {
    "a": 109.88,
    "b": 111.28,
-   "en": "with giant telescopes,"
+   "en": "with giant telescopes,",
+   "es": "con telescopios gigantes,"
   },
   {
    "a": 111.38,
    "b": 113.32,
-   "en": "in the driest desert on Earth."
+   "en": "in the driest desert on Earth.",
+   "es": "en el desierto más seco del mundo."
   },
   {
    "a": 113.42,
    "b": 114.94,
-   "en": "She finds an asteroid."
+   "en": "She finds an asteroid.",
+   "es": "Descubre un asteroide."
   },
   {
    "a": 115.04,
    "b": 116.46,
-   "en": "She names it after you."
+   "en": "She names it after you.",
+   "es": "Le pone tu nombre."
   },
   {
    "a": 116.56,
    "b": 117.54,
-   "en": "With the S."
+   "en": "With the S.",
+   "es": "Con la S."
   },
   {
    "a": 117.64,
    "b": 119.08,
-   "en": "The certificate arrives."
+   "en": "The certificate arrives.",
+   "es": "Llega el certificado."
   },
   {
    "a": 119.18,
    "b": 120.31,
-   "en": "\"Nicolá\"."
+   "en": "\"Nicolá\".",
+   "es": "«Nicolá»."
   },
   {
    "a": 120.48,
    "b": 121.65,
-   "en": "Sixty-six."
+   "en": "Sixty-six.",
+   "es": "Sesenta y seis."
   },
   {
    "a": 121.66,
    "b": 122.68,
-   "en": "You retire."
+   "en": "You retire.",
+   "es": "Te jubilas."
   },
   {
    "a": 122.78,
    "b": 124.04,
-   "en": "You look at your pension."
+   "en": "You look at your pension.",
+   "es": "Miras tu pensión."
   },
   {
    "a": 124.14,
    "b": 124.89,
-   "en": "On Monday,"
+   "en": "On Monday,",
+   "es": "El lunes"
   },
   {
    "a": 124.9,
    "b": 126.36,
-   "en": "you start at a call centre."
+   "en": "you start at a call centre.",
+   "es": "empiezas en un call center."
   },
   {
    "a": 126.46,
    "b": 128.24,
-   "en": "The customers are in Spain."
+   "en": "The customers are in Spain.",
+   "es": "Los clientes están en España."
   },
   {
    "a": 128.34,
    "b": 130.15,
-   "en": "You last one morning."
+   "en": "You last one morning.",
+   "es": "Duras una mañana."
   },
   {
    "a": 130.28,
    "b": 131.43,
-   "en": "Seventy-four."
+   "en": "Seventy-four.",
+   "es": "Setenta y cuatro."
   },
   {
    "a": 131.44,
    "b": 133.28,
-   "en": "Irene gets her hearing tested."
+   "en": "Irene gets her hearing tested.",
+   "es": "A Irene le revisan el oído."
   },
   {
    "a": 133.38,
    "b": 135.09,
-   "en": "After forty-seven years,"
+   "en": "After forty-seven years,",
+   "es": "Después de cuarenta y siete años,"
   },
   {
    "a": 135.1,
    "b": 136.22,
-   "en": "she wants to know."
+   "en": "she wants to know.",
+   "es": "quiere saberlo."
   },
   {
    "a": 136.32,
    "b": 137.98,
-   "en": "Her ears are perfect."
+   "en": "Her ears are perfect.",
+   "es": "Sus oídos están perfectos."
   },
   {
    "a": 138.08,
    "b": 139.66,
-   "en": "The doctor explains it to her."
+   "en": "The doctor explains it to her.",
+   "es": "La doctora se lo explica."
   },
   {
    "a": 139.76,
    "b": 141.58,
-   "en": "She doesn't catch a word."
+   "en": "She doesn't catch a word.",
+   "es": "Ella no entiende ni una palabra."
   },
   {
    "a": 141.68,
    "b": 143.56,
-   "en": "That was your life in Santiago."
+   "en": "That was your life in Santiago.",
+   "es": "Esa fue tu vida en Santiago."
   },
   {
    "a": 143.66,
    "b": 144.83,
-   "en": "Which country next?"
+   "en": "Which country next?",
+   "es": "¿Qué país será el próximo?"
   },
   {
    "a": 144.84,
    "b": 146.25,
-   "en": "Tell us in the comments."
+   "en": "Tell us in the comments.",
+   "es": "Dínoslo en los comentarios."
   }
  ],
  "shots": [

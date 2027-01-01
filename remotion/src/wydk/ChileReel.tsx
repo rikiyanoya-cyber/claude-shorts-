@@ -7,11 +7,11 @@ import { INK, CREAM, AMBER, back, ease, Lab, Big } from "./rolongGraphics";
 
 const W = 1080, H = 1920, FPS = 30;
 export const CL_END = TL.end + .0;
-type Cap = { a: number; b: number; en: string };
+type Cap = { a: number; b: number; en: string; es: string };
 const CAPS = TL.caps as Cap[];
 const SHOTS = (TL.shots as { a: number; b: number; k: string }[]).map((s, i, arr) => ({ ...s, b: i + 1 < arr.length ? arr[i + 1].a : CL_END }));
 // pictures where faces (or the joke) reach the top caption: the caption goes on the body or the ground instead (owner: nothing on faces)
-const CAPY: Record<string, number> = { G3: 270, K27: 1600, K40: 1620, K43: 1690, K54: 1480, K55: 1680, K57: 1560, K59: 1700 };
+const CAPY: Record<string, number> = { G3: 270, K04: 1620, K27: 1560, K30: 1640, K40: 1590, K43: 1650, K44: 1640, K54: 1470, K55: 1650, K56: 1660, K57: 1530, K59: 1640, K66: 1620, K67: 1500 };
 const shotAt = (t: number) => (SHOTS.find((s) => s.a <= t && t < s.b) ?? SHOTS[0]).k;
 
 // the big reactions get a quick punch-in, the rest one slow push or pull
@@ -102,7 +102,7 @@ const Card: React.FC<{ k: number; d: number; children: React.ReactNode; y: numbe
 };
 type CardDef = { a: number; b: number; h: number; y?: number; body: (k: number) => React.ReactNode };
 const CARDS: CardDef[] = [
-  { a: TL.endcard, b: 1e9, h: 300, y: 300, body: () => <><Big s={100} c={CREAM}>WHICH COUNTRY</Big><Big s={150}>NEXT?</Big><Lab s={56}>Tell us in the comments</Lab></> },
+  { a: TL.endcard, b: 1e9, h: 430, y: 270, body: () => <><Big s={100} c={CREAM}>WHICH COUNTRY</Big><Big s={150}>NEXT?</Big><Lab s={56}>Tell us in the comments</Lab><Lab s={50} c="#A3421F" style={{ marginTop: 12 }}>¿Qué país será el próximo?<br />Dínoslo en los comentarios</Lab></> },
 ];
 
 // the country name pops in when the globe lands on the city
@@ -127,9 +127,11 @@ const Caption: React.FC<{ t: number }> = ({ t }) => {
   const k = t - c.a, al = Math.min(1, k / .08);
   const y = CAPY[shotAt(c.a + .02)] ?? 420;   // a caption keeps the spot of the shot it starts on, so it never jumps at a cut
   // one line each, as large as the width allows (Patrick Hand is about .39 em at most per letter)
-  const es = Math.max(56, Math.min(100, Math.floor(950 / ((c.en.length > 32 ? .36 : .39) * c.en.length))));
+  // one line each, as large as the width allows (Patrick Hand is about .39 em at most per letter)
+  const fit = (n: number, top: number) => Math.max(50, Math.min(top, Math.floor(950 / ((n > 32 ? .36 : .39) * n))));
   return <div style={{ position: "absolute", right: 50, left: 50, top: y, textAlign: "center", opacity: al }}>
-    <div style={{ fontFamily: "PH", fontSize: es, lineHeight: 1.04, textWrap: "balance" as any, color: CREAM, WebkitTextStroke: `15px ${INK}`, paintOrder: "stroke fill", textShadow: "4px 6px 0 rgba(19,27,26,.7)" }}>{c.en}</div>
+    <div style={{ fontFamily: "PH", fontSize: fit(c.en.length, 96), lineHeight: 1.04, textWrap: "balance" as any, color: CREAM, WebkitTextStroke: `15px ${INK}`, paintOrder: "stroke fill", textShadow: "4px 6px 0 rgba(19,27,26,.7)" }}>{c.en}</div>
+    {c.es !== c.en && <div style={{ marginTop: 4, fontFamily: "PH", fontSize: fit(c.es.length, 72), lineHeight: 1.08, color: "#FFCB5C", WebkitTextStroke: `14px ${INK}`, paintOrder: "stroke fill", textShadow: "3px 5px 0 rgba(19,27,26,.7)" }}>{c.es}</div>}
   </div>;
 };
 
